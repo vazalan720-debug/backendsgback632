@@ -80,24 +80,18 @@ function defaultBalances() {
   };
 }
 
-// Skin vazio força o jogo a carregar o modelo padrão do boneco no Lobby e Customize
+// Formato PlayerCosmetics exigido pelo jogo para renderizar o personagem
 function defaultEquipped() {
   return {
-    Skin: '',
-    SkinId: '',
-    SkinID: '',
-    Color: 'COLOR1',
-    Animation: 'animation1',
-    Footsteps: 'footsteps_smoke',
-    Emote1: 'emote_happy',
-    Emote2: 'emote_cry',
-    Emote3: 'emote_hi',
-    Emote4: 'emote_gg',
-    EquippedSkins: [],
-    EquippedEmotes: ['emote_happy', 'emote_cry', 'emote_hi', 'emote_gg'],
-    EquippedAnimations: ['animation1'],
-    EquippedFootsteps: ['footsteps_smoke'],
-    EquippedColors: ['COLOR1']
+    equippedItems: [
+      { slot: 'SKIN', item: { flags: [], type: 'SKIN', modelUrl: '', textureUrl: '' } },
+      { slot: 'COLOR', item: { flags: [], type: 'COLOR', modelUrl: '', textureUrl: '' } },
+      { slot: 'ANIMATION', item: { flags: [], type: 'ANIMATION', modelUrl: '', textureUrl: '' } },
+      { slot: 'FOOTSTEPS', item: { flags: [], type: 'FOOTSTEPS', modelUrl: '', textureUrl: '' } }
+    ],
+    hairModelUri: '',
+    hairTextureUri: '',
+    skinTextureUri: ''
   };
 }
 
@@ -197,7 +191,7 @@ function buildUserPayload(u, deviceId, stumbleId) {
     balances: bal, Balances: bal,
     equipped: eq, Equipped: eq,
     EquippedCosmetics: eq,
-    Skins: [],
+    Skins: ['SKIN1', 'SKIN821', 'SKIN798', 'DEFAULT'],
     Footsteps: ['footsteps_smoke'],
     Animations: ['animation1'],
     Emotes: ['emote_happy', 'emote_cry', 'emote_hi', 'emote_gg'],
@@ -299,6 +293,7 @@ app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => 
   res.status(200).json({ success: true, Success: true, name: u.name, Name: u.name });
 });
 
+// MISSÕES: Estrutura exata para parar o carregamento infinito
 app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missionx', '/missionx/'], (_req, res) => {
   res.status(200).json({
     MissionsProgressionsUpdated: [],
