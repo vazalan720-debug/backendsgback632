@@ -80,17 +80,24 @@ function defaultBalances() {
   };
 }
 
-// Formato simples que renderiza o boneco no Lobby/Profile/Customize
+// Skin vazio força o jogo a carregar o modelo padrão do boneco no Lobby e Customize
 function defaultEquipped() {
   return {
-    Skin: 'DEFAULT',
+    Skin: '',
+    SkinId: '',
+    SkinID: '',
     Color: 'COLOR1',
     Animation: 'animation1',
     Footsteps: 'footsteps_smoke',
     Emote1: 'emote_happy',
     Emote2: 'emote_cry',
     Emote3: 'emote_hi',
-    Emote4: 'emote_gg'
+    Emote4: 'emote_gg',
+    EquippedSkins: [],
+    EquippedEmotes: ['emote_happy', 'emote_cry', 'emote_hi', 'emote_gg'],
+    EquippedAnimations: ['animation1'],
+    EquippedFootsteps: ['footsteps_smoke'],
+    EquippedColors: ['COLOR1']
   };
 }
 
@@ -190,7 +197,7 @@ function buildUserPayload(u, deviceId, stumbleId) {
     balances: bal, Balances: bal,
     equipped: eq, Equipped: eq,
     EquippedCosmetics: eq,
-    Skins: ['DEFAULT'],
+    Skins: [],
     Footsteps: ['footsteps_smoke'],
     Animations: ['animation1'],
     Emotes: ['emote_happy', 'emote_cry', 'emote_hi', 'emote_gg'],
@@ -292,7 +299,6 @@ app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => 
   res.status(200).json({ success: true, Success: true, name: u.name, Name: u.name });
 });
 
-// MISSÕES: Estrutura exata para parar o carregamento infinito
 app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missionx', '/missionx/'], (_req, res) => {
   res.status(200).json({
     MissionsProgressionsUpdated: [],
@@ -360,7 +366,6 @@ app.get('/photon/get', (_req, res) => {
   res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph, PhotonJwt: ph });
 });
 
-// Economy / Round fallbacks
 app.post([
   '/economy/purchase/:itemId',
   '/economy/purchaseskinv2/:id',
@@ -381,7 +386,6 @@ app.get(['/round/finish/:round', '/round/finishv2/:round', '/round/finish'], (_r
   res.status(200).json({ success: true, Success: true });
 });
 
-// Middleware curinga para qualquer rota de missão/evento/passe que não tenha sido capturada
 app.use((req, res, next) => {
   const u = req.originalUrl.toLowerCase();
   if (u.includes('mission')) {
@@ -402,7 +406,7 @@ app.use((req, res, next) => {
     return res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [] });
   }
   if (u.includes('tournament')) {
-    return res.status(200).json({ tournaments: [], Tournaments: [] });
+    return res.status(200).json({ tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [], Tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [] });
   }
   next();
 });
