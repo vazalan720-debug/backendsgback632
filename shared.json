@@ -29,10 +29,28 @@
       {
         "Tokens": 1,
         "FreeReward": [
-          { "amount": 50, "type": "CURRENCY", "typeInfo": "GEMS" }
+          { "amount": 50000, "type": "CURRENCY", "typeInfo": "GEMS" }
         ],
         "PremiumReward": [
-          { "amount": 1, "type": "SKIN", "typeInfo": "SKIN001" }
+          { "amount": 1, "type": "SKIN", "typeInfo": "DEFAULT" }
+        ]
+      },
+      {
+        "Tokens": 1,
+        "FreeReward": [
+          { "amount": 50000, "type": "CURRENCY", "typeInfo": "COINS" }
+        ],
+        "PremiumReward": [
+          { "amount": 1, "type": "EMOTE", "typeInfo": "DEFAULT" }
+        ]
+      },
+      {
+        "Tokens": 1,
+        "FreeReward": [
+          { "amount": 50000, "type": "CURRENCY", "typeInfo": "STUMBLE_TOKENS" }
+        ],
+        "PremiumReward": [
+          { "amount": 1, "type": "SKIN", "typeInfo": "DEFAULT" }
         ]
       }
     ]
@@ -49,10 +67,19 @@
         {
           "Tokens": 1,
           "FreeReward": [
-            { "amount": 50, "type": "CURRENCY", "typeInfo": "GEMS" }
+            { "amount": 50000, "type": "CURRENCY", "typeInfo": "GEMS" }
           ],
           "PremiumReward": [
-            { "amount": 1, "type": "SKIN", "typeInfo": "SKIN001" }
+            { "amount": 1, "type": "SKIN", "typeInfo": "DEFAULT" }
+          ]
+        },
+        {
+          "Tokens": 1,
+          "FreeReward": [
+            { "amount": 50000, "type": "CURRENCY", "typeInfo": "COINS" }
+          ],
+          "PremiumReward": [
+            { "amount": 1, "type": "EMOTE", "typeInfo": "DEFAULT" }
           ]
         }
       ]
@@ -61,7 +88,8 @@
   "Currencies": {
     "COINS": [ { "Name": "Coins" } ],
     "GEMS": [ { "Name": "Gems" } ],
-    "TOKENS": [ { "Name": "Tokens" } ]
+    "TOKENS": [ { "Name": "Stumble Tokens" } ],
+    "SHARDS": [ { "Name": "Shards" } ]
   },
   "PurchasableItems": [],
   "AdSettings": {
@@ -98,20 +126,22 @@
   "Levels": [
     { "RequiredXP": 0 },
     { "RequiredXP": 100 },
-    { "RequiredXP": 300 }
+    { "RequiredXP": 300 },
+    { "RequiredXP": 600 }
   ],
   "Skins_v4": [
-    { "ID": "SKIN001", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": null },
-    { "ID": "SKIN002", "hidden": false, "NoGacha": false, "FriendlyName": "Default", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+    { "ID": "DEFAULT", "hidden": false, "NoGacha": false, "FriendlyName": "Default", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null },
+    { "ID": "0", "hidden": false, "NoGacha": false, "FriendlyName": "Default", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null },
+    { "ID": "1", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
   ],
   "Footsteps_v2": [
-    { "ID": "FOOT001", "hidden": false, "NoGacha": false, "FriendlyName": "Default Footsteps", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+    { "ID": "DEFAULT", "hidden": false, "NoGacha": false, "FriendlyName": "Default Footsteps", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
   ],
   "Emotes_v2": [
-    { "ID": "EMOTE001", "hidden": false, "NoGacha": false, "FriendlyName": "Wave", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+    { "ID": "DEFAULT", "hidden": false, "NoGacha": false, "FriendlyName": "Wave", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
   ],
   "Animations_v2": [
-    { "ID": "ANIM001", "hidden": false, "NoGacha": false, "FriendlyName": "Idle", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+    { "ID": "DEFAULT", "hidden": false, "NoGacha": false, "FriendlyName": "Idle", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
   ],
   "RoundLevels_v2": [],
   "RoundRewards": [],
@@ -174,9 +204,13 @@
     {
       "Id": "EVENT001",
       "Name": "Stumble Cup",
+      "Title": "Stumble Cup",
       "Description": "Evento ativo",
+      "Type": "Tournament",
+      "EventType": "Tournament",
       "StartTime": "2026-01-01T00:00:00Z",
-      "EndTime": "2026-12-31T23:59:59Z"
+      "EndTime": "2026-12-31T23:59:59Z",
+      "Enabled": true
     }
   ],
   "GameEventProgressions": [],
@@ -186,6 +220,7 @@
     {
       "Id": "MISSION001",
       "Name": "Play 3 matches",
+      "Title": "Play 3 matches",
       "Description": "Play 3 matches",
       "Type": "Daily"
     }
@@ -202,9 +237,29 @@
   "EndOfMatchReward": {},
   "Shards": {},
   "Themes": {},
-  "CurrencyMetadata": {},
+  "CurrencyMetadata": {
+    "coins": { "Name": "Coins" },
+    "gems": { "Name": "Gems" },
+    "tokens": { "Name": "Stumble Tokens" },
+    "stumble_tokens": { "Name": "Stumble Tokens" },
+    "shards": { "Name": "Shards" },
+    "keys": { "Name": "Keys" },
+    "dust": { "Name": "Dust" }
+  },
   "LootBoxes": { "LootBoxes": [], "LootTables": {} },
-  "TournamentXConfig": {},
+  "TournamentXConfig": {
+    "Tournaments": [
+      {
+        "Id": "TOURNEY001",
+        "Name": "Stumble Tournament",
+        "Title": "Stumble Tournament",
+        "Description": "Torneio ativo",
+        "StartTime": "2026-01-01T00:00:00Z",
+        "EndTime": "2026-12-31T23:59:59Z",
+        "Enabled": true
+      }
+    ]
+  },
   "MessageRewards": [],
   "_ugcSettings": {}
 }
