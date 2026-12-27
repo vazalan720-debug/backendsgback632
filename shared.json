@@ -1,0 +1,61 @@
+{
+  "Version": "0.63.2",
+  "Skins": [
+    { "Id": "SKIN001", "TypeInfo": "SKIN001", "Name": "Mr. Stumble", "Rarity": "RARE" },
+    { "Id": "SKIN002", "TypeInfo": "SKIN002", "Name": "Default", "Rarity": "COMMON" }
+  ],
+  "Emotes": [
+    { "Id": "EMOTE001", "TypeInfo": "EMOTE001", "Name": "Wave", "Rarity": "COMMON" }
+  ],
+  "BattlePassesV3": [
+    {
+      "PassID": 1,
+      "Title": "STUMBLE_PASS",
+      "Content": {
+        "Pages": [
+          {
+            "HideUntilUnlocked": false,
+            "IsBonusPage": false,
+            "Sections": [
+              {
+                "Slots": [
+                  {
+                    "IsPremium": false,
+                    "Rewards": [{ "Amount": 10, "Type": "CURRENCY", "TypeInfo": "gems" }],
+                    "SlotCategory": "NORMAL",
+                    "UnlockCost": 10
+                  },
+                  {
+                    "IsPremium": true,
+                    "Rewards": [{ "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN001" }],
+                    "SlotCategory": "NORMAL",
+                    "UnlockCost": 20
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "Events": [
+    {
+      "Id": "EVENT001",
+      "Name": "Stumble Cup",
+      "StartDate": "2026-01-01T00:00:00Z",
+      "EndDate": "2026-12-31T23:59:59Z",
+      "Type": "Tournament"
+    }
+  ],
+  "Missions": [
+    {
+      "Id": "MISSION001",
+      "Name": "Play 3 matches",
+      "Description": "Play 3 matches",
+      "Type": "Daily",
+      "Goal": 3,
+      "Reward": { "Amount": 10, "Type": "CURRENCY", "TypeInfo": "gems" }
+    }
+  ]
+}
