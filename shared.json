@@ -1,61 +1,210 @@
 {
-  "Version": "0.63.2",
-  "Skins": [
-    { "Id": "SKIN001", "TypeInfo": "SKIN001", "Name": "Mr. Stumble", "Rarity": "RARE" },
-    { "Id": "SKIN002", "TypeInfo": "SKIN002", "Name": "Default", "Rarity": "COMMON" }
-  ],
-  "Emotes": [
-    { "Id": "EMOTE001", "TypeInfo": "EMOTE001", "Name": "Wave", "Rarity": "COMMON" }
-  ],
-  "BattlePassesV3": [
-    {
-      "PassID": 1,
-      "Title": "STUMBLE_PASS",
-      "Content": {
-        "Pages": [
-          {
-            "HideUntilUnlocked": false,
-            "IsBonusPage": false,
-            "Sections": [
-              {
-                "Slots": [
-                  {
-                    "IsPremium": false,
-                    "Rewards": [{ "Amount": 10, "Type": "CURRENCY", "TypeInfo": "gems" }],
-                    "SlotCategory": "NORMAL",
-                    "UnlockCost": 10
-                  },
-                  {
-                    "IsPremium": true,
-                    "Rewards": [{ "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN001" }],
-                    "SlotCategory": "NORMAL",
-                    "UnlockCost": 20
-                  }
-                ]
-              }
-            ]
-          }
+  "CustomPartySettings": {
+    "MaxStartingPlayers": 8,
+    "MaxStartingRounds": 5,
+    "PlayWithBotsSelected": true,
+    "ExcludedMapsPerRound": {},
+    "RoundsLogic": [
+      { "FromPlayers": 2, "ToPlayers": 4, "MaxRoundsAllowed": 3 },
+      { "FromPlayers": 5, "ToPlayers": 8, "MaxRoundsAllowed": 5 }
+    ],
+    "RoundsQualificationLogic": {},
+    "BlockedEmoteIDs": []
+  },
+  "FriendsListSettings": {
+    "MaxFriendsNumber": 100,
+    "SecondsToRefreshFriendsData": 30,
+    "NickNameColor": "#FFFFFF",
+    "SecondsToInviteAgainToAParty": 30
+  },
+  "RewardPacks": [],
+  "BattlePass": {
+    "Title": "Stumble Pass",
+    "ThemeName": "Default",
+    "PremiumCost": 500,
+    "TierCost": 30,
+    "PassID": 1,
+    "ShopOfferID": "battlepass_1",
+    "Tiers": [
+      {
+        "Tokens": 1,
+        "FreeReward": [
+          { "amount": 50, "type": "CURRENCY", "typeInfo": "GEMS" }
+        ],
+        "PremiumReward": [
+          { "amount": 1, "type": "SKIN", "typeInfo": "SKIN001" }
         ]
       }
+    ]
+  },
+  "BattlePasses": [
+    {
+      "Title": "Stumble Pass",
+      "ThemeName": "Default",
+      "PremiumCost": 500,
+      "TierCost": 30,
+      "PassID": 1,
+      "ShopOfferID": "battlepass_1",
+      "Tiers": [
+        {
+          "Tokens": 1,
+          "FreeReward": [
+            { "amount": 50, "type": "CURRENCY", "typeInfo": "GEMS" }
+          ],
+          "PremiumReward": [
+            { "amount": 1, "type": "SKIN", "typeInfo": "SKIN001" }
+          ]
+        }
+      ]
     }
   ],
-  "Events": [
+  "Currencies": {
+    "COINS": [ { "Name": "Coins" } ],
+    "GEMS": [ { "Name": "Gems" } ],
+    "TOKENS": [ { "Name": "Tokens" } ]
+  },
+  "PurchasableItems": [],
+  "AdSettings": {
+    "UseTestAds": false,
+    "UseRewardedAdLimit": false,
+    "AdRankLimit": 0,
+    "RewardedDisabled": true,
+    "RewardedCount": 0,
+    "AgeSettings": { "AskAge": false, "Countries": [] },
+    "InterstitialSettings": {
+      "DefaultDisableInterstitials": true,
+      "DefaultIntervalSeconds": 300,
+      "CountrySettings": []
+    },
+    "TestDevices": [],
+    "DisableForDevices": []
+  },
+  "ShopDef": {
+    "GeneralConfig": { "RecommendedGemOfferID": "", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
+    "Categories": [],
+    "OfferRotations_v2": [],
+    "OfferPopupMinSeconds": 0,
+    "Offers_v2": [],
+    "Gachas": [],
+    "LuckySpinWheel": null,
+    "ClassicSpinWheel": null,
+    "LuckySpinWheelPurchasableItems": [],
+    "CreatorCode": null,
+    "BattlePass": []
+  },
+  "MatchmakingPools": [
+    { "MinBotDifficulty": 1, "MaxBotDifficulty": 3, "ID": 1, "MaxPlayers": 8, "MinRating": 0, "Name": "Default", "WaitTime": 5 }
+  ],
+  "Levels": [
+    { "RequiredXP": 0 },
+    { "RequiredXP": 100 },
+    { "RequiredXP": 300 }
+  ],
+  "Skins_v4": [
+    { "ID": "SKIN001", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": null },
+    { "ID": "SKIN002", "hidden": false, "NoGacha": false, "FriendlyName": "Default", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+  ],
+  "Footsteps_v2": [
+    { "ID": "FOOT001", "hidden": false, "NoGacha": false, "FriendlyName": "Default Footsteps", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+  ],
+  "Emotes_v2": [
+    { "ID": "EMOTE001", "hidden": false, "NoGacha": false, "FriendlyName": "Wave", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+  ],
+  "Animations_v2": [
+    { "ID": "ANIM001", "hidden": false, "NoGacha": false, "FriendlyName": "Idle", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+  ],
+  "RoundLevels_v2": [],
+  "RoundRewards": [],
+  "GeneralSettings": {
+    "AskNewConsent": false,
+    "MatchmakingTimes": [ { "Region": "EU", "Time": 5 } ],
+    "SkinDrops_v2": { "Purchases": [] },
+    "DropSettings": { "DropDefs_v2": [], "Purchases": [] },
+    "OverrideLevels": [],
+    "UseOverrideLevels": false,
+    "UseLegacyNews": false,
+    "SocialLinks": { "EnableSocialLinks": false, "GlobalLinks": [], "CountrySettings": [] },
+    "RoomCode": { "Max": 999999, "Min": 100000 },
+    "TermsOfServiceURL": "",
+    "PrivacyPolicyURL": "",
+    "OldTermsOfServiceURL": "",
+    "OldPrivacyPolicyURL": "",
+    "GooglePlayBundleId": "",
+    "AppStoreApplicationId": "",
+    "SteamAppId": "",
+    "SupportURL": "",
+    "AuthorizeTransferredAppleId": false,
+    "Rarities": [
+      { "Name": "COMMON", "SortOrder": 0, "AddTabInCustomizeView": true },
+      { "Name": "RARE", "SortOrder": 1, "AddTabInCustomizeView": true },
+      { "Name": "EPIC", "SortOrder": 2, "AddTabInCustomizeView": true },
+      { "Name": "LEGENDARY", "SortOrder": 3, "AddTabInCustomizeView": true }
+    ],
+    "PlatformStoreConfigurations": [],
+    "MissionResetLoadingTimeRandomRange": [ 0.5, 1.5 ],
+    "AndroidInstallRefer": false,
+    "SteamPurchaseGems": 0,
+    "ConsensusRoundWaitMaxWaitSeconds": 10,
+    "ConsensusRewardsWaitMaxWaitSeconds": 10
+  },
+  "InGameNotifications": { "TimeDisplayingNotification": 3, "PartyInviteBlackoutSeconds": 30 },
+  "Versions": {
+    "MinimumVersionToPlay": "0.63.2",
+    "AndroidLastVersionAvailable": "0.63.2",
+    "IOSLastVersionAvailable": "0.63.2",
+    "SteamLastVersionAvailable": "0.63.2"
+  },
+  "SupportSettings": {
+    "EnableSupportRequests": false,
+    "SendAnyLogs": false,
+    "SendNormalLogs": false,
+    "MaxLogConditionLength": 0,
+    "SkipLogsStartingWith": []
+  },
+  "PhotonSettings": {},
+  "UseFirebase": false,
+  "DisableAdmob": true,
+  "DisableAds": true,
+  "BackendUrl": "https://backendsgback632.onrender.com",
+  "SharedType": "prod",
+  "AnalyticsSettings": { "PerformanceAnalyticsIntervalMinutes": 0 },
+  "_SharedVersion": 632,
+  "PusherSettings": { "RetrySeconds": 10 },
+  "GameEvents": [
     {
       "Id": "EVENT001",
       "Name": "Stumble Cup",
-      "StartDate": "2026-01-01T00:00:00Z",
-      "EndDate": "2026-12-31T23:59:59Z",
-      "Type": "Tournament"
+      "Description": "Evento ativo",
+      "StartTime": "2026-01-01T00:00:00Z",
+      "EndTime": "2026-12-31T23:59:59Z"
     }
   ],
+  "GameEventProgressions": [],
+  "GameEventXPTypes": [],
+  "GameEventsLeaderboardRewards": [],
   "Missions": [
     {
       "Id": "MISSION001",
       "Name": "Play 3 matches",
       "Description": "Play 3 matches",
-      "Type": "Daily",
-      "Goal": 3,
-      "Reward": { "Amount": 10, "Type": "CURRENCY", "TypeInfo": "gems" }
+      "Type": "Daily"
     }
-  ]
+  ],
+  "MissionRequirementTypes": [],
+  "MissionObjectives": [
+    {
+      "Id": "OBJ001",
+      "Goal": 3,
+      "Reward": { "amount": 10, "type": "CURRENCY", "typeInfo": "GEMS" }
+    }
+  ],
+  "LocalNotifications": {},
+  "EndOfMatchReward": {},
+  "Shards": {},
+  "Themes": {},
+  "CurrencyMetadata": {},
+  "LootBoxes": { "LootBoxes": [], "LootTables": {} },
+  "TournamentXConfig": {},
+  "MessageRewards": [],
+  "_ugcSettings": {}
 }
