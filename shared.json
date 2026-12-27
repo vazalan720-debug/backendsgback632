@@ -25,85 +25,50 @@
     "TierCost": 30,
     "PassID": 21,
     "ShopOfferID": "battlepass_21",
-    "Tiers": [
-      {
-        "PremiumReward": [
-          { "amount": 1, "type": "skin", "typeInfo": "SKIN1" }
-        ],
-        "FreeReward": [
-          { "amount": 50, "type": "currency", "typeInfo": "gems" }
-        ],
-        "Tokens": 100
-      },
-      {
-        "PremiumReward": [
-          { "amount": 1, "type": "emote", "typeInfo": "emote_happy" }
-        ],
-        "FreeReward": [
-          { "amount": 500, "type": "currency", "typeInfo": "coins" }
-        ],
-        "Tokens": 200
-      }
-    ]
+    "Tiers": []
   },
-  "BattlePasses": [
-    {
-      "Title": "STUMBLE_PASS",
-      "ThemeName": "Default",
-      "PremiumCost": 500,
-      "TierCost": 30,
-      "PassID": 21,
-      "ShopOfferID": "battlepass_21",
-      "Tiers": [
-        {
-          "PremiumReward": [
-            { "amount": 1, "type": "skin", "typeInfo": "SKIN1" }
-          ],
-          "FreeReward": [
-            { "amount": 50, "type": "currency", "typeInfo": "gems" }
-          ],
-          "Tokens": 100
-        },
-        {
-          "PremiumReward": [
-            { "amount": 1, "type": "emote", "typeInfo": "emote_happy" }
-          ],
-          "FreeReward": [
-            { "amount": 500, "type": "currency", "typeInfo": "coins" }
-          ],
-          "Tokens": 200
-        }
-      ]
-    }
-  ],
+  "BattlePasses": [],
   "BattlePassesV3": [
     {
+      "BonusLevelUpCost": 0,
+      "BonusMaxLevel": 0,
+      "Bundles": {
+        "Bundles": [
+          { "IsFirstSpecialRewardIncluded": true, "Name": "pass_bundle_1", "Title": "STUMBLE_PASS_OFFERS_OFFER_1" }
+        ],
+        "DefaultBundle": 0,
+        "RewardsShown": [
+          { "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN984" }, "ShowAsCard": false }
+        ]
+      },
+      "Content": {
+        "Pages": [
+          {
+            "HideUntilUnlocked": false,
+            "IsBonusPage": false,
+            "Sections": [
+              {
+                "Slots": [
+                  {
+                    "IsPremium": true,
+                    "Rewards": [ { "Amount": 50, "Type": "CURRENCY", "TypeInfo": "gems" } ],
+                    "SlotCategory": "NORMAL",
+                    "UnlockCost": 70
+                  },
+                  {
+                    "IsPremium": false,
+                    "Rewards": [ { "Amount": 1, "Type": "SKIN", "TypeInfo": "COMMON" } ],
+                    "SlotCategory": "NORMAL",
+                    "UnlockCost": 90
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "PassID": 21,
-      "Title": "STUMBLE_PASS",
-      "ThemeName": "Default",
-      "PremiumCost": 500,
-      "TierCost": 30,
-      "ShopOfferID": "battlepass_21",
-      "Tiers": [
-        {
-          "PremiumReward": [
-            { "amount": 1, "type": "skin", "typeInfo": "SKIN1" }
-          ],
-          "FreeReward": [
-            { "amount": 50, "type": "currency", "typeInfo": "gems" }
-          ],
-          "Tokens": 100
-        },
-        {
-          "PremiumReward": [
-            { "amount": 1, "type": "emote", "typeInfo": "emote_happy" }
-          ],
-          "FreeReward": [
-            { "amount": 500, "type": "currency", "typeInfo": "coins" }
-          ],
-          "Tokens": 200
-        }
-      ]
+      "Title": "STUMBLE_PASS"
     }
   ],
   "Currencies": {
@@ -247,25 +212,9 @@
   "GameEventProgressions": [],
   "GameEventXPTypes": [],
   "GameEventsLeaderboardRewards": [],
-  "Missions": [
-    {
-      "Id": "MISSION001",
-      "MissionId": "MISSION001",
-      "Name": "Play 3 matches",
-      "Title": "Play 3 matches",
-      "Description": "Play 3 matches",
-      "Type": "Daily"
-    }
-  ],
+  "Missions": [],
   "MissionRequirementTypes": [],
-  "MissionObjectives": [
-    {
-      "Id": "OBJ001",
-      "ObjectiveId": "OBJ001",
-      "Goal": 3,
-      "Reward": { "amount": 10, "type": "currency", "typeInfo": "gems" }
-    }
-  ],
+  "MissionObjectives": [],
   "LocalNotifications": {},
   "EndOfMatchReward": {},
   "Shards": { "Shards": [], "ShardData": {} },
