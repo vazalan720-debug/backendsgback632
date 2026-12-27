@@ -56,8 +56,8 @@ const UserSchema = new mongoose.Schema({
   stumbleId: String,
   country: { type: String, default: 'BR' },
   name: { type: String, default: 'Player' },
-  level: { type: Number, default: 3 },
-  xp: { type: Number, default: 0 },
+  level: { type: Number, default: 4 },
+  xp: { type: Number, default: 200 },
   trophies: { type: Number, default: 1000 },
   crowns: { type: Number, default: 10 },
   passStars: { type: Number, default: 75 },
@@ -75,25 +75,22 @@ function defaultBalances() {
   return {
     Coins: 50000, Gems: 50000, Tokens: 50000, StumbleTokens: 50000,
     Shards: 50000, Keys: 50, Dust: 50000, Crowns: 10, Trophies: 1000,
-    coins: 50000, gems: 50000, tokens: 50000, stumbleTokens: 50000
+    coins: 50000, gems: 50000, tokens: 50000, stumbleTokens: 50000,
+    shards: 50000, keys: 50, dust: 50000
   };
 }
 
-// EquippedCosmetics no formato esperado pelo cliente
+// Formato simples que renderiza o boneco no Lobby/Profile/Customize
 function defaultEquipped() {
   return {
-    Skin: 'SKIN1',
+    Skin: 'DEFAULT',
     Color: 'COLOR1',
     Animation: 'animation1',
     Footsteps: 'footsteps_smoke',
     Emote1: 'emote_happy',
     Emote2: 'emote_cry',
     Emote3: 'emote_hi',
-    Emote4: 'emote_gg',
-    ActionEmote1: '',
-    ActionEmote2: '',
-    ActionEmote3: '',
-    ActionEmote4: ''
+    Emote4: 'emote_gg'
   };
 }
 
@@ -106,8 +103,8 @@ function defaultUser(deviceId, stumbleId) {
     stumbleId: stumbleId || key,
     country: 'BR',
     name: 'Player_' + short,
-    level: 3,
-    xp: 0,
+    level: 4,
+    xp: 200,
     trophies: 1000,
     crowns: 10,
     passStars: 75,
@@ -133,8 +130,8 @@ async function getUser(deviceId, stumbleId) {
           stumbleId: stumbleId || key,
           country: 'BR',
           name: memUser.name,
-          level: 3,
-          xp: 0,
+          level: 4,
+          xp: 200,
           trophies: 1000,
           crowns: 10,
           passStars: 75,
@@ -171,8 +168,8 @@ function buildUserPayload(u, deviceId, stumbleId) {
   const id = String(u._id || u.deviceId || deviceId);
   const bal = Object.assign(defaultBalances(), u.balances || {});
   const eq = Object.assign(defaultEquipped(), u.equipped || {});
-  const lvl = u.level || 3;
-  const xp = u.xp || 0;
+  const lvl = u.level || 4;
+  const xp = u.xp || 200;
   const trophies = u.trophies != null ? u.trophies : 1000;
   const crowns = u.crowns != null ? u.crowns : 10;
   const passStars = u.passStars != null ? u.passStars : 75;
@@ -193,7 +190,7 @@ function buildUserPayload(u, deviceId, stumbleId) {
     balances: bal, Balances: bal,
     equipped: eq, Equipped: eq,
     EquippedCosmetics: eq,
-    Skins: ['SKIN1'],
+    Skins: ['DEFAULT'],
     Footsteps: ['footsteps_smoke'],
     Animations: ['animation1'],
     Emotes: ['emote_happy', 'emote_cry', 'emote_hi', 'emote_gg'],
@@ -212,14 +209,25 @@ function loginResponse(u, deviceId, stumbleId) {
   return {
     success: true, Success: true,
     User: userObj,
+    user: userObj,
     TermsOfServiceAccepted: true,
     PhotonJwt: ph,
+    photonJwt: ph,
+    PhotonToken: ph,
     ScopelyId: id,
     FeatureFlags: {},
     EquippedCosmetics: userObj.EquippedCosmetics,
     HelpshiftUserIdentity: null,
     RewardHash: rewardHash,
-    SharedHash: sharedHash
+    SharedHash: sharedHash,
+    Balances: userObj.Balances,
+    balances: userObj.Balances,
+    Id: id,
+    id: id,
+    DeviceId: userObj.DeviceId,
+    StumbleId: userObj.StumbleId,
+    Name: userObj.Name,
+    Country: userObj.Country
   };
 }
 
@@ -257,7 +265,11 @@ app.post(['/user-equipped-cosmetics/update', '/user-equipped-cosmetics/update/']
   const ph = makeJwt(String(u._id || deviceId), { deviceId, country: u.country || 'BR' });
   res.status(200).json({
     EquippedCosmetics: eq,
+    equippedCosmetics: eq,
+    equipped: eq,
+    Equipped: eq,
     PhotonJwt: ph,
+    photonJwt: ph,
     success: true, Success: true
   });
 });
@@ -266,7 +278,7 @@ app.get(['/user/profile', '/user/profile/', '/user/profile/:id'], async (req, re
   const id = req.params.id || req.query.id || req.query.deviceId || 'unknown';
   const u = await getUser(id);
   const userObj = buildUserPayload(u, u.deviceId || id, u.stumbleId);
-  res.status(200).json({ User: userObj });
+  res.status(200).json({ User: userObj, user: userObj });
 });
 
 app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => {
@@ -281,12 +293,16 @@ app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => 
 });
 
 // MISSÕES: Estrutura exata para parar o carregamento infinito
-app.get(['/missions', '/missions/', '/user/missions', '/user/missions/'], (_req, res) => {
+app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missionx', '/missionx/'], (_req, res) => {
   res.status(200).json({
     MissionsProgressionsUpdated: [],
     MissionsAutoClaimedData: [],
     SegmentedMissions: [],
-    MilestonesAutoClaimedData: []
+    MilestonesAutoClaimedData: [],
+    missions: [],
+    Missions: [],
+    success: true,
+    Success: true
   });
 });
 
@@ -303,22 +319,32 @@ app.get(['/tournaments', '/tournaments/', '/tournamentx', '/tournamentx/'], (_re
   res.status(200).json({ tournaments: t, Tournaments: t });
 });
 
-// BATTLE PASS: Retorna os dados do passe do jogador
 app.get(['/battlepass', '/battlepass/', '/battlepass/state'], async (req, res) => {
   const deviceId = req.query.deviceId || req.query.id || 'unknown';
   const u = await getUser(deviceId);
   res.status(200).json({
+    battlePass: sharedData.BattlePass || {},
+    BattlePass: sharedData.BattlePass || {},
+    battlePasses: sharedData.BattlePassesV3 || sharedData.BattlePasses || [],
+    BattlePasses: sharedData.BattlePassesV3 || sharedData.BattlePasses || [],
     BattlePassesV3: sharedData.BattlePassesV3 || [],
-    BattlePasses: sharedData.BattlePasses || [],
     Stars: u.passStars != null ? u.passStars : 75,
+    stars: u.passStars != null ? u.passStars : 75,
+    PassStars: u.passStars != null ? u.passStars : 75,
+    BattlePassStars: u.passStars != null ? u.passStars : 75,
     Tier: u.battlePassTier || 1,
+    tier: u.battlePassTier || 1,
+    Level: u.battlePassTier || 1,
+    level: u.battlePassTier || 1,
     IsPremium: true,
+    IsPremiumPass: true,
+    HasPremium: true,
     HasPremiumPass: true
   });
 });
 
 app.post(['/battlepass/claim', '/battlepass/claim/', '/battlepass/claimv2'], (_req, res) => {
-  res.status(200).json({ success: true, Success: true });
+  res.status(200).json({ success: true, Success: true, Claimed: true, claimed: true });
 });
 
 app.post(['/photon/auth', '/photon/auth/'], async (req, res) => {
@@ -326,23 +352,60 @@ app.post(['/photon/auth', '/photon/auth/'], async (req, res) => {
   const deviceId = b.deviceId || b.DeviceId || b.Id || 'unknown-device';
   const u = await getUser(deviceId);
   const ph = makeJwt(u.deviceId || deviceId, { deviceId: u.deviceId || deviceId, stumbleId: u.stumbleId || deviceId, country: u.country || 'BR' });
-  res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph });
+  res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph, PhotonJwt: ph });
 });
 
 app.get('/photon/get', (_req, res) => {
   const ph = makeJwt('anon', { deviceId: 'anon', country: 'BR' });
-  res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph });
+  res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph, PhotonJwt: ph });
 });
 
 // Economy / Round fallbacks
-app.post(['/economy/purchase/:itemId', '/economy/purchaseskinv2/:id', '/economy/purchaserandomskinv4/:minTier', '/economy/skindrop/:category/:count'], (_req, res) => {
+app.post([
+  '/economy/purchase/:itemId',
+  '/economy/purchaseskinv2/:id',
+  '/economy/purchaserandomskinv4/:minTier',
+  '/economy/skindrop/:category/:count',
+  '/economy/rewardpack/claim/:name',
+  '/economy/luckyspin/:id'
+], (_req, res) => {
   res.status(200).json({ success: true, Success: true });
 });
-app.get(['/economy/rewardpack/give/:name'], (_req, res) => {
+
+app.get(['/economy/rewardpack/give/:name', '/economy/purchases/:id'], (_req, res) => {
   res.status(200).json({ success: true, Success: true });
 });
-app.post(['/round/check'], (_req, res) => res.status(200).json({ Valid: true }));
-app.get(['/round/finish/:round', '/round/finishv2/:round'], (_req, res) => res.status(200).json({ success: true, Success: true }));
+
+app.post(['/round/check'], (_req, res) => res.status(200).json({ Valid: true, valid: true, success: true }));
+app.get(['/round/finish/:round', '/round/finishv2/:round', '/round/finish'], (_req, res) => {
+  res.status(200).json({ success: true, Success: true });
+});
+
+// Middleware curinga para qualquer rota de missão/evento/passe que não tenha sido capturada
+app.use((req, res, next) => {
+  const u = req.originalUrl.toLowerCase();
+  if (u.includes('mission')) {
+    return res.status(200).json({
+      MissionsProgressionsUpdated: [],
+      MissionsAutoClaimedData: [],
+      SegmentedMissions: [],
+      MilestonesAutoClaimedData: []
+    });
+  }
+  if (u.includes('battlepass') || u.includes('pass')) {
+    return res.status(200).json({
+      BattlePassesV3: sharedData.BattlePassesV3 || [],
+      Stars: 75, Tier: 1, IsPremium: true
+    });
+  }
+  if (u.includes('event')) {
+    return res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [] });
+  }
+  if (u.includes('tournament')) {
+    return res.status(200).json({ tournaments: [], Tournaments: [] });
+  }
+  next();
+});
 
 app.get('/bots', (_req, res) => res.status(200).json({ bots: [] }));
 app.get('/health', (_req, res) => res.status(200).json({ ok: true, db: dbReady, shared: sharedHash }));
