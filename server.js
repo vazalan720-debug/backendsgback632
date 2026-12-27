@@ -3,18 +3,24 @@ require('dotenv').config();
 const express = require('express');
 const jwt = require('jsonwebtoken');
 const mongoose = require('mongoose');
+const crypto = require('crypto');
+const fs = require('fs');
+const path = require('path');
 
 const app = express();
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 
-// Normaliza // nas rotas
+app.use((req, _res, next) => {
+  console.log(`[REQ] ${req.method} ${req.originalUrl} body=${JSON.stringify(req.body || {})}`);
+  next();
+});
+
 app.use((req, _res, next) => {
   req.url = req.url.replace(/\/{2,}/g, '/');
   next();
 });
 
-// CORS
 app.use((req, res, next) => {
   res.header('Access-Control-Allow-Origin', '*');
   res.header('Access-Control-Allow-Headers', '*');
@@ -22,6 +28,20 @@ app.use((req, res, next) => {
   if (req.method === 'OPTIONS') return res.sendStatus(200);
   next();
 });
+
+// ---------- Carrega shared.json ----------
+let sharedData = {};
+let sharedHash = '';
+try {
+  const sharedPath = path.join(__dirname, 'shared.json');
+  sharedData = JSON.parse(fs.readFileSync(sharedPath, 'utf8'));
+  sharedHash = 'sha256:' + crypto.createHash('sha256').update(JSON.stringify(sharedData)).digest('hex');
+  console.log('[SHARED] shared.json carregado, hash =', sharedHash);
+} catch (e) {
+  console.warn('[SHARED] shared.json não encontrado, usando fallback vazio:', e.message);
+  sharedData = { Skins: [], Emotes: [], BattlePassesV3: [], Events: [], Missions: [] };
+  sharedHash = 'sha256:' + crypto.createHash('sha256').update(JSON.stringify(sharedData)).digest('hex');
+}
 
 const MONGODB_URI = process.env.MONGODB_URI ||
   'mongodb://vazalan720_db_user:kzMdx2AKMktgfPtf@ac-wl0iwws-shard-00-00.qkbdpus.mongodb.net:27017,ac-wl0iwws-shard-00-01.qkbdpus.mongodb.net:27017,ac-wl0iwws-shard-00-02.qkbdpus.mongodb.net:27017/?ssl=true&replicaSet=atlas-l6oo58-shard-0&authSource=admin';
@@ -43,6 +63,10 @@ const UserSchema = new mongoose.Schema({
 const UserModel = mongoose.models.User || mongoose.model('User', UserSchema);
 const mem = new Map();
 
+function sha256(s) {
+  return crypto.createHash('sha256').update(String(s)).digest('hex');
+}
+
 function defaultUser(deviceId, stumbleId) {
   const key = deviceId || stumbleId || 'anon';
   return {
@@ -57,12 +81,8 @@ function defaultUser(deviceId, stumbleId) {
 
 async function getUser(deviceId, stumbleId) {
   const key = deviceId || stumbleId || 'anon';
-
-  if (!mem.has(key)) {
-    mem.set(key, defaultUser(key, stumbleId));
-  }
+  if (!mem.has(key)) mem.set(key, defaultUser(key, stumbleId));
   const memUser = mem.get(key);
-
   if (!dbReady) return memUser;
 
   try {
@@ -80,11 +100,7 @@ async function getUser(deviceId, stumbleId) {
       },
       { new: true, upsert: true }
     ).lean();
-
-    if (user) {
-      mem.set(key, user);
-      return user;
-    }
+    if (user) { mem.set(key, user); return user; }
   } catch (e) {
     console.warn('[DB] getUser erro, usando memória:', e.message);
   }
@@ -93,15 +109,8 @@ async function getUser(deviceId, stumbleId) {
 
 function makeJwt(id, extra = {}) {
   const now = Math.floor(Date.now() / 1000);
-  const payload = {
-    sub: String(id),
-    iat: now,
-    exp: now + 3600,
-    iss: 'sg-backend',
-    ...extra
-  };
   return jwt.sign(
-    payload,
+    { sub: String(id), iat: now, exp: now + 3600, iss: 'sg-backend', ...extra },
     process.env.PHOTON_SECRET || process.env.JWT_SECRET || 'sg-night-secret',
     { algorithm: 'HS256' }
   );
@@ -109,127 +118,112 @@ function makeJwt(id, extra = {}) {
 
 function loginResponse(u, deviceId, stumbleId) {
   const id = String(u._id || u.deviceId || deviceId);
-  const ph = makeJwt(id, {
-    deviceId: deviceId || id,
-    stumbleId: stumbleId || id,
-    country: u.country || 'BR'
-  });
+  const ph = makeJwt(id, { deviceId: deviceId || id, stumbleId: stumbleId || id, country: u.country || 'BR' });
   const bal = u.balances || { coins: 999999, gems: 999999, tokens: 999999 };
+  const rewardHash = 'sha256:' + sha256(`reward-${id}`);
+
+  const userObj = {
+    id, Id: id,
+    deviceId: deviceId || id, DeviceId: deviceId || id,
+    stumbleId: stumbleId || id, StumbleId: stumbleId || id,
+    name: u.name || 'Player', Name: u.name || 'Player',
+    country: u.country || 'BR', Country: u.country || 'BR',
+    balances: bal, Balances: bal
+  };
 
   return {
-    success: true,
-    Success: true,
-    id,
-    Id: id,
-    deviceId: deviceId || id,
-    DeviceId: deviceId || id,
-    stumbleId: stumbleId || id,
-    StumbleId: stumbleId || id,
-    name: u.name || 'Player',
-    Name: u.name || 'Player',
-    country: u.country || 'BR',
-    Country: u.country || 'BR',
-    balances: bal,
-    Balances: bal,
-    user: {
-      id,
-      Id: id,
-      deviceId: deviceId || id,
-      DeviceId: deviceId || id,
-      stumbleId: stumbleId || id,
-      StumbleId: stumbleId || id,
-      name: u.name || 'Player',
-      Name: u.name || 'Player',
-      country: u.country || 'BR',
-      Country: u.country || 'BR',
-      balances: bal,
-      Balances: bal
-    },
-    User: {
-      Id: id,
-      DeviceId: deviceId || id,
-      StumbleId: stumbleId || id,
-      Name: u.name || 'Player',
-      Country: u.country || 'BR',
-      Balances: bal
-    },
-    RewardHash: 'sha256:placeholder-reward',
-    SharedHash: 'sha256:placeholder-shared',
-    photonJwt: ph,
-    PhotonToken: ph,
-    token: ph,
-    Token: ph,
-    SessionToken: ph
+    success: true, Success: true,
+    id, Id: id,
+    deviceId: deviceId || id, DeviceId: deviceId || id,
+    stumbleId: stumbleId || id, StumbleId: stumbleId || id,
+    name: u.name || 'Player', Name: u.name || 'Player',
+    country: u.country || 'BR', Country: u.country || 'BR',
+    balances: bal, Balances: bal,
+    user: userObj, User: userObj,
+    RewardHash: rewardHash,
+    SharedHash: sharedHash,
+    photonJwt: ph, PhotonToken: ph, token: ph, Token: ph, SessionToken: ph
   };
 }
 
 // ---------- ENDPOINTS ----------
 
-// Login
 app.post(['/user/login/', '/user/login'], async (req, res) => {
   const b = req.body || {};
   const deviceId = b.deviceId || b.DeviceId || b.Id || b.id || 'unknown-device';
   const stumbleId = b.stumbleId || b.StumbleId || null;
   const country = b.country || b.Country || 'BR';
-
   const u = await getUser(deviceId, stumbleId);
   u.country = country;
-
   res.status(200).json(loginResponse(u, deviceId, stumbleId));
 });
 
-// Cosméticos equipados
 app.post(['/user-equipped-cosmetics/update', '/user-equipped-cosmetics/update/'], async (req, res) => {
   const b = req.body || {};
   const deviceId = b.deviceId || b.DeviceId || b.Id || 'unknown-device';
   const u = await getUser(deviceId);
   u.equipped = b.equipped || b.Equipped || {};
-
-  if (dbReady) {
-    try {
-      await UserModel.updateOne({ deviceId }, { $set: { equipped: u.equipped, updatedAt: new Date() } });
-    } catch (e) {
-      console.warn('[DB] update equipped erro:', e.message);
-    }
-  }
-
-  res.status(200).json({
-    success: true,
-    Success: true,
-    equipped: u.equipped,
-    Equipped: u.equipped
-  });
+  res.status(200).json({ success: true, Success: true, equipped: u.equipped, Equipped: u.equipped });
 });
 
-// Config do usuário
 app.get(['/user/config', '/user/config/', '/user/configuration', '/user/configuration/'], (_req, res) => {
   res.status(200).json({
-    success: true,
-    flags: {
-      enableUpdateCheck: false,
-      enableConsentFlow: false,
-      enableAddressables: false,
-      enableDownloader: false
-    },
+    success: true, Success: true,
+    flags: { enableUpdateCheck: false, enableConsentFlow: false, enableAddressables: false, enableDownloader: false },
     configuration: {}
   });
 });
 
-// Shared
+// Shared data completo
 app.get('/shared/:version/:type', (req, res) => {
+  const { version, type } = req.params;
+
+  // Se pedir um tipo específico, devolve só a chave correspondente
+  const map = {
+    skins: 'Skins',
+    skin: 'Skins',
+    emotes: 'Emotes',
+    emote: 'Emotes',
+    battlepass: 'BattlePassesV3',
+    battlepasses: 'BattlePassesV3',
+    events: 'Events',
+    event: 'Events',
+    missions: 'Missions',
+    mission: 'Missions'
+  };
+
+  const key = map[type.toLowerCase()];
+  if (key && sharedData[key]) {
+    return res.status(200).json(sharedData[key]);
+  }
+
+  res.status(200).json(sharedData);
+});
+
+app.get('/shared/*', (_req, res) => res.status(200).json(sharedData));
+
+// Eventos
+app.get(['/events', '/events/', '/user/events', '/user/events/'], (_req, res) => {
+  res.status(200).json({ events: sharedData.Events || [], Events: sharedData.Events || [] });
+});
+
+// Missões
+app.get(['/missions', '/missions/', '/user/missions', '/user/missions/'], (_req, res) => {
+  res.status(200).json({ missions: sharedData.Missions || [], Missions: sharedData.Missions || [] });
+});
+
+// Battle Pass
+app.get(['/battlepass', '/battlepass/', '/battlepass/state'], (_req, res) => {
   res.status(200).json({
-    version: req.params.version,
-    type: req.params.type,
-    items: [],
-    cosmetics: []
+    battlePasses: sharedData.BattlePassesV3 || [],
+    BattlePasses: sharedData.BattlePassesV3 || []
   });
 });
 
-app.get('/shared/*', (_req, res) => {
-  res.status(200).json({ cosmetics: [] });
+app.post(['/battlepass/claim', '/battlepass/claim/', '/battlepass/claimv2'], (_req, res) => {
+  res.status(200).json({ success: true, Success: true });
 });
 
-// Photon
 app.post(['/photon/auth', '/photon/auth/'], async (req, res) => {
   const b = req.body || {};
   const deviceId = b.deviceId || b.DeviceId || b.Id || 'unknown-device';
@@ -247,19 +241,14 @@ app.get('/photon/get', (_req, res) => {
   res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph });
 });
 
-// Bots
 app.get('/bots', (_req, res) => res.status(200).json({ bots: [] }));
+app.get('/health', (_req, res) => res.status(200).json({ ok: true, db: dbReady, shared: sharedHash }));
 
-// Healthcheck
-app.get('/health', (_req, res) => res.status(200).json({ ok: true, db: dbReady }));
-
-// Erro interno nunca devolve 500 pro Unity
 app.use((err, _req, res, _next) => {
   console.error('[ERR]', err);
   res.status(200).json({ success: false, error: err.message });
 });
 
-// Fallback: qualquer rota desconhecida devolve 200 {}
 app.use((_req, res) => res.status(200).json({}));
 
 const PORT = process.env.PORT || 8080;
