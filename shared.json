@@ -23,42 +23,85 @@
     "ThemeName": "Default",
     "PremiumCost": 500,
     "TierCost": 30,
-    "PassID": 1,
-    "ShopOfferID": "battlepass_1",
-    "Tiers": []
+    "PassID": 21,
+    "ShopOfferID": "battlepass_21",
+    "Tiers": [
+      {
+        "PremiumReward": [
+          { "amount": 1, "type": "skin", "typeInfo": "SKIN821" }
+        ],
+        "FreeReward": [
+          { "amount": 50, "type": "currency", "typeInfo": "gems" }
+        ],
+        "Tokens": 100
+      },
+      {
+        "PremiumReward": [
+          { "amount": 1, "type": "emote", "typeInfo": "Emote254" }
+        ],
+        "FreeReward": [
+          { "amount": 500, "type": "currency", "typeInfo": "coins" }
+        ],
+        "Tokens": 200
+      }
+    ]
   },
-  "BattlePasses": [],
+  "BattlePasses": [
+    {
+      "Title": "STUMBLE_PASS",
+      "ThemeName": "Default",
+      "PremiumCost": 500,
+      "TierCost": 30,
+      "PassID": 21,
+      "ShopOfferID": "battlepass_21",
+      "Tiers": [
+        {
+          "PremiumReward": [
+            { "amount": 1, "type": "skin", "typeInfo": "SKIN821" }
+          ],
+          "FreeReward": [
+            { "amount": 50, "type": "currency", "typeInfo": "gems" }
+          ],
+          "Tokens": 100
+        },
+        {
+          "PremiumReward": [
+            { "amount": 1, "type": "emote", "typeInfo": "Emote254" }
+          ],
+          "FreeReward": [
+            { "amount": 500, "type": "currency", "typeInfo": "coins" }
+          ],
+          "Tokens": 200
+        }
+      ]
+    }
+  ],
   "BattlePassesV3": [
     {
       "PassID": 21,
       "Title": "STUMBLE_PASS",
+      "ThemeName": "Default",
+      "PremiumCost": 500,
+      "TierCost": 30,
+      "ShopOfferID": "battlepass_21",
       "Tiers": [
         {
-          "FreeReward": [
-            { "Amount": 1, "Type": "CURRENCY", "TypeInfo": "gems" }
-          ],
           "PremiumReward": [
-            { "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN821" }
+            { "amount": 1, "type": "skin", "typeInfo": "SKIN821" }
           ],
-          "Tokens": 2520
+          "FreeReward": [
+            { "amount": 50, "type": "currency", "typeInfo": "gems" }
+          ],
+          "Tokens": 100
         },
         {
-          "FreeReward": [
-            { "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN798" }
-          ],
           "PremiumReward": [
-            { "Amount": 1, "Type": "EMOTE", "TypeInfo": "Emote254" }
+            { "amount": 1, "type": "emote", "typeInfo": "Emote254" }
           ],
-          "Tokens": 2690
-        },
-        {
           "FreeReward": [
-            { "Amount": 50, "Type": "CURRENCY", "TypeInfo": "gems" }
+            { "amount": 500, "type": "currency", "typeInfo": "coins" }
           ],
-          "PremiumReward": [
-            { "Amount": 1, "Type": "CURRENCY", "TypeInfo": "dust" }
-          ],
-          "Tokens": 0
+          "Tokens": 200
         }
       ]
     }
@@ -108,21 +151,23 @@
     { "RequiredXP": 600 }
   ],
   "Skins_v4": [
-    { "ID": "SKIN1", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null },
-    { "ID": "SKIN821", "hidden": false, "NoGacha": false, "FriendlyName": "Special Skin", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": null },
-    { "ID": "SKIN798", "hidden": false, "NoGacha": false, "FriendlyName": "Epic Skin", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": null }
+    { "ID": "DEFAULT", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN821", "hidden": false, "NoGacha": false, "FriendlyName": "Special Skin", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN798", "hidden": false, "NoGacha": false, "FriendlyName": "Epic Skin", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN1", "hidden": false, "NoGacha": false, "FriendlyName": "Stumble Skin", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
   ],
   "Footsteps_v2": [
-    { "ID": "footsteps_smoke", "hidden": false, "NoGacha": false, "FriendlyName": "Default Footsteps", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+    { "ID": "footsteps_smoke", "hidden": false, "NoGacha": false, "FriendlyName": "Default Footsteps", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
   ],
   "Emotes_v2": [
-    { "ID": "emote_happy", "hidden": false, "NoGacha": false, "FriendlyName": "Happy", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null },
-    { "ID": "emote_cry", "hidden": false, "NoGacha": false, "FriendlyName": "Cry", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null },
-    { "ID": "emote_hi", "hidden": false, "NoGacha": false, "FriendlyName": "Hi", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null },
-    { "ID": "emote_gg", "hidden": false, "NoGacha": false, "FriendlyName": "GG", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+    { "ID": "emote_happy", "hidden": false, "NoGacha": false, "FriendlyName": "Happy", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "emote_cry", "hidden": false, "NoGacha": false, "FriendlyName": "Cry", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "emote_hi", "hidden": false, "NoGacha": false, "FriendlyName": "Hi", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "emote_gg", "hidden": false, "NoGacha": false, "FriendlyName": "GG", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "Emote254", "hidden": false, "NoGacha": false, "FriendlyName": "Taunt", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 }
   ],
   "Animations_v2": [
-    { "ID": "animation1", "hidden": false, "NoGacha": false, "FriendlyName": "Idle", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": null }
+    { "ID": "animation1", "hidden": false, "NoGacha": false, "FriendlyName": "Idle", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
   ],
   "RoundLevels_v2": [],
   "RoundRewards": [],
@@ -197,9 +242,23 @@
   "GameEventProgressions": [],
   "GameEventXPTypes": [],
   "GameEventsLeaderboardRewards": [],
-  "Missions": [],
+  "Missions": [
+    {
+      "Id": "MISSION001",
+      "Name": "Play 3 matches",
+      "Title": "Play 3 matches",
+      "Description": "Play 3 matches",
+      "Type": "Daily"
+    }
+  ],
   "MissionRequirementTypes": [],
-  "MissionObjectives": [],
+  "MissionObjectives": [
+    {
+      "Id": "OBJ001",
+      "Goal": 3,
+      "Reward": { "amount": 10, "type": "currency", "typeInfo": "gems" }
+    }
+  ],
   "LocalNotifications": {},
   "EndOfMatchReward": {},
   "Shards": {},
