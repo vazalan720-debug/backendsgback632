@@ -25,13 +25,9 @@
       "BonusLevelUpCost": 0,
       "BonusMaxLevel": 0,
       "Bundles": {
-        "Bundles": [
-          { "IsFirstSpecialRewardIncluded": true, "Name": "pass_bundle_1", "Title": "STUMBLE_PASS_OFFERS_OFFER_1" }
-        ],
+        "Bundles": [{ "IsFirstSpecialRewardIncluded": true, "Name": "pass_bundle_1", "Title": "STUMBLE_PASS_OFFERS_OFFER_1" }],
         "DefaultBundle": 0,
-        "RewardsShown": [
-          { "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN1" }, "ShowAsCard": false }
-        ]
+        "RewardsShown": [{ "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN1" }, "ShowAsCard": false }]
       },
       "Content": {
         "Pages": [
