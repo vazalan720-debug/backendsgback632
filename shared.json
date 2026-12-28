@@ -100,10 +100,10 @@
     "OfferPopupMinSeconds": 0,
     "Offers_v2": [],
     "Gachas": [],
-    "LuckySpinWheel": null,
-    "ClassicSpinWheel": null,
+    "LuckySpinWheel": {},
+    "ClassicSpinWheel": {},
     "LuckySpinWheelPurchasableItems": [],
-    "CreatorCode": null,
+    "CreatorCode": {},
     "BattlePass": []
   },
   "MatchmakingPools": [
@@ -217,33 +217,3 @@
   "MissionObjectives": [],
   "LocalNotifications": {},
   "EndOfMatchReward": {},
-  "Shards": { "Shards": [], "ShardData": {} },
-  "Themes": {},
-  "CurrencyMetadata": {
-    "coins": { "Name": "Coins" },
-    "gems": { "Name": "Gems" },
-    "tokens": { "Name": "Stumble Tokens" },
-    "dust": { "Name": "Dust" }
-  },
-  "LootBoxes": { "LootBoxes": [], "LootTables": {} },
-  "TournamentXConfig": {
-    "Tournaments": [
-      {
-        "Id": "TOURNEY001",
-        "TournamentId": "TOURNEY001",
-        "Name": "Stumble Tournament",
-        "Title": "Stumble Tournament",
-        "DisplayName": "Stumble Tournament",
-        "Description": "Torneio ativo",
-        "StartTime": "2026-01-01T00:00:00Z",
-        "StartDate": "2026-01-01T00:00:00Z",
-        "EndTime": "2026-12-31T23:59:59Z",
-        "EndDate": "2026-12-31T23:59:59Z",
-        "Enabled": true,
-        "IsEnabled": true
-      }
-    ]
-  },
-  "MessageRewards": [],
-  "_ugcSettings": {}
-}
