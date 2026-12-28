@@ -1,0 +1,56 @@
+{
+  "BattlePass": {
+    "Title": "STUMBLE_PASS",
+    "ThemeName": "Default",
+    "PremiumCost": 500,
+    "TierCost": 30,
+    "PassID": 21,
+    "ShopOfferID": "battlepass_21",
+    "Tiers": [
+      { "Tokens": 100, "FreeReward": [{ "amount": 50, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN1" }] },
+      { "Tokens": 200, "FreeReward": [{ "amount": 100, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 25, "type": "CURRENCY", "typeInfo": "gems" }] },
+      { "Tokens": 300, "FreeReward": [{ "amount": 15, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN2" }] },
+      { "Tokens": 400, "FreeReward": [{ "amount": 200, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 50, "type": "CURRENCY", "typeInfo": "gems" }] },
+      { "Tokens": 500, "FreeReward": [{ "amount": 20, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN3" }] },
+      { "Tokens": 600, "FreeReward": [{ "amount": 300, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 75, "type": "CURRENCY", "typeInfo": "gems" }] },
+      { "Tokens": 700, "FreeReward": [{ "amount": 25, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN4" }] },
+      { "Tokens": 800, "FreeReward": [{ "amount": 400, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 100, "type": "CURRENCY", "typeInfo": "gems" }] },
+      { "Tokens": 900, "FreeReward": [{ "amount": 30, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN5" }] },
+      { "Tokens": 1000, "FreeReward": [{ "amount": 500, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 150, "type": "CURRENCY", "typeInfo": "gems" }] }
+    ]
+  },
+  "BattlePasses": [],
+  "BattlePassesV3": [
+    {
+      "BonusLevelUpCost": 0,
+      "BonusMaxLevel": 0,
+      "Bundles": {
+        "Bundles": [
+          { "IsFirstSpecialRewardIncluded": true, "Name": "pass_bundle_1", "Title": "STUMBLE_PASS_OFFERS_OFFER_1" }
+        ],
+        "DefaultBundle": 0,
+        "RewardsShown": [
+          { "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN1" }, "ShowAsCard": false }
+        ]
+      },
+      "Content": {
+        "Pages": [
+          {
+            "HideUntilUnlocked": false,
+            "IsBonusPage": false,
+            "Sections": [
+              {
+                "Slots": [
+                  { "IsPremium": true, "Rewards": [{ "Amount": 50, "Type": "CURRENCY", "TypeInfo": "gems" }], "SlotCategory": "NORMAL", "UnlockCost": 70 },
+                  { "IsPremium": false, "Rewards": [{ "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN1" }], "SlotCategory": "NORMAL", "UnlockCost": 90 }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "PassID": 21,
+      "Title": "STUMBLE_PASS"
+    }
+  ]
+}
