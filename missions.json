@@ -67,13 +67,5 @@
     { "Type": "GAMEPLAY", "TypeInfo": "eliminations" },
     { "Type": "GAMEPLAY", "TypeInfo": "top3_finishes" }
   ],
-  "MissionObjectives": [
-    {
-      "Id": "OBJ001",
-      "Type": "DAILY",
-      "Milestones": [
-        { "MilestoneId": "MS001", "PointsToClaim": 3, "Rewards": [{ "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 50 }] }
-      ]
-    }
-  ]
+  "MissionObjectives": []
 }
