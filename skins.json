@@ -1,0 +1,14 @@
+{
+  "Skins_v4": [
+    { "ID": "SKIN1", "SkinID": "SKIN1", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN2", "SkinID": "SKIN2", "hidden": false, "NoGacha": false, "FriendlyName": "Stumbler 2", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN3", "SkinID": "SKIN3", "hidden": false, "NoGacha": false, "FriendlyName": "Ninja", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN4", "SkinID": "SKIN4", "hidden": false, "NoGacha": false, "FriendlyName": "Pirate", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN5", "SkinID": "SKIN5", "hidden": false, "NoGacha": false, "FriendlyName": "Robot", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN6", "SkinID": "SKIN6", "hidden": false, "NoGacha": false, "FriendlyName": "Knight", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN7", "SkinID": "SKIN7", "hidden": false, "NoGacha": false, "FriendlyName": "Astronaut", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN8", "SkinID": "SKIN8", "hidden": false, "NoGacha": false, "FriendlyName": "Zombie", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN9", "SkinID": "SKIN9", "hidden": false, "NoGacha": false, "FriendlyName": "Viking", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN10", "SkinID": "SKIN10", "hidden": false, "NoGacha": false, "FriendlyName": "Superhero", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 }
+  ]
+}
