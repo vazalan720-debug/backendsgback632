@@ -1,0 +1,60 @@
+{
+  "ShopDef": {
+    "GeneralConfig": { "RecommendedGemOfferID": "gems_1", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
+    "Categories": [
+      { "Header": "OFFERS", "Items": ["coins_1", "spin_1"], "Offers": [], "useGrid": false },
+      { "Header": "GEMS", "Items": ["gems_1"], "Offers": [], "useGrid": false },
+      { "Header": "SKINS", "Items": ["SKIN1", "SKIN2", "SKIN3", "SKIN4", "SKIN5"], "Offers": [], "useGrid": true }
+    ],
+    "OfferRotations_v2": [],
+    "OfferPopupMinSeconds": 0,
+    "Offers_v2": [
+      { "EndDateTime": "2027-12-31T23:59:59Z", "StartDateTime": "2026-01-01T00:00:00Z", "PurchasableItem": "coins_1", "Popup": false, "Version": "0.63.2", "Header": "Coins Pack", "Description": "500 Coins", "IsOneTimeOffer": false, "MaxBuyCount": 0, "Category": "OFFERS", "Priority": 1, "BackgroundColor": "#FFFFFF", "ShowDiscount": false, "Discount": "" },
+      { "EndDateTime": "2027-12-31T23:59:59Z", "StartDateTime": "2026-01-01T00:00:00Z", "PurchasableItem": "gems_1", "Popup": false, "Version": "0.63.2", "Header": "Gems Pack", "Description": "100 Gems", "IsOneTimeOffer": false, "MaxBuyCount": 0, "Category": "GEMS", "Priority": 2, "BackgroundColor": "#FFFFFF", "ShowDiscount": false, "Discount": "" },
+      { "EndDateTime": "2027-12-31T23:59:59Z", "StartDateTime": "2026-01-01T00:00:00Z", "PurchasableItem": "spin_1", "Popup": false, "Version": "0.63.2", "Header": "Lucky Spin", "Description": "1 Spin", "IsOneTimeOffer": false, "MaxBuyCount": 0, "Category": "OFFERS", "Priority": 3, "BackgroundColor": "#FF6B35", "ShowDiscount": false, "Discount": "" }
+    ],
+    "Gachas": [],
+    "LuckySpinWheel": {
+      "Id": "spin_1",
+      "ShopItemHeader": "Lucky Spin",
+      "ShopItemDescription": "Gire e ganhe prêmios!",
+      "ShopItemBackgroundImage": "",
+      "PopupHeader": "Roleta da Sorte",
+      "PopupSubHeader": "Teste sua sorte!",
+      "PopupDescription": "Gire a roleta para ganhar skins, gems e coins!",
+      "PopupBackgroundImage": "",
+      "SpinHeader": "GIRAR",
+      "LuckySpinWheelPurchasableItem": "spin_1",
+      "RotationItemList": ["SKIN1", "SKIN2", "SKIN3", "SKIN4", "SKIN5"],
+      "SpinVisualDropsList": ["SKIN1", "SKIN2", "SKIN3", "SKIN4", "SKIN5"],
+      "DropChancesVisuals": {},
+      "AdSpinCooldownSeconds": 300,
+      "GlobalResetTimeSeconds": 86400,
+      "RawGlobalResetTimeSeconds": 86400,
+      "GlobalResetTimeOffsetSeconds": 0,
+      "AdSpinMaxAmountPerCycle": 3,
+      "SpinMode": 0,
+      "Category": "OFFERS",
+      "Priority": 1
+    },
+    "ClassicSpinWheel": {},
+    "LuckySpinWheelPurchasableItems": [
+      {
+        "Name": "spin_1",
+        "rewards": [
+          { "chance": 0.1, "min": 1, "type": "SKIN", "typeInfo": "SKIN5", "image": "", "dropGroup": "" },
+          { "chance": 0.2, "min": 1, "type": "SKIN", "typeInfo": "SKIN3", "image": "", "dropGroup": "" },
+          { "chance": 0.3, "min": 50, "type": "CURRENCY", "typeInfo": "gems", "image": "", "dropGroup": "" },
+          { "chance": 0.4, "min": 200, "type": "CURRENCY", "typeInfo": "coins", "image": "", "dropGroup": "" }
+        ]
+      }
+    ],
+    "CreatorCode": {},
+    "BattlePass": []
+  },
+  "PurchasableItems": [
+    { "Name": "gems_1", "prices": [{ "amount": 100, "currency": "gems", "skuid": "" }], "rewards": [{ "chance": 1.0, "min": 100, "type": "CURRENCY", "typeInfo": "gems", "image": "", "dropGroup": "" }] },
+    { "Name": "coins_1", "prices": [{ "amount": 50, "currency": "coins", "skuid": "" }], "rewards": [{ "chance": 1.0, "min": 500, "type": "CURRENCY", "typeInfo": "coins", "image": "", "dropGroup": "" }] },
+    { "Name": "spin_1", "prices": [{ "amount": 30, "currency": "gems", "skuid": "" }], "rewards": [] }
+  ]
+}
