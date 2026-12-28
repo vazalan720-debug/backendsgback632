@@ -70,7 +70,7 @@ function defaultBalances() {
   };
 }
 
-// >>>>>> O CAMPO "id" NO ITEM É OBRIGATÓRIO. SEM ELE O PERSONAGEM FICA INVISÍVEL. <<<<<<
+// >>>>>> O CAMPO "id" NO ITEM E OBRIGATORIO. SEM ELE O PERSONAGEM FICA INVISIVEL. <<<<<<
 function defaultEquipped() {
   return {
     equippedItems: [
@@ -135,7 +135,7 @@ function makeJwt(id, extra = {}) {
   );
 }
 
-// >>>>>> A LISTA Skins DEVE BATER COM O shared.json. SEM IDs FANTASMA. <<<<<<
+// >>>>>> Skins/Footsteps/Emotes/Animations DEVEM bater com o shared.json. <<<<<<
 function buildUserPayload(u, deviceId, stumbleId) {
   const id = String(u.id || u.deviceId || deviceId);
   const bal = Object.assign(defaultBalances(), u.balances || {});
@@ -183,7 +183,7 @@ function loginResponse(u, deviceId, stumbleId) {
 }
 
 app.get('/debug/shared', (_req, res) => res.status(200).json({ sharedHash, sharedData }));
-app.get('/debug/login', async (req, res) => {
+app.get('/debug/login', async (_req, res) => {
   const u = await getUser('debug-device');
   res.status(200).json(loginResponse(u, 'debug-device', null));
 });
@@ -281,15 +281,4 @@ app.use((req, res, next) => {
   const u = req.originalUrl.toLowerCase();
   if (u.includes('mission')) return res.status(200).json({ MissionsProgressionsUpdated: [], MissionsAutoClaimedData: [], SegmentedMissions: [], MilestonesAutoClaimedData: [] });
   if (u.includes('battlepass') || u.includes('pass')) return res.status(200).json({ BattlePassesV3: sharedData.BattlePassesV3 || [], Stars: 75, Tier: 1, IsPremium: true });
-  if (u.includes('event')) return res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [] });
-  if (u.includes('tournament')) return res.status(200).json({ tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [], Tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [] });
-  next();
-});
-
-app.get('/bots', (_req, res) => res.status(200).json({ bots: [] }));
-app.get('/health', (_req, res) => res.status(200).json({ ok: true, db: dbReady, shared: sharedHash }));
-app.use((err, _req, res, _next) => { console.error('[ERR]', err); res.status(200).json({ success: false, error: err.message }); });
-app.use((_req, res) => res.status(200).json({}));
-
-const PORT = process.env.PORT || 8080;
-app.listen(PORT, '0.0.0.0', () => console.log(`Backend rodando na porta ${PORT}`));
+  if (u.includes('event')) return res.status(200).json({ events
