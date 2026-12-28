@@ -1,0 +1,79 @@
+{
+  "Missions": [
+    {
+      "Id": "MISSION001",
+      "Type": "DAILY",
+      "Category": "DAILY",
+      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "Rewards": [
+        { "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 50, "duplicateCurrencyAmount": 0, "duplicateCurrency": "" }
+      ],
+      "RewardPriorities": [],
+      "MinVersion": "0.63.2",
+      "MissionRequirementsAmount": 1,
+      "MissionRequirements": [
+        { "RequirementId": "REQ001", "Amount": 3, "Type": "GAMEPLAY", "TypeInfo": "wins", "ToolTip": "Vença 3 partidas" }
+      ],
+      "EventId": "",
+      "SkipCost": 10,
+      "StartDate": "2026-01-01T00:00:00Z",
+      "EndDate": "2027-12-31T23:59:59Z",
+      "Segmented": false
+    },
+    {
+      "Id": "MISSION002",
+      "Type": "DAILY",
+      "Category": "DAILY",
+      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "Rewards": [
+        { "Type": "CURRENCY", "TypeInfo": "coins", "Amount": 200, "duplicateCurrencyAmount": 0, "duplicateCurrency": "" }
+      ],
+      "RewardPriorities": [],
+      "MinVersion": "0.63.2",
+      "MissionRequirementsAmount": 1,
+      "MissionRequirements": [
+        { "RequirementId": "REQ002", "Amount": 5, "Type": "GAMEPLAY", "TypeInfo": "games_played", "ToolTip": "Jogue 5 partidas" }
+      ],
+      "EventId": "",
+      "SkipCost": 10,
+      "StartDate": "2026-01-01T00:00:00Z",
+      "EndDate": "2027-12-31T23:59:59Z",
+      "Segmented": false
+    },
+    {
+      "Id": "MISSION003",
+      "Type": "DAILY",
+      "Category": "DAILY",
+      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "Rewards": [
+        { "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 25, "duplicateCurrencyAmount": 0, "duplicateCurrency": "" }
+      ],
+      "RewardPriorities": [],
+      "MinVersion": "0.63.2",
+      "MissionRequirementsAmount": 1,
+      "MissionRequirements": [
+        { "RequirementId": "REQ003", "Amount": 10, "Type": "GAMEPLAY", "TypeInfo": "eliminations", "ToolTip": "Elimine 10 jogadores" }
+      ],
+      "EventId": "",
+      "SkipCost": 10,
+      "StartDate": "2026-01-01T00:00:00Z",
+      "EndDate": "2027-12-31T23:59:59Z",
+      "Segmented": false
+    }
+  ],
+  "MissionRequirementTypes": [
+    { "Type": "GAMEPLAY", "TypeInfo": "wins" },
+    { "Type": "GAMEPLAY", "TypeInfo": "games_played" },
+    { "Type": "GAMEPLAY", "TypeInfo": "eliminations" },
+    { "Type": "GAMEPLAY", "TypeInfo": "top3_finishes" }
+  ],
+  "MissionObjectives": [
+    {
+      "Id": "OBJ001",
+      "Type": "DAILY",
+      "Milestones": [
+        { "MilestoneId": "MS001", "PointsToClaim": 3, "Rewards": [{ "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 50 }] }
+      ]
+    }
+  ]
+}
