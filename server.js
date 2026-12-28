@@ -69,7 +69,6 @@ function defaultBalances() {
   };
 }
 
-// >>> O campo "id" no item e OBRIGATORIO. >>>
 function defaultEquipped() {
   return {
     equippedItems: [
@@ -227,18 +226,13 @@ app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => 
   res.status(200).json({ success: true, Success: true, name: u.name, Name: u.name });
 });
 
-app.get(['/friends', '/friends/', '/friends/list', '/friends/list/', '/user/friends', '/user/friends/'], (_req, res) => {
-  res.status(200).json({ Friends: [], friends: [], PendingInvites: [], pendingInvites: [], RecommendedFriends: [], recommendedFriends: [], FriendsOnline: 0, friendsOnline: 0, success: true, Success: true });
-});
-app.get(['/friends/pending', '/friends/pending/', '/friends/invites', '/friends/invites/'], (_req, res) => {
-  res.status(200).json({ PendingInvites: [], pendingInvites: [], invites: [], success: true });
-});
-app.get(['/friends/recommended', '/friends/recommended/', '/friends/suggestions', '/friends/suggestions/'], (_req, res) => {
-  res.status(200).json({ RecommendedFriends: [], recommendedFriends: [], suggestions: [], success: true });
-});
-app.post(['/friends/add', '/friends/add/', '/friends/invite', '/friends/invite/', '/friends/accept', '/friends/accept/', '/friends/decline', '/friends/decline/', '/friends/remove', '/friends/remove/'], (_req, res) => {
-  res.status(200).json({ success: true, Success: true });
-});
+// >>> ROTAS DE FRIENDS (todas as variantes possiveis) <<<
+const friendsEmpty = { Friends: [], friends: [], PendingInvites: [], pendingInvites: [], RecommendedFriends: [], recommendedFriends: [], FriendsOnline: 0, friendsOnline: 0, OnlineFriends: [], onlineFriends: [], success: true, Success: true };
+app.get(['/friends', '/friends/', '/friends/list', '/friends/list/', '/friends/get', '/friends/get/', '/friends/all', '/friends/all/', '/user/friends', '/user/friends/', '/user/friends/list', '/user/friends/list/'], (_req, res) => res.status(200).json(friendsEmpty));
+app.get(['/friends/pending', '/friends/pending/', '/friends/invites', '/friends/invites/', '/friends/pending-invites', '/friends/pending-invites/'], (_req, res) => res.status(200).json({ PendingInvites: [], pendingInvites: [], invites: [], success: true, Success: true }));
+app.get(['/friends/recommended', '/friends/recommended/', '/friends/suggestions', '/friends/suggestions/'], (_req, res) => res.status(200).json({ RecommendedFriends: [], recommendedFriends: [], suggestions: [], success: true, Success: true }));
+app.get(['/friends/online', '/friends/online/'], (_req, res) => res.status(200).json({ OnlineFriends: [], onlineFriends: [], FriendsOnline: 0, success: true }));
+app.post(['/friends/add', '/friends/add/', '/friends/invite', '/friends/invite/', '/friends/accept', '/friends/accept/', '/friends/decline', '/friends/decline/', '/friends/remove', '/friends/remove/', '/friends/refresh', '/friends/refresh/'], (_req, res) => res.status(200).json({ success: true, Success: true }));
 
 app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missionx', '/missionx/'], (_req, res) => {
   res.status(200).json({ MissionsProgressionsUpdated: [], MissionsAutoClaimedData: [], SegmentedMissions: [], MilestonesAutoClaimedData: [], missions: [], Missions: [], success: true, Success: true });
@@ -285,7 +279,7 @@ app.get(['/round/finish/:round', '/round/finishv2/:round', '/round/finish'], (_r
 
 app.use((req, res, next) => {
   const u = req.originalUrl.toLowerCase();
-  if (u.includes('friend')) return res.status(200).json({ Friends: [], friends: [], PendingInvites: [], pendingInvites: [], RecommendedFriends: [], recommendedFriends: [], success: true });
+  if (u.includes('friend')) return res.status(200).json(friendsEmpty);
   if (u.includes('mission')) return res.status(200).json({ MissionsProgressionsUpdated: [], MissionsAutoClaimedData: [], SegmentedMissions: [], MilestonesAutoClaimedData: [] });
   if (u.includes('battlepass') || u.includes('pass')) return res.status(200).json({ BattlePassesV3: sharedData.BattlePassesV3 || [], Stars: 75, Tier: 1, IsPremium: true });
   if (u.includes('event')) return res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [] });
