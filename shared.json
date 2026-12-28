@@ -1,94 +1,22 @@
 {
-  "CustomPartySettings": {
-    "MaxStartingPlayers": 8,
-    "MaxStartingRounds": 5,
-    "PlayWithBotsSelected": true,
-    "ExcludedMapsPerRound": {},
-    "RoundsLogic": [
-      { "FromPlayers": 2, "ToPlayers": 4, "MaxRoundsAllowed": 3 },
-      { "FromPlayers": 5, "ToPlayers": 8, "MaxRoundsAllowed": 5 }
-    ],
-    "RoundsQualificationLogic": {},
-    "BlockedEmoteIDs": []
-  },
-  "FriendsListSettings": {
-    "MaxFriendsNumber": 100,
-    "SecondsToRefreshFriendsData": 30,
-    "NickNameColor": "#FFFFFF",
-    "SecondsToInviteAgainToAParty": 30
-  },
-  "RewardPacks": [],
-  "BattlePass": {
-    "Title": "STUMBLE_PASS",
-    "ThemeName": "Default",
-    "PremiumCost": 500,
-    "TierCost": 30,
-    "PassID": 21,
-    "ShopOfferID": "battlepass_21",
-    "Tiers": [
-      { "Tokens": 100, "FreeReward": [{ "amount": 50, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN1" }] },
-      { "Tokens": 200, "FreeReward": [{ "amount": 100, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 25, "type": "CURRENCY", "typeInfo": "gems" }] },
-      { "Tokens": 300, "FreeReward": [{ "amount": 15, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN2" }] },
-      { "Tokens": 400, "FreeReward": [{ "amount": 200, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 50, "type": "CURRENCY", "typeInfo": "gems" }] },
-      { "Tokens": 500, "FreeReward": [{ "amount": 20, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN1" }] }
-    ]
-  },
-  "BattlePasses": [],
-  "BattlePassesV3": [
-    {
-      "BonusLevelUpCost": 0,
-      "BonusMaxLevel": 0,
-      "Bundles": {
-        "Bundles": [ { "IsFirstSpecialRewardIncluded": true, "Name": "pass_bundle_1", "Title": "STUMBLE_PASS_OFFERS_OFFER_1" } ],
-        "DefaultBundle": 0,
-        "RewardsShown": [ { "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN1" }, "ShowAsCard": false } ]
-      },
-      "Content": {
-        "Pages": [
-          {
-            "HideUntilUnlocked": false,
-            "IsBonusPage": false,
-            "Sections": [
-              {
-                "Slots": [
-                  { "IsPremium": true, "Rewards": [{ "Amount": 50, "Type": "CURRENCY", "TypeInfo": "gems" }], "SlotCategory": "NORMAL", "UnlockCost": 70 },
-                  { "IsPremium": false, "Rewards": [{ "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN1" }], "SlotCategory": "NORMAL", "UnlockCost": 90 }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      "PassID": 21,
-      "Title": "STUMBLE_PASS"
-    }
+  "Skins_v4": [
+    { "ID": "SKIN1", "SkinID": "SKIN1", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN2", "SkinID": "SKIN2", "hidden": false, "NoGacha": false, "FriendlyName": "Stumbler 2", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN3", "SkinID": "SKIN3", "hidden": false, "NoGacha": false, "FriendlyName": "Ninja", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN4", "SkinID": "SKIN4", "hidden": false, "NoGacha": false, "FriendlyName": "Pirate", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN5", "SkinID": "SKIN5", "hidden": false, "NoGacha": false, "FriendlyName": "Robot", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN6", "SkinID": "SKIN6", "hidden": false, "NoGacha": false, "FriendlyName": "Knight", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN7", "SkinID": "SKIN7", "hidden": false, "NoGacha": false, "FriendlyName": "Astronaut", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN8", "SkinID": "SKIN8", "hidden": false, "NoGacha": false, "FriendlyName": "Zombie", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN9", "SkinID": "SKIN9", "hidden": false, "NoGacha": false, "FriendlyName": "Viking", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN10", "SkinID": "SKIN10", "hidden": false, "NoGacha": false, "FriendlyName": "Superhero", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 }
   ],
-  "Currencies": {
-    "COINS": [{ "Name": "Coins" }],
-    "GEMS": [{ "Name": "Gems" }],
-    "TOKENS": [{ "Name": "Stumble Tokens" }],
-    "SHARDS": [{ "Name": "Shards" }]
-  },
-  "PurchasableItems": [
-    { "Name": "gems_1", "prices": [{ "amount": 100, "currency": "gems", "skuid": "" }], "rewards": [{ "chance": 1.0, "min": 100, "type": "CURRENCY", "typeInfo": "gems", "image": "", "dropGroup": "" }] },
-    { "Name": "coins_1", "prices": [{ "amount": 50, "currency": "coins", "skuid": "" }], "rewards": [{ "chance": 1.0, "min": 500, "type": "CURRENCY", "typeInfo": "coins", "image": "", "dropGroup": "" }] }
-  ],
-  "AdSettings": {
-    "UseTestAds": false,
-    "UseRewardedAdLimit": false,
-    "AdRankLimit": 0,
-    "RewardedDisabled": true,
-    "RewardedCount": 0,
-    "AgeSettings": { "AskAge": false, "Countries": [] },
-    "InterstitialSettings": { "DefaultDisableInterstitials": true, "DefaultIntervalSeconds": 300, "CountrySettings": [] },
-    "TestDevices": [],
-    "DisableForDevices": []
-  },
   "ShopDef": {
     "GeneralConfig": { "RecommendedGemOfferID": "gems_1", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
     "Categories": [
-      { "Header": "OFFERS", "Items": ["coins_1"], "Offers": [], "useGrid": false },
-      { "Header": "GEMS", "Items": ["gems_1"], "Offers": [], "useGrid": false }
+      { "Header": "OFFERS", "Items": ["coins_1", "spin_1"], "Offers": [], "useGrid": false },
+      { "Header": "GEMS", "Items": ["gems_1"], "Offers": [], "useGrid": false },
+      { "Header": "SKINS", "Items": ["SKIN1", "SKIN2", "SKIN3", "SKIN4", "SKIN5"], "Offers": [], "useGrid": true }
     ],
     "OfferRotations_v2": [],
     "OfferPopupMinSeconds": 0,
@@ -124,175 +52,66 @@
         "BackgroundColor": "#FFFFFF",
         "ShowDiscount": false,
         "Discount": ""
+      },
+      {
+        "EndDateTime": "2027-12-31T23:59:59Z",
+        "StartDateTime": "2026-01-01T00:00:00Z",
+        "PurchasableItem": "spin_1",
+        "Popup": false,
+        "Version": "0.63.2",
+        "Header": "Lucky Spin",
+        "Description": "1 Spin",
+        "IsOneTimeOffer": false,
+        "MaxBuyCount": 0,
+        "Category": "OFFERS",
+        "Priority": 3,
+        "BackgroundColor": "#FF6B35",
+        "ShowDiscount": false,
+        "Discount": ""
       }
     ],
     "Gachas": [],
-    "LuckySpinWheel": {},
+    "LuckySpinWheel": {
+      "Id": "spin_1",
+      "ShopItemHeader": "Lucky Spin",
+      "ShopItemDescription": "Gire e ganhe prêmios!",
+      "ShopItemBackgroundImage": "",
+      "PopupHeader": "Roleta da Sorte",
+      "PopupSubHeader": "Teste sua sorte!",
+      "PopupDescription": "Gire a roleta para ganhar skins, gems e coins!",
+      "PopupBackgroundImage": "",
+      "SpinHeader": "GIRAR",
+      "LuckySpinWheelPurchasableItem": "spin_1",
+      "RotationItemList": ["SKIN1", "SKIN2", "SKIN3", "SKIN4", "SKIN5"],
+      "SpinVisualDropsList": ["SKIN1", "SKIN2", "SKIN3", "SKIN4", "SKIN5"],
+      "DropChancesVisuals": {},
+      "AdSpinCooldownSeconds": 300,
+      "GlobalResetTimeSeconds": 86400,
+      "RawGlobalResetTimeSeconds": 86400,
+      "GlobalResetTimeOffsetSeconds": 0,
+      "AdSpinMaxAmountPerCycle": 3,
+      "SpinMode": 0,
+      "Category": "OFFERS",
+      "Priority": 1
+    },
     "ClassicSpinWheel": {},
-    "LuckySpinWheelPurchasableItems": [],
+    "LuckySpinWheelPurchasableItems": [
+      {
+        "Name": "spin_1",
+        "rewards": [
+          { "chance": 0.1, "min": 1, "type": "SKIN", "typeInfo": "SKIN5", "image": "", "dropGroup": "" },
+          { "chance": 0.2, "min": 1, "type": "SKIN", "typeInfo": "SKIN3", "image": "", "dropGroup": "" },
+          { "chance": 0.3, "min": 50, "type": "CURRENCY", "typeInfo": "gems", "image": "", "dropGroup": "" },
+          { "chance": 0.4, "min": 200, "type": "CURRENCY", "typeInfo": "coins", "image": "", "dropGroup": "" }
+        ]
+      }
+    ],
     "CreatorCode": {},
     "BattlePass": []
   },
-  "MatchmakingPools": [
-    { "MinBotDifficulty": 1, "MaxBotDifficulty": 3, "ID": 1, "MaxPlayers": 8, "MinRating": 0, "Name": "Default", "WaitTime": 5 }
-  ],
-  "Levels": [
-    { "RequiredXP": 0 },
-    { "RequiredXP": 100 },
-    { "RequiredXP": 300 },
-    { "RequiredXP": 600 }
-  ],
-  "Skins_v4": [
-    { "ID": "SKIN1", "SkinID": "SKIN1", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN2", "SkinID": "SKIN2", "hidden": false, "NoGacha": false, "FriendlyName": "Stumbler 2", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN3", "SkinID": "SKIN3", "hidden": false, "NoGacha": false, "FriendlyName": "Ninja", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN4", "SkinID": "SKIN4", "hidden": false, "NoGacha": false, "FriendlyName": "Pirate", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN5", "SkinID": "SKIN5", "hidden": false, "NoGacha": false, "FriendlyName": "Robot", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN6", "SkinID": "SKIN6", "hidden": false, "NoGacha": false, "FriendlyName": "Knight", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN7", "SkinID": "SKIN7", "hidden": false, "NoGacha": false, "FriendlyName": "Astronaut", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN8", "SkinID": "SKIN8", "hidden": false, "NoGacha": false, "FriendlyName": "Zombie", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN9", "SkinID": "SKIN9", "hidden": false, "NoGacha": false, "FriendlyName": "Viking", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN10", "SkinID": "SKIN10", "hidden": false, "NoGacha": false, "FriendlyName": "Superhero", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN11", "SkinID": "SKIN11", "hidden": false, "NoGacha": false, "FriendlyName": "Wizard", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN12", "SkinID": "SKIN12", "hidden": false, "NoGacha": false, "FriendlyName": "Alien", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN13", "SkinID": "SKIN13", "hidden": false, "NoGacha": false, "FriendlyName": "Cowboy", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN14", "SkinID": "SKIN14", "hidden": false, "NoGacha": false, "FriendlyName": "Detective", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN15", "SkinID": "SKIN15", "hidden": false, "NoGacha": false, "FriendlyName": "Chef", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN16", "SkinID": "SKIN16", "hidden": false, "NoGacha": false, "FriendlyName": "Doctor", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN17", "SkinID": "SKIN17", "hidden": false, "NoGacha": false, "FriendlyName": "Firefighter", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN18", "SkinID": "SKIN18", "hidden": false, "NoGacha": false, "FriendlyName": "Police", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN19", "SkinID": "SKIN19", "hidden": false, "NoGacha": false, "FriendlyName": "Soldier", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN20", "SkinID": "SKIN20", "hidden": false, "NoGacha": false, "FriendlyName": "King", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 }
-  ],
-  "Footsteps_v2": [],
-  "Emotes_v2": [],
-  "Animations_v2": [],
-  "RoundLevels_v2": [],
-  "RoundRewards": [],
-  "GeneralSettings": {
-    "AskNewConsent": false,
-    "MatchmakingTimes": [{ "Region": "EU", "Time": 5 }],
-    "SkinDrops_v2": { "Purchases": [] },
-    "DropSettings": { "DropDefs_v2": [], "Purchases": [] },
-    "OverrideLevels": [],
-    "UseOverrideLevels": false,
-    "UseLegacyNews": false,
-    "SocialLinks": { "EnableSocialLinks": false, "GlobalLinks": [], "CountrySettings": [] },
-    "RoomCode": { "Max": 999999, "Min": 100000 },
-    "TermsOfServiceURL": "",
-    "PrivacyPolicyURL": "",
-    "OldTermsOfServiceURL": "",
-    "OldPrivacyPolicyURL": "",
-    "GooglePlayBundleId": "",
-    "AppStoreApplicationId": "",
-    "SteamAppId": "",
-    "SupportURL": "",
-    "AuthorizeTransferredAppleId": false,
-    "Rarities": [
-      { "Name": "COMMON", "SortOrder": 0, "AddTabInCustomizeView": true },
-      { "Name": "RARE", "SortOrder": 1, "AddTabInCustomizeView": true },
-      { "Name": "EPIC", "SortOrder": 2, "AddTabInCustomizeView": true },
-      { "Name": "LEGENDARY", "SortOrder": 3, "AddTabInCustomizeView": true }
-    ],
-    "PlatformStoreConfigurations": [],
-    "MissionResetLoadingTimeRandomRange": [0.5, 1.5],
-    "AndroidInstallRefer": false,
-    "SteamPurchaseGems": 0,
-    "ConsensusRoundWaitMaxWaitSeconds": 10,
-    "ConsensusRewardsWaitMaxWaitSeconds": 10
-  },
-  "InGameNotifications": { "TimeDisplayingNotification": 3, "PartyInviteBlackoutSeconds": 30 },
-  "Versions": {
-    "MinimumVersionToPlay": "0.63.2",
-    "AndroidLastVersionAvailable": "0.63.2",
-    "IOSLastVersionAvailable": "0.63.2",
-    "SteamLastVersionAvailable": "0.63.2"
-  },
-  "SupportSettings": { "EnableSupportRequests": false, "SendAnyLogs": false, "SendNormalLogs": false, "MaxLogConditionLength": 0, "SkipLogsStartingWith": [] },
-  "PhotonSettings": {},
-  "UseFirebase": false,
-  "DisableAdmob": true,
-  "DisableAds": true,
-  "BackendUrl": "https://backendsgback632.onrender.com",
-  "SharedType": "prod",
-  "AnalyticsSettings": { "PerformanceAnalyticsIntervalMinutes": 0 },
-  "_SharedVersion": 632,
-  "PusherSettings": { "RetrySeconds": 10 },
-  "GameEvents": [
-    {
-      "Id": "EVENT001",
-      "Type": "PLAYABLE",
-      "CurrencyId": "gems",
-      "ProgressionId": "PROG001",
-      "EventXPId": "XP001",
-      "LeaderboardRewardsId": "LB001",
-      "LeaderboardEndSafetyPeriod": "00:00:00",
-      "Name": "Stumble Cup",
-      "Description": "Evento ativo",
-      "DescriptionTitle": "Stumble Cup",
-      "PreviewDateTime": "2026-01-01T00:00:00Z",
-      "StartDateTime": "2026-01-01T00:00:00Z",
-      "EndDateTime": "2027-12-31T23:59:59Z",
-      "CollectRewardsEndDateTime": "2027-12-31T23:59:59Z",
-      "Players": 8,
-      "Priority": 1,
-      "CustomPartyAllowed": true,
-      "RealPlayersTargetAmount": 8,
-      "UsePlayerPoolsForMatchmaking": false,
-      "MinBotDifficulty": 1,
-      "MaxBotDifficulty": 3,
-      "MatchmakingMaxSearchTime": 30,
-      "Visible": true,
-      "RewardPriorities": [],
-      "EventRounds": [
-        { "RoundNumber": 1, "Players": 8, "Winners": 4, "LevelID": "", "RandomLevels": [] }
-      ],
-      "EventGraphics": {
-        "Color": "#FF6B35",
-        "Icon": "",
-        "HubButtonImage": "",
-        "LobbyBackgroundImage": "",
-        "RewardsBackgroundImage": "",
-        "RewardsBoxImage": "",
-        "LobbyGeneralBackground": ""
-      },
-      "WinnerRewards": { "Rewards": [] },
-      "Requirements": [],
-      "MinVersion": "0.63.2"
-    }
-  ],
-  "GameEventProgressions": [
-    {
-      "Id": "PROG001",
-      "Milestones": [
-        { "Id": "MILESTONE001", "MilestoneRewards": [], "InitialXP": 0, "TotalXP": 100 }
-      ],
-      "RewardPriorities": []
-    }
-  ],
-  "GameEventXPTypes": [
-    { "ExperienceId": "XP001", "EventRoundsExperience": [10, 20, 30, 40] }
-  ],
-  "GameEventsLeaderboardRewards": [
-    {
-      "LeaderboardRewardsConfigId": "LB001",
-      "LeaderboardRankingCriteria": "EventXP",
-      "LeaderboardRewards": [
-        { "Positions": [1], "IsPercentageRange": false, "Rewards": [] }
-      ],
-      "RewardPriorities": []
-    }
-  ],
-  "Missions": [],
-  "MissionRequirementTypes": [],
-  "MissionObjectives": [],
-  "LocalNotifications": {},
-  "EndOfMatchReward": {},
-  "Shards": { "Shards": [], "ShardData": {} },
-  "Themes": {},
-  "CurrencyMetadata": { "coins": { "Name": "Coins" }, "gems": { "Name": "Gems" }, "tokens": { "Name": "Stumble Tokens" }, "dust": { "Name": "Dust" } },
-  "LootBoxes": { "LootBoxes": [], "LootTables": {} },
-  "TournamentXConfig": { "Tournaments": [] },
-  "MessageRewards": [],
-  "_ugcSettings": {}
+  "PurchasableItems": [
+    { "Name": "gems_1", "prices": [{ "amount": 100, "currency": "gems", "skuid": "" }], "rewards": [{ "chance": 1.0, "min": 100, "type": "CURRENCY", "typeInfo": "gems", "image": "", "dropGroup": "" }] },
+    { "Name": "coins_1", "prices": [{ "amount": 50, "currency": "coins", "skuid": "" }], "rewards": [{ "chance": 1.0, "min": 500, "type": "CURRENCY", "typeInfo": "coins", "image": "", "dropGroup": "" }] },
+    { "Name": "spin_1", "prices": [{ "amount": 30, "currency": "gems", "skuid": "" }], "rewards": [] }
+  ]
 }
