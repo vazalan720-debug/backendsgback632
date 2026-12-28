@@ -70,7 +70,6 @@ function defaultBalances() {
   };
 }
 
-// >>>>>> O CAMPO "id" NO ITEM E OBRIGATORIO. SEM ELE O PERSONAGEM FICA INVISIVEL. <<<<<<
 function defaultEquipped() {
   return {
     equippedItems: [
@@ -135,7 +134,6 @@ function makeJwt(id, extra = {}) {
   );
 }
 
-// >>>>>> Skins/Footsteps/Emotes/Animations DEVEM bater com o shared.json. <<<<<<
 function buildUserPayload(u, deviceId, stumbleId) {
   const id = String(u.id || u.deviceId || deviceId);
   const bal = Object.assign(defaultBalances(), u.balances || {});
@@ -182,6 +180,7 @@ function loginResponse(u, deviceId, stumbleId) {
   };
 }
 
+// ===== ROTAS =====
 app.get('/debug/shared', (_req, res) => res.status(200).json({ sharedHash, sharedData }));
 app.get('/debug/login', async (_req, res) => {
   const u = await getUser('debug-device');
@@ -229,19 +228,40 @@ app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => 
   res.status(200).json({ success: true, Success: true, name: u.name, Name: u.name });
 });
 
+// >>> NOVO: ROTAS DE FRIENDS (para parar o "Loading friends" infinito) <<<
+app.get(['/friends', '/friends/', '/friends/list', '/friends/list/', '/user/friends', '/user/friends/'], (_req, res) => {
+  res.status(200).json({
+    Friends: [],
+    friends: [],
+    PendingInvites: [],
+    pendingInvites: [],
+    RecommendedFriends: [],
+    recommendedFriends: [],
+    FriendsOnline: 0,
+    friendsOnline: 0,
+    success: true, Success: true
+  });
+});
+app.get(['/friends/pending', '/friends/pending/', '/friends/invites', '/friends/invites/'], (_req, res) => {
+  res.status(200).json({ PendingInvites: [], pendingInvites: [], invites: [], success: true });
+});
+app.get(['/friends/recommended', '/friends/recommended/', '/friends/suggestions', '/friends/suggestions/'], (_req, res) => {
+  res.status(200).json({ RecommendedFriends: [], recommendedFriends: [], suggestions: [], success: true });
+});
+app.post(['/friends/add', '/friends/add/', '/friends/invite', '/friends/invite/', '/friends/accept', '/friends/accept/', '/friends/decline', '/friends/decline/', '/friends/remove', '/friends/remove/'], (_req, res) => {
+  res.status(200).json({ success: true, Success: true });
+});
+
 app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missionx', '/missionx/'], (_req, res) => {
   res.status(200).json({ MissionsProgressionsUpdated: [], MissionsAutoClaimedData: [], SegmentedMissions: [], MilestonesAutoClaimedData: [], missions: [], Missions: [], success: true, Success: true });
 });
-
 app.get(['/events', '/events/', '/user/events', '/user/events/'], (_req, res) => {
   res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [], GameEvents: sharedData.GameEvents || [] });
 });
-
 app.get(['/tournaments', '/tournaments/', '/tournamentx', '/tournamentx/'], (_req, res) => {
   const t = (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [];
   res.status(200).json({ tournaments: t, Tournaments: t });
 });
-
 app.get(['/battlepass', '/battlepass/', '/battlepass/state'], async (req, res) => {
   const deviceId = req.query.deviceId || req.query.id || 'unknown';
   const u = await getUser(deviceId);
@@ -256,7 +276,6 @@ app.get(['/battlepass', '/battlepass/', '/battlepass/state'], async (req, res) =
     IsPremium: true, IsPremiumPass: true, HasPremium: true, HasPremiumPass: true
   });
 });
-
 app.post(['/battlepass/claim', '/battlepass/claim/', '/battlepass/claimv2'], (_req, res) => res.status(200).json({ success: true, Success: true, Claimed: true, claimed: true }));
 
 app.post(['/photon/auth', '/photon/auth/'], async (req, res) => {
@@ -266,7 +285,6 @@ app.post(['/photon/auth', '/photon/auth/'], async (req, res) => {
   const ph = makeJwt(u.deviceId || deviceId, { deviceId: u.deviceId || deviceId, stumbleId: u.stumbleId || deviceId, country: u.country || 'BR' });
   res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph, PhotonJwt: ph });
 });
-
 app.get('/photon/get', (_req, res) => {
   const ph = makeJwt('anon', { deviceId: 'anon', country: 'BR' });
   res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph, PhotonJwt: ph });
@@ -279,6 +297,18 @@ app.get(['/round/finish/:round', '/round/finishv2/:round', '/round/finish'], (_r
 
 app.use((req, res, next) => {
   const u = req.originalUrl.toLowerCase();
+  if (u.includes('friend')) return res.status(200).json({ Friends: [], friends: [], PendingInvites: [], pendingInvites: [], RecommendedFriends: [], recommendedFriends: [], success: true });
   if (u.includes('mission')) return res.status(200).json({ MissionsProgressionsUpdated: [], MissionsAutoClaimedData: [], SegmentedMissions: [], MilestonesAutoClaimedData: [] });
   if (u.includes('battlepass') || u.includes('pass')) return res.status(200).json({ BattlePassesV3: sharedData.BattlePassesV3 || [], Stars: 75, Tier: 1, IsPremium: true });
-  if (u.includes('event')) return res.status(200).json({ events
+  if (u.includes('event')) return res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [] });
+  if (u.includes('tournament')) return res.status(200).json({ tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [], Tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [] });
+  next();
+});
+
+app.get('/bots', (_req, res) => res.status(200).json({ bots: [] }));
+app.get('/health', (_req, res) => res.status(200).json({ ok: true, db: dbReady, shared: sharedHash }));
+app.use((err, _req, res, _next) => { console.error('[ERR]', err); res.status(200).json({ success: false, error: err.message }); });
+app.use((_req, res) => res.status(200).json({}));
+
+const PORT = process.env.PORT || 8080;
+app.listen(PORT, '0.0.0.0', () => console.log(`Backend rodando na porta ${PORT}`));
