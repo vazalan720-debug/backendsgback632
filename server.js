@@ -19,18 +19,42 @@ app.use((req, res, next) => {
   next();
 });
 
+// >>> NOVO: Carrega todos os arquivos JSON modulares <<<
 let sharedData = {};
 let sharedHash = '';
-try {
-  const p = path.join(__dirname, 'shared.json');
-  sharedData = JSON.parse(fs.readFileSync(p, 'utf8'));
+
+function loadJsonFile(filename) {
+  try {
+    const p = path.join(__dirname, filename);
+    return JSON.parse(fs.readFileSync(p, 'utf8'));
+  } catch (e) {
+    console.error(`[${filename}] erro:`, e.message);
+    return {};
+  }
+}
+
+function rebuildSharedData() {
+  // Carrega o base
+  const base = loadJsonFile('shared.json');
+  const skins = loadJsonFile('skins.json');
+  const missions = loadJsonFile('missions.json');
+  const battlepass = loadJsonFile('battlepass.json');
+  const events = loadJsonFile('events.json');
+
+  // Combina tudo
+  sharedData = {
+    ...base,
+    ...skins,
+    ...missions,
+    ...battlepass,
+    ...events
+  };
+
   sharedHash = 'sha256:' + crypto.createHash('sha256').update(JSON.stringify(sharedData)).digest('hex');
   console.log('[SHARED] OK', sharedHash);
-} catch (e) {
-  console.error('[SHARED] erro:', e.message);
-  sharedData = {};
-  sharedHash = 'sha256:empty';
 }
+
+rebuildSharedData();
 
 const MONGODB_URI = process.env.MONGODB_URI ||
   'mongodb://vazalan720_db_user:kzMdx2AKMktgfPtf@ac-wl0iwws-shard-00-00.qkbdpus.mongodb.net:27017,ac-wl0iwws-shard-00-01.qkbdpus.mongodb.net:27017,ac-wl0iwws-shard-00-02.qkbdpus.mongodb.net:27017/?ssl=true&replicaSet=atlas-l6oo58-shard-0&authSource=admin';
@@ -60,7 +84,7 @@ const UserSchema = new mongoose.Schema({
 const UserModel = mongoose.models.User || mongoose.model('User', UserSchema);
 const mem = new Map();
 
-const ALL_SKINS = ['SKIN1','SKIN2','SKIN3','SKIN4','SKIN5','SKIN6','SKIN7','SKIN8','SKIN9','SKIN10','SKIN11','SKIN12','SKIN13','SKIN14','SKIN15','SKIN16','SKIN17','SKIN18','SKIN19','SKIN20'];
+const ALL_SKINS = (sharedData.Skins_v4 || []).map(s => s.ID);
 
 function defaultBalances() {
   return {
@@ -181,6 +205,12 @@ function loginResponse(u, deviceId, stumbleId) {
   };
 }
 
+// >>> NOVO: Endpoint para recarregar os JSONs sem reiniciar o servidor <<<
+app.post('/admin/reload', (_req, res) => {
+  rebuildSharedData();
+  res.status(200).json({ success: true, message: 'Shared data recarregada', hash: sharedHash });
+});
+
 app.get('/debug/shared', (_req, res) => res.status(200).json({ sharedHash, sharedData }));
 app.get('/debug/login', async (_req, res) => {
   const u = await getUser('debug-device');
@@ -236,29 +266,55 @@ app.get(['/friends/online', '/friends/online/'], (_req, res) => res.status(200).
 app.post(['/friends/add', '/friends/add/', '/friends/invite', '/friends/invite/', '/friends/accept', '/friends/accept/', '/friends/decline', '/friends/decline/', '/friends/remove', '/friends/remove/', '/friends/refresh', '/friends/refresh/'], (_req, res) => res.status(200).json({ success: true, Success: true }));
 
 app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missionx', '/missionx/'], (_req, res) => {
-  res.status(200).json({ MissionsProgressionsUpdated: [], MissionsAutoClaimedData: [], SegmentedMissions: [], MilestonesAutoClaimedData: [], missions: [], Missions: [], success: true, Success: true });
+  res.status(200).json({
+    MissionsProgressionsUpdated: [],
+    MissionsAutoClaimedData: [],
+    SegmentedMissions: [],
+    MilestonesAutoClaimedData: [],
+    missions: sharedData.Missions || [],
+    Missions: sharedData.Missions || [],
+    success: true,
+    Success: true
+  });
 });
+
 app.get(['/events', '/events/', '/user/events', '/user/events/'], (_req, res) => {
-  res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [], GameEvents: sharedData.GameEvents || [] });
+  res.status(200).json({
+    events: sharedData.GameEvents || [],
+    Events: sharedData.GameEvents || [],
+    GameEvents: sharedData.GameEvents || []
+  });
 });
+
 app.get(['/tournaments', '/tournaments/', '/tournamentx', '/tournamentx/'], (_req, res) => {
   const t = (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [];
   res.status(200).json({ tournaments: t, Tournaments: t });
 });
+
 app.get(['/battlepass', '/battlepass/', '/battlepass/state'], async (req, res) => {
   const deviceId = req.query.deviceId || req.query.id || 'unknown';
   const u = await getUser(deviceId);
   res.status(200).json({
-    battlePass: sharedData.BattlePass || {}, BattlePass: sharedData.BattlePass || {},
+    battlePass: sharedData.BattlePass || {},
+    BattlePass: sharedData.BattlePass || {},
     battlePasses: sharedData.BattlePassesV3 || sharedData.BattlePasses || [],
     BattlePasses: sharedData.BattlePassesV3 || sharedData.BattlePasses || [],
     BattlePassesV3: sharedData.BattlePassesV3 || [],
-    Stars: u.passStars != null ? u.passStars : 75, stars: u.passStars != null ? u.passStars : 75,
-    PassStars: u.passStars != null ? u.passStars : 75, BattlePassStars: u.passStars != null ? u.passStars : 75,
-    Tier: u.battlePassTier || 1, tier: u.battlePassTier || 1, Level: u.battlePassTier || 1, level: u.battlePassTier || 1,
-    IsPremium: true, IsPremiumPass: true, HasPremium: true, HasPremiumPass: true
+    Stars: u.passStars != null ? u.passStars : 75,
+    stars: u.passStars != null ? u.passStars : 75,
+    PassStars: u.passStars != null ? u.passStars : 75,
+    BattlePassStars: u.passStars != null ? u.passStars : 75,
+    Tier: u.battlePassTier || 1,
+    tier: u.battlePassTier || 1,
+    Level: u.battlePassTier || 1,
+    level: u.battlePassTier || 1,
+    IsPremium: true,
+    IsPremiumPass: true,
+    HasPremium: true,
+    HasPremiumPass: true
   });
 });
+
 app.post(['/battlepass/claim', '/battlepass/claim/', '/battlepass/claimv2'], (_req, res) => res.status(200).json({ success: true, Success: true, Claimed: true, claimed: true }));
 
 app.post(['/photon/auth', '/photon/auth/'], async (req, res) => {
@@ -268,6 +324,7 @@ app.post(['/photon/auth', '/photon/auth/'], async (req, res) => {
   const ph = makeJwt(u.deviceId || deviceId, { deviceId: u.deviceId || deviceId, stumbleId: u.stumbleId || deviceId, country: u.country || 'BR' });
   res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph, PhotonJwt: ph });
 });
+
 app.get('/photon/get', (_req, res) => {
   const ph = makeJwt('anon', { deviceId: 'anon', country: 'BR' });
   res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph, PhotonJwt: ph });
@@ -281,7 +338,7 @@ app.get(['/round/finish/:round', '/round/finishv2/:round', '/round/finish'], (_r
 app.use((req, res, next) => {
   const u = req.originalUrl.toLowerCase();
   if (u.includes('friend')) return res.status(200).json(friendsEmpty);
-  if (u.includes('mission')) return res.status(200).json({ MissionsProgressionsUpdated: [], MissionsAutoClaimedData: [], SegmentedMissions: [], MilestonesAutoClaimedData: [] });
+  if (u.includes('mission')) return res.status(200).json({ MissionsProgressionsUpdated: [], MissionsAutoClaimedData: [], SegmentedMissions: [], MilestonesAutoClaimedData: [], missions: sharedData.Missions || [], Missions: sharedData.Missions || [] });
   if (u.includes('battlepass') || u.includes('pass')) return res.status(200).json({ BattlePassesV3: sharedData.BattlePassesV3 || [], Stars: 75, Tier: 1, IsPremium: true });
   if (u.includes('event')) return res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [] });
   if (u.includes('tournament')) return res.status(200).json({ tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [], Tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [] });
