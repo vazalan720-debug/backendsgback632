@@ -25,7 +25,13 @@
     "TierCost": 30,
     "PassID": 21,
     "ShopOfferID": "battlepass_21",
-    "Tiers": []
+    "Tiers": [
+      { "Tokens": 100, "FreeReward": [{ "amount": 50, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN1" }] },
+      { "Tokens": 200, "FreeReward": [{ "amount": 100, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 25, "type": "CURRENCY", "typeInfo": "gems" }] },
+      { "Tokens": 300, "FreeReward": [{ "amount": 15, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN2" }] },
+      { "Tokens": 400, "FreeReward": [{ "amount": 200, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 50, "type": "CURRENCY", "typeInfo": "gems" }] },
+      { "Tokens": 500, "FreeReward": [{ "amount": 20, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "EMOTE", "typeInfo": "emote_happy" }] }
+    ]
   },
   "BattlePasses": [],
   "BattlePassesV3": [
@@ -49,8 +55,8 @@
             "Sections": [
               {
                 "Slots": [
-                  { "IsPremium": true, "Rewards": [ { "Amount": 50, "Type": "CURRENCY", "TypeInfo": "gems" } ], "SlotCategory": "NORMAL", "UnlockCost": 70 },
-                  { "IsPremium": false, "Rewards": [ { "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN1" } ], "SlotCategory": "NORMAL", "UnlockCost": 90 }
+                  { "IsPremium": true, "Rewards": [{ "Amount": 50, "Type": "CURRENCY", "TypeInfo": "gems" }], "SlotCategory": "NORMAL", "UnlockCost": 70 },
+                  { "IsPremium": false, "Rewards": [{ "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN1" }], "SlotCategory": "NORMAL", "UnlockCost": 90 }
                 ]
               }
             ]
@@ -62,12 +68,23 @@
     }
   ],
   "Currencies": {
-    "COINS": [ { "Name": "Coins" } ],
-    "GEMS": [ { "Name": "Gems" } ],
-    "TOKENS": [ { "Name": "Stumble Tokens" } ],
-    "SHARDS": [ { "Name": "Shards" } ]
+    "COINS": [{ "Name": "Coins" }],
+    "GEMS": [{ "Name": "Gems" }],
+    "TOKENS": [{ "Name": "Stumble Tokens" }],
+    "SHARDS": [{ "Name": "Shards" }]
   },
-  "PurchasableItems": [],
+  "PurchasableItems": [
+    {
+      "Name": "gems_1",
+      "prices": [{ "amount": 100, "currency": "gems", "skuid": "" }],
+      "rewards": [{ "chance": 1.0, "min": 100, "type": "CURRENCY", "typeInfo": "gems", "image": "", "dropGroup": "" }]
+    },
+    {
+      "Name": "coins_1",
+      "prices": [{ "amount": 50, "currency": "coins", "skuid": "" }],
+      "rewards": [{ "chance": 1.0, "min": 500, "type": "CURRENCY", "typeInfo": "coins", "image": "", "dropGroup": "" }]
+    }
+  ],
   "AdSettings": {
     "UseTestAds": false,
     "UseRewardedAdLimit": false,
@@ -75,21 +92,52 @@
     "RewardedDisabled": true,
     "RewardedCount": 0,
     "AgeSettings": { "AskAge": false, "Countries": [] },
-    "InterstitialSettings": { "DefaultDisableInterstitials": true, "DefaultIntervalSeconds": 300, "CountrySettings": [] },
+    "InterstitialSettings": {
+      "DefaultDisableInterstitials": true,
+      "DefaultIntervalSeconds": 300,
+      "CountrySettings": []
+    },
     "TestDevices": [],
     "DisableForDevices": []
   },
   "ShopDef": {
-    "GeneralConfig": { "RecommendedGemOfferID": "", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
+    "GeneralConfig": { "RecommendedGemOfferID": "gems_1", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
     "Categories": [
-      { "Name": "SKINS", "SortOrder": 0 },
-      { "Name": "OFFERS", "SortOrder": 1 },
-      { "Name": "GEMS", "SortOrder": 2 },
-      { "Name": "SHOP_EXTRAS", "SortOrder": 3 }
+      { "Header": "SKINS", "Items": ["SKIN1", "SKIN2"], "Offers": [], "useGrid": true },
+      { "Header": "OFFERS", "Items": ["gems_1", "coins_1"], "Offers": [], "useGrid": false },
+      { "Header": "GEMS", "Items": ["gems_1"], "Offers": [], "useGrid": false },
+      { "Header": "SHOP_EXTRAS", "Items": [], "Offers": [], "useGrid": false }
     ],
     "OfferRotations_v2": [],
     "OfferPopupMinSeconds": 0,
-    "Offers_v2": [],
+    "Offers_v2": [
+      {
+        "EndDateTime": "2027-12-31T23:59:59Z",
+        "StartDateTime": "2026-01-01T00:00:00Z",
+        "PurchasableItem": "gems_1",
+        "Popup": false,
+        "Version": "0.63.2",
+        "Header": "Gems Pack",
+        "Description": "100 Gems",
+        "IsOneTimeOffer": false,
+        "MaxBuyCount": 0,
+        "Category": "GEMS",
+        "Priority": 1
+      },
+      {
+        "EndDateTime": "2027-12-31T23:59:59Z",
+        "StartDateTime": "2026-01-01T00:00:00Z",
+        "PurchasableItem": "coins_1",
+        "Popup": false,
+        "Version": "0.63.2",
+        "Header": "Coins Pack",
+        "Description": "500 Coins",
+        "IsOneTimeOffer": false,
+        "MaxBuyCount": 0,
+        "Category": "OFFERS",
+        "Priority": 2
+      }
+    ],
     "Gachas": [],
     "LuckySpinWheel": {},
     "ClassicSpinWheel": {},
@@ -117,7 +165,7 @@
   "RoundRewards": [],
   "GeneralSettings": {
     "AskNewConsent": false,
-    "MatchmakingTimes": [ { "Region": "EU", "Time": 5 } ],
+    "MatchmakingTimes": [{ "Region": "EU", "Time": 5 }],
     "SkinDrops_v2": { "Purchases": [] },
     "DropSettings": { "DropDefs_v2": [], "Purchases": [] },
     "OverrideLevels": [],
@@ -141,7 +189,7 @@
       { "Name": "LEGENDARY", "SortOrder": 3, "AddTabInCustomizeView": true }
     ],
     "PlatformStoreConfigurations": [],
-    "MissionResetLoadingTimeRandomRange": [ 0.5, 1.5 ],
+    "MissionResetLoadingTimeRandomRange": [0.5, 1.5],
     "AndroidInstallRefer": false,
     "SteamPurchaseGems": 0,
     "ConsensusRoundWaitMaxWaitSeconds": 10,
