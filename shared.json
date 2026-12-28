@@ -30,7 +30,7 @@
       { "Tokens": 200, "FreeReward": [{ "amount": 100, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 25, "type": "CURRENCY", "typeInfo": "gems" }] },
       { "Tokens": 300, "FreeReward": [{ "amount": 15, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN2" }] },
       { "Tokens": 400, "FreeReward": [{ "amount": 200, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 50, "type": "CURRENCY", "typeInfo": "gems" }] },
-      { "Tokens": 500, "FreeReward": [{ "amount": 20, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "EMOTE", "typeInfo": "emote_happy" }] }
+      { "Tokens": 500, "FreeReward": [{ "amount": 20, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN1" }] }
     ]
   },
   "BattlePasses": [],
@@ -39,13 +39,9 @@
       "BonusLevelUpCost": 0,
       "BonusMaxLevel": 0,
       "Bundles": {
-        "Bundles": [
-          { "IsFirstSpecialRewardIncluded": true, "Name": "pass_bundle_1", "Title": "STUMBLE_PASS_OFFERS_OFFER_1" }
-        ],
+        "Bundles": [ { "IsFirstSpecialRewardIncluded": true, "Name": "pass_bundle_1", "Title": "STUMBLE_PASS_OFFERS_OFFER_1" } ],
         "DefaultBundle": 0,
-        "RewardsShown": [
-          { "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN1" }, "ShowAsCard": false }
-        ]
+        "RewardsShown": [ { "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN1" }, "ShowAsCard": false } ]
       },
       "Content": {
         "Pages": [
@@ -92,11 +88,7 @@
     "RewardedDisabled": true,
     "RewardedCount": 0,
     "AgeSettings": { "AskAge": false, "Countries": [] },
-    "InterstitialSettings": {
-      "DefaultDisableInterstitials": true,
-      "DefaultIntervalSeconds": 300,
-      "CountrySettings": []
-    },
+    "InterstitialSettings": { "DefaultDisableInterstitials": true, "DefaultIntervalSeconds": 300, "CountrySettings": [] },
     "TestDevices": [],
     "DisableForDevices": []
   },
@@ -104,7 +96,7 @@
     "GeneralConfig": { "RecommendedGemOfferID": "gems_1", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
     "Categories": [
       { "Header": "SKINS", "Items": ["SKIN1", "SKIN2"], "Offers": [], "useGrid": true },
-      { "Header": "OFFERS", "Items": ["gems_1", "coins_1"], "Offers": [], "useGrid": false },
+      { "Header": "OFFERS", "Items": ["coins_1"], "Offers": [], "useGrid": false },
       { "Header": "GEMS", "Items": ["gems_1"], "Offers": [], "useGrid": false },
       { "Header": "SHOP_EXTRAS", "Items": [], "Offers": [], "useGrid": false }
     ],
@@ -122,7 +114,10 @@
         "IsOneTimeOffer": false,
         "MaxBuyCount": 0,
         "Category": "GEMS",
-        "Priority": 1
+        "Priority": 1,
+        "BackgroundColor": "#FFFFFF",
+        "ShowDiscount": false,
+        "Discount": ""
       },
       {
         "EndDateTime": "2027-12-31T23:59:59Z",
@@ -135,7 +130,10 @@
         "IsOneTimeOffer": false,
         "MaxBuyCount": 0,
         "Category": "OFFERS",
-        "Priority": 2
+        "Priority": 2,
+        "BackgroundColor": "#FFFFFF",
+        "ShowDiscount": false,
+        "Discount": ""
       }
     ],
     "Gachas": [],
