@@ -28,24 +28,19 @@ app.use((req, res, next) => {
   next();
 });
 
-// ---------- SHARED ----------
 let sharedData = {};
 let sharedHash = '';
-function loadShared() {
-  try {
-    const p = path.join(__dirname, 'shared.json');
-    sharedData = JSON.parse(fs.readFileSync(p, 'utf8'));
-    sharedHash = 'sha256:' + crypto.createHash('sha256').update(JSON.stringify(sharedData)).digest('hex');
-    console.log('[SHARED] OK', sharedHash);
-  } catch (e) {
-    console.error('[SHARED] erro:', e.message);
-    sharedData = {};
-    sharedHash = 'sha256:empty';
-  }
+try {
+  const p = path.join(__dirname, 'shared.json');
+  sharedData = JSON.parse(fs.readFileSync(p, 'utf8'));
+  sharedHash = 'sha256:' + crypto.createHash('sha256').update(JSON.stringify(sharedData)).digest('hex');
+  console.log('[SHARED] OK', sharedHash);
+} catch (e) {
+  console.error('[SHARED] erro:', e.message);
+  sharedData = {};
+  sharedHash = 'sha256:empty';
 }
-loadShared();
 
-// ---------- DB ----------
 const MONGODB_URI = process.env.MONGODB_URI ||
   'mongodb://vazalan720_db_user:kzMdx2AKMktgfPtf@ac-wl0iwws-shard-00-00.qkbdpus.mongodb.net:27017,ac-wl0iwws-shard-00-01.qkbdpus.mongodb.net:27017,ac-wl0iwws-shard-00-02.qkbdpus.mongodb.net:27017/?ssl=true&replicaSet=atlas-l6oo58-shard-0&authSource=admin';
 
@@ -74,7 +69,6 @@ const UserSchema = new mongoose.Schema({
 const UserModel = mongoose.models.User || mongoose.model('User', UserSchema);
 const mem = new Map();
 
-// ---------- HELPERS ----------
 function defaultBalances() {
   return {
     Coins: 50000, Gems: 50000, Tokens: 50000, StumbleTokens: 50000,
@@ -84,16 +78,13 @@ function defaultBalances() {
   };
 }
 
-// ✅ CORRIGIDO: o jogo espera o DEFAULT_SKIN="SKIN1" e DEFAULT_COLOR="COLOR1"
-// (conforme dump.cs de SkinsController). Antes o item não tinha "id",
-// o que fazia o SkinsController não achar a skin equipada -> personagem invisível.
 function defaultEquipped() {
   return {
     equippedItems: [
-      { slot: 'SKIN',      item: { id: 'SKIN1',  flags: [], type: 'SKIN',      modelUrl: '', textureUrl: '' } },
-      { slot: 'COLOR',     item: { id: 'COLOR1', flags: [], type: 'COLOR',     modelUrl: '', textureUrl: '' } },
-      { slot: 'ANIMATION', item: { id: '',       flags: [], type: 'ANIMATION', modelUrl: '', textureUrl: '' } },
-      { slot: 'FOOTSTEPS', item: { id: '',       flags: [], type: 'FOOTSTEPS', modelUrl: '', textureUrl: '' } }
+      { slot: 'SKIN', item: { id: 'SKIN1', flags: [], type: 'SKIN', modelUrl: '', textureUrl: '' } },
+      { slot: 'COLOR', item: { id: 'COLOR1', flags: [], type: 'COLOR', modelUrl: '', textureUrl: '' } },
+      { slot: 'ANIMATION', item: { id: '', flags: [], type: 'ANIMATION', modelUrl: '', textureUrl: '' } },
+      { slot: 'FOOTSTEPS', item: { id: '', flags: [], type: 'FOOTSTEPS', modelUrl: '', textureUrl: '' } }
     ],
     hairModelUri: '',
     hairTextureUri: '',
@@ -169,11 +160,6 @@ function makeJwt(id, extra = {}) {
   );
 }
 
-// ✅ CORRIGIDO: as listas abaixo DEVEM bater com os IDs do shared.json.
-// Antes tinha SKIN821, SKIN798, DEFAULT, footsteps_smoke, animation1, emote_*
-// que NÃO existem como SkinDef/EmoteDefinition no build 0.63.2,
-// causando NullReferenceException em GetDataToCreateCache -> cache vazio ->
-// skins não aparecem + personagem invisível.
 function buildUserPayload(u, deviceId, stumbleId) {
   const id = String(u.id || u.deviceId || deviceId);
   const bal = Object.assign(defaultBalances(), u.balances || {});
@@ -240,7 +226,6 @@ function loginResponse(u, deviceId, stumbleId) {
   };
 }
 
-// ---------- ROTAS ----------
 app.get('/debug/shared', (_req, res) => res.status(200).json({ sharedHash, sharedData }));
 
 app.get(['/user/config', '/user/config/', '/user/configuration', '/user/configuration/'], (_req, res) => {
@@ -300,7 +285,6 @@ app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => 
   res.status(200).json({ success: true, Success: true, name: u.name, Name: u.name });
 });
 
-// MISSÕES: estrutura exata para parar o carregamento infinito
 app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missionx', '/missionx/'], (_req, res) => {
   res.status(200).json({
     MissionsProgressionsUpdated: [],
@@ -388,7 +372,6 @@ app.get(['/round/finish/:round', '/round/finishv2/:round', '/round/finish'], (_r
   res.status(200).json({ success: true, Success: true });
 });
 
-// Catch-all inteligente por palavra-chave
 app.use((req, res, next) => {
   const u = req.originalUrl.toLowerCase();
   if (u.includes('mission')) {
@@ -409,10 +392,7 @@ app.use((req, res, next) => {
     return res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [] });
   }
   if (u.includes('tournament')) {
-    return res.status(200).json({
-      tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [],
-      Tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || []
-    });
+    return res.status(200).json({ tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [], Tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [] });
   }
   next();
 });
