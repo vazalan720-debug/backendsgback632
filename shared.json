@@ -38,7 +38,7 @@
         ],
         "DefaultBundle": 0,
         "RewardsShown": [
-          { "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN984" }, "ShowAsCard": false }
+          { "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN1" }, "ShowAsCard": false }
         ]
       },
       "Content": {
@@ -57,7 +57,7 @@
                   },
                   {
                     "IsPremium": false,
-                    "Rewards": [ { "Amount": 1, "Type": "SKIN", "TypeInfo": "COMMON" } ],
+                    "Rewards": [ { "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN1" } ],
                     "SlotCategory": "NORMAL",
                     "UnlockCost": 90
                   }
@@ -116,23 +116,12 @@
     { "RequiredXP": 600 }
   ],
   "Skins_v4": [
-    { "ID": "SKIN1", "SkinID": "SKIN1", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN821", "SkinID": "SKIN821", "hidden": false, "NoGacha": false, "FriendlyName": "Special Skin", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN798", "SkinID": "SKIN798", "hidden": false, "NoGacha": false, "FriendlyName": "Epic Skin", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "DEFAULT", "SkinID": "DEFAULT", "hidden": false, "NoGacha": false, "FriendlyName": "Stumbler", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
+    { "ID": "SKIN1", "SkinID": "SKIN1", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN2", "SkinID": "SKIN2", "hidden": false, "NoGacha": false, "FriendlyName": "Stumbler 2", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
   ],
-  "Footsteps_v2": [
-    { "ID": "footsteps_smoke", "SkinID": "footsteps_smoke", "hidden": false, "NoGacha": false, "FriendlyName": "Default Footsteps", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
-  ],
-  "Emotes_v2": [
-    { "ID": "emote_happy", "SkinID": "emote_happy", "hidden": false, "NoGacha": false, "FriendlyName": "Happy", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "emote_cry", "SkinID": "emote_cry", "hidden": false, "NoGacha": false, "FriendlyName": "Cry", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "emote_hi", "SkinID": "emote_hi", "hidden": false, "NoGacha": false, "FriendlyName": "Hi", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "emote_gg", "SkinID": "emote_gg", "hidden": false, "NoGacha": false, "FriendlyName": "GG", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
-  ],
-  "Animations_v2": [
-    { "ID": "animation1", "SkinID": "animation1", "hidden": false, "NoGacha": false, "FriendlyName": "Idle", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
-  ],
+  "Footsteps_v2": [],
+  "Emotes_v2": [],
+  "Animations_v2": [],
   "RoundLevels_v2": [],
   "RoundRewards": [],
   "GeneralSettings": {
@@ -217,3 +206,5 @@
   "MissionObjectives": [],
   "LocalNotifications": {},
   "EndOfMatchReward": {},
+  "Shards": { "Shards": [], "ShardData": {} },
+  "Themes
