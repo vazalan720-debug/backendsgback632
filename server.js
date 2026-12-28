@@ -1,5 +1,4 @@
 require('dotenv').config();
-
 const express = require('express');
 const jwt = require('jsonwebtoken');
 const mongoose = require('mongoose');
@@ -31,7 +30,6 @@ app.use((req, res, next) => {
 
 let sharedData = {};
 let sharedHash = '';
-
 try {
   const p = path.join(__dirname, 'shared.json');
   sharedData = JSON.parse(fs.readFileSync(p, 'utf8'));
@@ -69,6 +67,7 @@ const UserSchema = new mongoose.Schema({
 }, { collection: 'users' });
 
 const UserModel = mongoose.models.User || mongoose.model('User', UserSchema);
+
 const mem = new Map();
 
 function defaultBalances() {
@@ -80,7 +79,6 @@ function defaultBalances() {
   };
 }
 
-// Formato PlayerCosmetics exigido pelo jogo para renderizar o personagem
 function defaultEquipped() {
   return {
     equippedItems: [
@@ -99,11 +97,11 @@ function defaultUser(deviceId, stumbleId) {
   const key = deviceId || stumbleId || 'anon';
   const short = key.replace(/[^a-zA-Z0-9]/g, '').slice(0, 6) || '0d460b';
   return {
-    _id: key,
+    id: key,
     deviceId: key,
     stumbleId: stumbleId || key,
     country: 'BR',
-    name: 'Player_' + short,
+    name: 'Player' + short,
     level: 4,
     xp: 200,
     trophies: 1000,
@@ -121,7 +119,6 @@ async function getUser(deviceId, stumbleId) {
   if (!mem.has(key)) mem.set(key, defaultUser(key, stumbleId));
   const memUser = mem.get(key);
   if (!dbReady) return memUser;
-
   try {
     const u = await UserModel.findOneAndUpdate(
       { deviceId: key },
@@ -145,7 +142,6 @@ async function getUser(deviceId, stumbleId) {
       },
       { new: true, upsert: true }
     ).lean();
-
     if (u) {
       u.balances = Object.assign(defaultBalances(), u.balances || {});
       u.equipped = Object.assign(defaultEquipped(), u.equipped || {});
@@ -166,7 +162,7 @@ function makeJwt(id, extra = {}) {
 }
 
 function buildUserPayload(u, deviceId, stumbleId) {
-  const id = String(u._id || u.deviceId || deviceId);
+  const id = String(u.id || u.deviceId || deviceId);
   const bal = Object.assign(defaultBalances(), u.balances || {});
   const eq = Object.assign(defaultEquipped(), u.equipped || {});
   const lvl = u.level || 4;
@@ -176,7 +172,7 @@ function buildUserPayload(u, deviceId, stumbleId) {
   const passStars = u.passStars != null ? u.passStars : 75;
   const passTier = u.battlePassTier || 1;
   const isPremium = u.isPremiumPass !== false;
-  const name = u.name || ('Player_' + id.slice(0, 6));
+  const name = u.name || ('Player' + id.slice(0, 6));
 
   return {
     id, Id: id,
@@ -191,10 +187,10 @@ function buildUserPayload(u, deviceId, stumbleId) {
     balances: bal, Balances: bal,
     equipped: eq, Equipped: eq,
     EquippedCosmetics: eq,
-    Skins: ['SKIN1', 'SKIN821', 'SKIN798', 'DEFAULT'],
-    Footsteps: ['footsteps_smoke'],
-    Animations: ['animation1'],
-    Emotes: ['emote_happy', 'emote_cry', 'emote_hi', 'emote_gg'],
+    Skins: ['SKIN1', 'SKIN2'],
+    Footsteps: [],
+    Animations: [],
+    Emotes: [],
     PassStars: passStars, BattlePassStars: passStars,
     BattlePassLevel: passTier, BattlePassTier: passTier,
     IsPremiumPass: isPremium, HasPremiumPass: isPremium
@@ -206,7 +202,6 @@ function loginResponse(u, deviceId, stumbleId) {
   const id = userObj.Id;
   const ph = makeJwt(id, { deviceId: userObj.DeviceId, stumbleId: userObj.StumbleId, country: userObj.Country });
   const rewardHash = 'sha256:' + crypto.createHash('sha256').update(`reward-${id}`).digest('hex');
-
   return {
     success: true, Success: true,
     User: userObj,
@@ -233,7 +228,6 @@ function loginResponse(u, deviceId, stumbleId) {
 }
 
 // ---------- ROTAS ----------
-
 app.get('/debug/shared', (_req, res) => res.status(200).json({ sharedHash, sharedData }));
 
 app.get(['/user/config', '/user/config/', '/user/configuration', '/user/configuration/'], (_req, res) => {
@@ -293,7 +287,6 @@ app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => 
   res.status(200).json({ success: true, Success: true, name: u.name, Name: u.name });
 });
 
-// MISSÕES: Estrutura exata para parar o carregamento infinito
 app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missionx', '/missionx/'], (_req, res) => {
   res.status(200).json({
     MissionsProgressionsUpdated: [],
