@@ -9,7 +9,6 @@ const path = require('path');
 const app = express();
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));
-
 app.use((req, _res, next) => { console.log(`[REQ] ${req.method} ${req.originalUrl}`); next(); });
 app.use((req, _res, next) => { req.url = req.url.replace(/\/{2,}/g, '/'); next(); });
 app.use((req, res, next) => {
@@ -70,6 +69,7 @@ function defaultBalances() {
   };
 }
 
+// >>> O campo "id" no item e OBRIGATORIO. >>>
 function defaultEquipped() {
   return {
     equippedItems: [
@@ -180,7 +180,6 @@ function loginResponse(u, deviceId, stumbleId) {
   };
 }
 
-// ===== ROTAS =====
 app.get('/debug/shared', (_req, res) => res.status(200).json({ sharedHash, sharedData }));
 app.get('/debug/login', async (_req, res) => {
   const u = await getUser('debug-device');
@@ -228,19 +227,8 @@ app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => 
   res.status(200).json({ success: true, Success: true, name: u.name, Name: u.name });
 });
 
-// >>> NOVO: ROTAS DE FRIENDS (para parar o "Loading friends" infinito) <<<
 app.get(['/friends', '/friends/', '/friends/list', '/friends/list/', '/user/friends', '/user/friends/'], (_req, res) => {
-  res.status(200).json({
-    Friends: [],
-    friends: [],
-    PendingInvites: [],
-    pendingInvites: [],
-    RecommendedFriends: [],
-    recommendedFriends: [],
-    FriendsOnline: 0,
-    friendsOnline: 0,
-    success: true, Success: true
-  });
+  res.status(200).json({ Friends: [], friends: [], PendingInvites: [], pendingInvites: [], RecommendedFriends: [], recommendedFriends: [], FriendsOnline: 0, friendsOnline: 0, success: true, Success: true });
 });
 app.get(['/friends/pending', '/friends/pending/', '/friends/invites', '/friends/invites/'], (_req, res) => {
   res.status(200).json({ PendingInvites: [], pendingInvites: [], invites: [], success: true });
