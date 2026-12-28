@@ -19,7 +19,7 @@ app.use((req, res, next) => {
   next();
 });
 
-// >>> NOVO: Carrega todos os arquivos JSON modulares <<<
+// ===== LOAD MODULAR JSONs =====
 let sharedData = {};
 let sharedHash = '';
 
@@ -34,17 +34,18 @@ function loadJsonFile(filename) {
 }
 
 function rebuildSharedData() {
-  // Carrega o base
   const base = loadJsonFile('shared.json');
   const skins = loadJsonFile('skins.json');
+  const shop = loadJsonFile('shop.json');
   const missions = loadJsonFile('missions.json');
   const battlepass = loadJsonFile('battlepass.json');
   const events = loadJsonFile('events.json');
 
-  // Combina tudo
+  // Merge: base primeiro, depois os modulares sobrescrevem
   sharedData = {
     ...base,
     ...skins,
+    ...shop,
     ...missions,
     ...battlepass,
     ...events
@@ -84,8 +85,6 @@ const UserSchema = new mongoose.Schema({
 const UserModel = mongoose.models.User || mongoose.model('User', UserSchema);
 const mem = new Map();
 
-const ALL_SKINS = (sharedData.Skins_v4 || []).map(s => s.ID);
-
 function defaultBalances() {
   return {
     Coins: 50000, Gems: 50000, Tokens: 50000, StumbleTokens: 50000,
@@ -98,10 +97,10 @@ function defaultBalances() {
 function defaultEquipped() {
   return {
     equippedItems: [
-      { slot: 'SKIN',      item: { id: 'SKIN1',  flags: [], type: 'SKIN',      modelUrl: '', textureUrl: '' } },
-      { slot: 'COLOR',     item: { id: 'COLOR1', flags: [], type: 'COLOR',     modelUrl: '', textureUrl: '' } },
-      { slot: 'ANIMATION', item: { id: '',       flags: [], type: 'ANIMATION', modelUrl: '', textureUrl: '' } },
-      { slot: 'FOOTSTEPS', item: { id: '',       flags: [], type: 'FOOTSTEPS', modelUrl: '', textureUrl: '' } }
+      { slot: 'SKIN', item: { id: 'SKIN1', flags: [], type: 'SKIN', modelUrl: '', textureUrl: '' } },
+      { slot: 'COLOR', item: { id: 'COLOR1', flags: [], type: 'COLOR', modelUrl: '', textureUrl: '' } },
+      { slot: 'ANIMATION', item: { id: '', flags: [], type: 'ANIMATION', modelUrl: '', textureUrl: '' } },
+      { slot: 'FOOTSTEPS', item: { id: '', flags: [], type: 'FOOTSTEPS', modelUrl: '', textureUrl: '' } }
     ],
     hairModelUri: '',
     hairTextureUri: '',
@@ -164,6 +163,7 @@ function buildUserPayload(u, deviceId, stumbleId) {
   const bal = Object.assign(defaultBalances(), u.balances || {});
   const eq = Object.assign(defaultEquipped(), u.equipped || {});
   const name = u.name || ('Player' + id.slice(0, 6));
+  const allSkins = (sharedData.Skins_v4 || []).map(s => s.ID);
   return {
     id, Id: id,
     deviceId: deviceId || id, DeviceId: deviceId || id,
@@ -178,7 +178,7 @@ function buildUserPayload(u, deviceId, stumbleId) {
     Crowns: u.crowns != null ? u.crowns : 10,
     balances: bal, Balances: bal,
     equipped: eq, Equipped: eq, EquippedCosmetics: eq,
-    Skins: ALL_SKINS,
+    Skins: allSkins,
     Footsteps: [],
     Animations: [],
     Emotes: [],
@@ -205,16 +205,16 @@ function loginResponse(u, deviceId, stumbleId) {
   };
 }
 
-// >>> NOVO: Endpoint para recarregar os JSONs sem reiniciar o servidor <<<
-app.post('/admin/reload', (_req, res) => {
-  rebuildSharedData();
-  res.status(200).json({ success: true, message: 'Shared data recarregada', hash: sharedHash });
-});
-
+// ===== ROTAS =====
 app.get('/debug/shared', (_req, res) => res.status(200).json({ sharedHash, sharedData }));
 app.get('/debug/login', async (_req, res) => {
   const u = await getUser('debug-device');
   res.status(200).json(loginResponse(u, 'debug-device', null));
+});
+
+app.post('/admin/reload', (_req, res) => {
+  rebuildSharedData();
+  res.status(200).json({ success: true, message: 'Shared data recarregada', hash: sharedHash });
 });
 
 app.get(['/user/config', '/user/config/', '/user/configuration', '/user/configuration/'], (_req, res) => res.status(200).json(sharedData));
@@ -273,17 +273,12 @@ app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missi
     MilestonesAutoClaimedData: [],
     missions: sharedData.Missions || [],
     Missions: sharedData.Missions || [],
-    success: true,
-    Success: true
+    success: true, Success: true
   });
 });
 
 app.get(['/events', '/events/', '/user/events', '/user/events/'], (_req, res) => {
-  res.status(200).json({
-    events: sharedData.GameEvents || [],
-    Events: sharedData.GameEvents || [],
-    GameEvents: sharedData.GameEvents || []
-  });
+  res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [], GameEvents: sharedData.GameEvents || [] });
 });
 
 app.get(['/tournaments', '/tournaments/', '/tournamentx', '/tournamentx/'], (_req, res) => {
@@ -295,23 +290,14 @@ app.get(['/battlepass', '/battlepass/', '/battlepass/state'], async (req, res) =
   const deviceId = req.query.deviceId || req.query.id || 'unknown';
   const u = await getUser(deviceId);
   res.status(200).json({
-    battlePass: sharedData.BattlePass || {},
-    BattlePass: sharedData.BattlePass || {},
+    battlePass: sharedData.BattlePass || {}, BattlePass: sharedData.BattlePass || {},
     battlePasses: sharedData.BattlePassesV3 || sharedData.BattlePasses || [],
     BattlePasses: sharedData.BattlePassesV3 || sharedData.BattlePasses || [],
     BattlePassesV3: sharedData.BattlePassesV3 || [],
-    Stars: u.passStars != null ? u.passStars : 75,
-    stars: u.passStars != null ? u.passStars : 75,
-    PassStars: u.passStars != null ? u.passStars : 75,
-    BattlePassStars: u.passStars != null ? u.passStars : 75,
-    Tier: u.battlePassTier || 1,
-    tier: u.battlePassTier || 1,
-    Level: u.battlePassTier || 1,
-    level: u.battlePassTier || 1,
-    IsPremium: true,
-    IsPremiumPass: true,
-    HasPremium: true,
-    HasPremiumPass: true
+    Stars: u.passStars != null ? u.passStars : 75, stars: u.passStars != null ? u.passStars : 75,
+    PassStars: u.passStars != null ? u.passStars : 75, BattlePassStars: u.passStars != null ? u.passStars : 75,
+    Tier: u.battlePassTier || 1, tier: u.battlePassTier || 1, Level: u.battlePassTier || 1, level: u.battlePassTier || 1,
+    IsPremium: true, IsPremiumPass: true, HasPremium: true, HasPremiumPass: true
   });
 });
 
