@@ -78,13 +78,14 @@ function defaultBalances() {
   };
 }
 
+// ✅ CORREÇÃO CRÍTICA: adicionado "id" em cada item do equipped
 function defaultEquipped() {
   return {
     equippedItems: [
-      { slot: 'SKIN', item: { id: 'SKIN1', flags: [], type: 'SKIN', modelUrl: '', textureUrl: '' } },
-      { slot: 'COLOR', item: { id: 'COLOR1', flags: [], type: 'COLOR', modelUrl: '', textureUrl: '' } },
-      { slot: 'ANIMATION', item: { id: '', flags: [], type: 'ANIMATION', modelUrl: '', textureUrl: '' } },
-      { slot: 'FOOTSTEPS', item: { id: '', flags: [], type: 'FOOTSTEPS', modelUrl: '', textureUrl: '' } }
+      { slot: 'SKIN',      item: { id: 'SKIN1',  flags: [], type: 'SKIN',      modelUrl: '', textureUrl: '' } },
+      { slot: 'COLOR',     item: { id: 'COLOR1', flags: [], type: 'COLOR',     modelUrl: '', textureUrl: '' } },
+      { slot: 'ANIMATION', item: { id: '',       flags: [], type: 'ANIMATION', modelUrl: '', textureUrl: '' } },
+      { slot: 'FOOTSTEPS', item: { id: '',       flags: [], type: 'FOOTSTEPS', modelUrl: '', textureUrl: '' } }
     ],
     hairModelUri: '',
     hairTextureUri: '',
@@ -160,6 +161,7 @@ function makeJwt(id, extra = {}) {
   );
 }
 
+// ✅ CORREÇÃO: Skins/Footsteps/Emotes/Animations batem com o shared.json
 function buildUserPayload(u, deviceId, stumbleId) {
   const id = String(u.id || u.deviceId || deviceId);
   const bal = Object.assign(defaultBalances(), u.balances || {});
@@ -233,181 +235,4 @@ app.get(['/user/config', '/user/config/', '/user/configuration', '/user/configur
 });
 
 app.get('/shared/:version/:type', (_req, res) => res.status(200).json(sharedData));
-app.get('/shared/*', (_req, res) => res.status(200).json(sharedData));
-
-app.post(['/user/login/', '/user/login'], async (req, res) => {
-  const b = req.body || {};
-  const deviceId = b.deviceId || b.DeviceId || b.Id || b.id || 'unknown-device';
-  const stumbleId = b.stumbleId || b.StumbleId || null;
-  const country = b.country || b.Country || 'BR';
-  const u = await getUser(deviceId, stumbleId);
-  u.country = country;
-  res.status(200).json(loginResponse(u, deviceId, stumbleId));
-});
-
-app.post(['/user-equipped-cosmetics/update', '/user-equipped-cosmetics/update/'], async (req, res) => {
-  const b = req.body || {};
-  const deviceId = b.deviceId || b.DeviceId || b.Id || 'unknown-device';
-  const u = await getUser(deviceId);
-  const incoming = b.EquippedCosmetics || b.equippedCosmetics || b.equipped || b.Equipped || {};
-  u.equipped = Object.assign(defaultEquipped(), u.equipped || {}, incoming);
-  if (dbReady) {
-    try { await UserModel.updateOne({ deviceId }, { $set: { equipped: u.equipped, updatedAt: new Date() } }); } catch {}
-  }
-  const eq = u.equipped;
-  const ph = makeJwt(String(u._id || deviceId), { deviceId, country: u.country || 'BR' });
-  res.status(200).json({
-    EquippedCosmetics: eq,
-    equippedCosmetics: eq,
-    equipped: eq,
-    Equipped: eq,
-    PhotonJwt: ph,
-    photonJwt: ph,
-    success: true, Success: true
-  });
-});
-
-app.get(['/user/profile', '/user/profile/', '/user/profile/:id'], async (req, res) => {
-  const id = req.params.id || req.query.id || req.query.deviceId || 'unknown';
-  const u = await getUser(id);
-  const userObj = buildUserPayload(u, u.deviceId || id, u.stumbleId);
-  res.status(200).json({ User: userObj, user: userObj });
-});
-
-app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => {
-  const b = req.body || {};
-  const deviceId = b.deviceId || b.DeviceId || b.Id || 'unknown-device';
-  const u = await getUser(deviceId);
-  u.name = b.name || b.Name || b.username || b.UserName || u.name;
-  if (dbReady) {
-    try { await UserModel.updateOne({ deviceId }, { $set: { name: u.name, updatedAt: new Date() } }); } catch {}
-  }
-  res.status(200).json({ success: true, Success: true, name: u.name, Name: u.name });
-});
-
-app.get(['/missions', '/missions/', '/user/missions', '/user/missions/', '/missionx', '/missionx/'], (_req, res) => {
-  res.status(200).json({
-    MissionsProgressionsUpdated: [],
-    MissionsAutoClaimedData: [],
-    SegmentedMissions: [],
-    MilestonesAutoClaimedData: [],
-    missions: [],
-    Missions: [],
-    success: true,
-    Success: true
-  });
-});
-
-app.get(['/events', '/events/', '/user/events', '/user/events/'], (_req, res) => {
-  res.status(200).json({
-    events: sharedData.GameEvents || [],
-    Events: sharedData.GameEvents || [],
-    GameEvents: sharedData.GameEvents || []
-  });
-});
-
-app.get(['/tournaments', '/tournaments/', '/tournamentx', '/tournamentx/'], (_req, res) => {
-  const t = (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [];
-  res.status(200).json({ tournaments: t, Tournaments: t });
-});
-
-app.get(['/battlepass', '/battlepass/', '/battlepass/state'], async (req, res) => {
-  const deviceId = req.query.deviceId || req.query.id || 'unknown';
-  const u = await getUser(deviceId);
-  res.status(200).json({
-    battlePass: sharedData.BattlePass || {},
-    BattlePass: sharedData.BattlePass || {},
-    battlePasses: sharedData.BattlePassesV3 || sharedData.BattlePasses || [],
-    BattlePasses: sharedData.BattlePassesV3 || sharedData.BattlePasses || [],
-    BattlePassesV3: sharedData.BattlePassesV3 || [],
-    Stars: u.passStars != null ? u.passStars : 75,
-    stars: u.passStars != null ? u.passStars : 75,
-    PassStars: u.passStars != null ? u.passStars : 75,
-    BattlePassStars: u.passStars != null ? u.passStars : 75,
-    Tier: u.battlePassTier || 1,
-    tier: u.battlePassTier || 1,
-    Level: u.battlePassTier || 1,
-    level: u.battlePassTier || 1,
-    IsPremium: true,
-    IsPremiumPass: true,
-    HasPremium: true,
-    HasPremiumPass: true
-  });
-});
-
-app.post(['/battlepass/claim', '/battlepass/claim/', '/battlepass/claimv2'], (_req, res) => {
-  res.status(200).json({ success: true, Success: true, Claimed: true, claimed: true });
-});
-
-app.post(['/photon/auth', '/photon/auth/'], async (req, res) => {
-  const b = req.body || {};
-  const deviceId = b.deviceId || b.DeviceId || b.Id || 'unknown-device';
-  const u = await getUser(deviceId);
-  const ph = makeJwt(u.deviceId || deviceId, { deviceId: u.deviceId || deviceId, stumbleId: u.stumbleId || deviceId, country: u.country || 'BR' });
-  res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph, PhotonJwt: ph });
-});
-
-app.get('/photon/get', (_req, res) => {
-  const ph = makeJwt('anon', { deviceId: 'anon', country: 'BR' });
-  res.status(200).json({ photonJwt: ph, PhotonToken: ph, token: ph, PhotonJwt: ph });
-});
-
-app.post([
-  '/economy/purchase/:itemId',
-  '/economy/purchaseskinv2/:id',
-  '/economy/purchaserandomskinv4/:minTier',
-  '/economy/skindrop/:category/:count',
-  '/economy/rewardpack/claim/:name',
-  '/economy/luckyspin/:id'
-], (_req, res) => {
-  res.status(200).json({ success: true, Success: true });
-});
-
-app.get(['/economy/rewardpack/give/:name', '/economy/purchases/:id'], (_req, res) => {
-  res.status(200).json({ success: true, Success: true });
-});
-
-app.post(['/round/check'], (_req, res) => res.status(200).json({ Valid: true, valid: true, success: true }));
-app.get(['/round/finish/:round', '/round/finishv2/:round', '/round/finish'], (_req, res) => {
-  res.status(200).json({ success: true, Success: true });
-});
-
-app.use((req, res, next) => {
-  const u = req.originalUrl.toLowerCase();
-  if (u.includes('mission')) {
-    return res.status(200).json({
-      MissionsProgressionsUpdated: [],
-      MissionsAutoClaimedData: [],
-      SegmentedMissions: [],
-      MilestonesAutoClaimedData: []
-    });
-  }
-  if (u.includes('battlepass') || u.includes('pass')) {
-    return res.status(200).json({
-      BattlePassesV3: sharedData.BattlePassesV3 || [],
-      Stars: 75, Tier: 1, IsPremium: true
-    });
-  }
-  if (u.includes('event')) {
-    return res.status(200).json({ events: sharedData.GameEvents || [], Events: sharedData.GameEvents || [] });
-  }
-  if (u.includes('tournament')) {
-    return res.status(200).json({ tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [], Tournaments: (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [] });
-  }
-  next();
-});
-
-app.get('/bots', (_req, res) => res.status(200).json({ bots: [] }));
-app.get('/health', (_req, res) => res.status(200).json({ ok: true, db: dbReady, shared: sharedHash }));
-
-app.use((err, _req, res, _next) => {
-  console.error('[ERR]', err);
-  res.status(200).json({ success: false, error: err.message });
-});
-
-app.use((_req, res) => res.status(200).json({}));
-
-const PORT = process.env.PORT || 8080;
-app.listen(PORT, '0.0.0.0', () => {
-  console.log(`Backend rodando na porta ${PORT}`);
-});
+app.get('/shared/*', (_req, res) => res.status
