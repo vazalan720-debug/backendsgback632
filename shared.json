@@ -144,7 +144,25 @@
   ],
   "Skins_v4": [
     { "ID": "SKIN1", "SkinID": "SKIN1", "hidden": false, "NoGacha": false, "FriendlyName": "Mr. Stumble", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "SKIN2", "SkinID": "SKIN2", "hidden": false, "NoGacha": false, "FriendlyName": "Stumbler 2", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 }
+    { "ID": "SKIN2", "SkinID": "SKIN2", "hidden": false, "NoGacha": false, "FriendlyName": "Stumbler 2", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN3", "SkinID": "SKIN3", "hidden": false, "NoGacha": false, "FriendlyName": "Ninja", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN4", "SkinID": "SKIN4", "hidden": false, "NoGacha": false, "FriendlyName": "Pirate", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN5", "SkinID": "SKIN5", "hidden": false, "NoGacha": false, "FriendlyName": "Robot", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN6", "SkinID": "SKIN6", "hidden": false, "NoGacha": false, "FriendlyName": "Knight", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN7", "SkinID": "SKIN7", "hidden": false, "NoGacha": false, "FriendlyName": "Astronaut", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN8", "SkinID": "SKIN8", "hidden": false, "NoGacha": false, "FriendlyName": "Zombie", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN9", "SkinID": "SKIN9", "hidden": false, "NoGacha": false, "FriendlyName": "Viking", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN10", "SkinID": "SKIN10", "hidden": false, "NoGacha": false, "FriendlyName": "Superhero", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN11", "SkinID": "SKIN11", "hidden": false, "NoGacha": false, "FriendlyName": "Wizard", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN12", "SkinID": "SKIN12", "hidden": false, "NoGacha": false, "FriendlyName": "Alien", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN13", "SkinID": "SKIN13", "hidden": false, "NoGacha": false, "FriendlyName": "Cowboy", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN14", "SkinID": "SKIN14", "hidden": false, "NoGacha": false, "FriendlyName": "Detective", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN15", "SkinID": "SKIN15", "hidden": false, "NoGacha": false, "FriendlyName": "Chef", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN16", "SkinID": "SKIN16", "hidden": false, "NoGacha": false, "FriendlyName": "Doctor", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN17", "SkinID": "SKIN17", "hidden": false, "NoGacha": false, "FriendlyName": "Firefighter", "Rarity": "RARE", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN18", "SkinID": "SKIN18", "hidden": false, "NoGacha": false, "FriendlyName": "Police", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN19", "SkinID": "SKIN19", "hidden": false, "NoGacha": false, "FriendlyName": "Soldier", "Rarity": "EPIC", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "SKIN20", "SkinID": "SKIN20", "hidden": false, "NoGacha": false, "FriendlyName": "King", "Rarity": "LEGENDARY", "Version": "0.63.2", "RequiredShards": 0 }
   ],
   "Footsteps_v2": [],
   "Emotes_v2": [],
@@ -247,32 +265,20 @@
     {
       "Id": "PROG001",
       "Milestones": [
-        {
-          "Id": "MILESTONE001",
-          "MilestoneRewards": [],
-          "InitialXP": 0,
-          "TotalXP": 100
-        }
+        { "Id": "MILESTONE001", "MilestoneRewards": [], "InitialXP": 0, "TotalXP": 100 }
       ],
       "RewardPriorities": []
     }
   ],
   "GameEventXPTypes": [
-    {
-      "ExperienceId": "XP001",
-      "EventRoundsExperience": [10, 20, 30, 40]
-    }
+    { "ExperienceId": "XP001", "EventRoundsExperience": [10, 20, 30, 40] }
   ],
   "GameEventsLeaderboardRewards": [
     {
       "LeaderboardRewardsConfigId": "LB001",
       "LeaderboardRankingCriteria": "EventXP",
       "LeaderboardRewards": [
-        {
-          "Positions": [1],
-          "IsPercentageRange": false,
-          "Rewards": []
-        }
+        { "Positions": [1], "IsPercentageRange": false, "Rewards": [] }
       ],
       "RewardPriorities": []
     }
