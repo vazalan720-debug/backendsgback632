@@ -49,18 +49,8 @@
             "Sections": [
               {
                 "Slots": [
-                  {
-                    "IsPremium": true,
-                    "Rewards": [ { "Amount": 50, "Type": "CURRENCY", "TypeInfo": "gems" } ],
-                    "SlotCategory": "NORMAL",
-                    "UnlockCost": 70
-                  },
-                  {
-                    "IsPremium": false,
-                    "Rewards": [ { "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN1" } ],
-                    "SlotCategory": "NORMAL",
-                    "UnlockCost": 90
-                  }
+                  { "IsPremium": true, "Rewards": [ { "Amount": 50, "Type": "CURRENCY", "TypeInfo": "gems" } ], "SlotCategory": "NORMAL", "UnlockCost": 70 },
+                  { "IsPremium": false, "Rewards": [ { "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN1" } ], "SlotCategory": "NORMAL", "UnlockCost": 90 }
                 ]
               }
             ]
@@ -85,16 +75,12 @@
     "RewardedDisabled": true,
     "RewardedCount": 0,
     "AgeSettings": { "AskAge": false, "Countries": [] },
-    "InterstitialSettings": {
-      "DefaultDisableInterstitials": true,
-      "DefaultIntervalSeconds": 300,
-      "CountrySettings": []
-    },
+    "InterstitialSettings": { "DefaultDisableInterstitials": true, "DefaultIntervalSeconds": 300, "CountrySettings": [] },
     "TestDevices": [],
     "DisableForDevices": []
   },
   "ShopDef": {
-    "GeneralConfig": { "RecommendedGemOfferID": "gems_1", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
+    "GeneralConfig": { "RecommendedGemOfferID": "", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
     "Categories": [
       { "Name": "SKINS", "SortOrder": 0 },
       { "Name": "OFFERS", "SortOrder": 1 },
@@ -168,13 +154,7 @@
     "IOSLastVersionAvailable": "0.63.2",
     "SteamLastVersionAvailable": "0.63.2"
   },
-  "SupportSettings": {
-    "EnableSupportRequests": false,
-    "SendAnyLogs": false,
-    "SendNormalLogs": false,
-    "MaxLogConditionLength": 0,
-    "SkipLogsStartingWith": []
-  },
+  "SupportSettings": { "EnableSupportRequests": false, "SendAnyLogs": false, "SendNormalLogs": false, "MaxLogConditionLength": 0, "SkipLogsStartingWith": [] },
   "PhotonSettings": {},
   "UseFirebase": false,
   "DisableAdmob": true,
@@ -221,12 +201,7 @@
   "EndOfMatchReward": {},
   "Shards": { "Shards": [], "ShardData": {} },
   "Themes": {},
-  "CurrencyMetadata": {
-    "coins": { "Name": "Coins" },
-    "gems": { "Name": "Gems" },
-    "tokens": { "Name": "Stumble Tokens" },
-    "dust": { "Name": "Dust" }
-  },
+  "CurrencyMetadata": { "coins": { "Name": "Coins" }, "gems": { "Name": "Gems" }, "tokens": { "Name": "Stumble Tokens" }, "dust": { "Name": "Dust" } },
   "LootBoxes": { "LootBoxes": [], "LootTables": {} },
   "TournamentXConfig": {
     "Tournaments": [
