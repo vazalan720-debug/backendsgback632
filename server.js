@@ -60,6 +60,8 @@ const UserSchema = new mongoose.Schema({
 const UserModel = mongoose.models.User || mongoose.model('User', UserSchema);
 const mem = new Map();
 
+const ALL_SKINS = ['SKIN1','SKIN2','SKIN3','SKIN4','SKIN5','SKIN6','SKIN7','SKIN8','SKIN9','SKIN10','SKIN11','SKIN12','SKIN13','SKIN14','SKIN15','SKIN16','SKIN17','SKIN18','SKIN19','SKIN20'];
+
 function defaultBalances() {
   return {
     Coins: 50000, Gems: 50000, Tokens: 50000, StumbleTokens: 50000,
@@ -152,7 +154,7 @@ function buildUserPayload(u, deviceId, stumbleId) {
     Crowns: u.crowns != null ? u.crowns : 10,
     balances: bal, Balances: bal,
     equipped: eq, Equipped: eq, EquippedCosmetics: eq,
-    Skins: ['SKIN1', 'SKIN2'],
+    Skins: ALL_SKINS,
     Footsteps: [],
     Animations: [],
     Emotes: [],
@@ -226,7 +228,6 @@ app.post(['/user/updateusername', '/user/updateusername/'], async (req, res) => 
   res.status(200).json({ success: true, Success: true, name: u.name, Name: u.name });
 });
 
-// >>> ROTAS DE FRIENDS (todas as variantes possiveis) <<<
 const friendsEmpty = { Friends: [], friends: [], PendingInvites: [], pendingInvites: [], RecommendedFriends: [], recommendedFriends: [], FriendsOnline: 0, friendsOnline: 0, OnlineFriends: [], onlineFriends: [], success: true, Success: true };
 app.get(['/friends', '/friends/', '/friends/list', '/friends/list/', '/friends/get', '/friends/get/', '/friends/all', '/friends/all/', '/user/friends', '/user/friends/', '/user/friends/list', '/user/friends/list/'], (_req, res) => res.status(200).json(friendsEmpty));
 app.get(['/friends/pending', '/friends/pending/', '/friends/invites', '/friends/invites/', '/friends/pending-invites', '/friends/pending-invites/'], (_req, res) => res.status(200).json({ PendingInvites: [], pendingInvites: [], invites: [], success: true, Success: true }));
