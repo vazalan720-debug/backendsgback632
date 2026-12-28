@@ -94,8 +94,13 @@
     "DisableForDevices": []
   },
   "ShopDef": {
-    "GeneralConfig": { "RecommendedGemOfferID": "", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
-    "Categories": [],
+    "GeneralConfig": { "RecommendedGemOfferID": "gems_1", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
+    "Categories": [
+      { "Name": "SKINS", "SortOrder": 0 },
+      { "Name": "OFFERS", "SortOrder": 1 },
+      { "Name": "GEMS", "SortOrder": 2 },
+      { "Name": "SHOP_EXTRAS", "SortOrder": 3 }
+    ],
     "OfferRotations_v2": [],
     "OfferPopupMinSeconds": 0,
     "Offers_v2": [],
