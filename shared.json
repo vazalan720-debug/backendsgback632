@@ -94,8 +94,8 @@
     "OfferPopupMinSeconds": 0,
     "Offers_v2": [
       {
-        "EndDateTime": "2027-12-31T23:59:59Z",
-        "StartDateTime": "2026-01-01T00:00:00Z",
+        "EndDateTime": "2027-12-31T23:59:59",
+        "StartDateTime": "2026-01-01T00:00:00",
         "PurchasableItem": "coins_1",
         "Popup": false,
         "Version": "0.63.2",
@@ -110,8 +110,8 @@
         "Discount": ""
       },
       {
-        "EndDateTime": "2027-12-31T23:59:59Z",
-        "StartDateTime": "2026-01-01T00:00:00Z",
+        "EndDateTime": "2027-12-31T23:59:59",
+        "StartDateTime": "2026-01-01T00:00:00",
         "PurchasableItem": "gems_1",
         "Popup": false,
         "Version": "0.63.2",
@@ -200,10 +200,91 @@
   "AnalyticsSettings": { "PerformanceAnalyticsIntervalMinutes": 0 },
   "_SharedVersion": 632,
   "PusherSettings": { "RetrySeconds": 10 },
-  "GameEvents": [],
-  "GameEventProgressions": [],
-  "GameEventXPTypes": [],
-  "GameEventsLeaderboardRewards": [],
+  "GameEvents": [
+    {
+      "Id": "EVENT001",
+      "Type": "PLAYABLE",
+      "CurrencyId": "gems",
+      "ProgressionId": "PROG001",
+      "EventXPId": "XP001",
+      "LeaderboardRewardsId": "LB001",
+      "LeaderboardEndSafetyPeriod": "00:00:00",
+      "Name": "Stumble Cup",
+      "Description": "Evento ativo",
+      "DescriptionTitle": "Stumble Cup",
+      "PreviewDateTime": "2026-01-01T00:00:00",
+      "StartDateTime": "2026-01-01T00:00:00",
+      "EndDateTime": "2027-12-31T23:59:59",
+      "CollectRewardsEndDateTime": "2027-12-31T23:59:59",
+      "Players": 8,
+      "Priority": 1,
+      "CustomPartyAllowed": true,
+      "RealPlayersTargetAmount": 8,
+      "UsePlayerPoolsForMatchmaking": false,
+      "MinBotDifficulty": 1,
+      "MaxBotDifficulty": 3,
+      "MatchmakingMaxSearchTime": 30,
+      "Visible": true,
+      "RewardPriorities": [],
+      "EventRounds": [
+        {
+          "RoundNumber": 1,
+          "Players": 8,
+          "Winners": 4,
+          "LevelID": "",
+          "RandomLevels": []
+        }
+      ],
+      "EventGraphics": {
+        "Color": "#FF6B35",
+        "Icon": "",
+        "HubButtonImage": "",
+        "LobbyBackgroundImage": "",
+        "RewardsBackgroundImage": "",
+        "RewardsBoxImage": "",
+        "LobbyGeneralBackground": ""
+      },
+      "WinnerRewards": {
+        "Rewards": []
+      },
+      "Requirements": [],
+      "MinVersion": "0.63.2"
+    }
+  ],
+  "GameEventProgressions": [
+    {
+      "Id": "PROG001",
+      "Milestones": [
+        {
+          "Id": "MILESTONE001",
+          "MilestoneRewards": [],
+          "InitialXP": 0,
+          "TotalXP": 100
+        }
+      ],
+      "RewardPriorities": []
+    }
+  ],
+  "GameEventXPTypes": [
+    {
+      "ExperienceId": "XP001",
+      "EventRoundsExperience": [10, 20, 30, 40]
+    }
+  ],
+  "GameEventsLeaderboardRewards": [
+    {
+      "LeaderboardRewardsConfigId": "LB001",
+      "LeaderboardRankingCriteria": "EventXP",
+      "LeaderboardRewards": [
+        {
+          "Positions": [1],
+          "IsPercentageRange": false,
+          "Rewards": []
+        }
+      ],
+      "RewardPriorities": []
+    }
+  ],
   "Missions": [],
   "MissionRequirementTypes": [],
   "MissionObjectives": [],
