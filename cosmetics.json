@@ -1,15 +1,5298 @@
 {
-  "Emotes_v2": [
-    { "ID": "emote_happy", "SkinID": "emote_happy", "hidden": false, "NoGacha": false, "FriendlyName": "Happy", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "emote_cry", "SkinID": "emote_cry", "hidden": false, "NoGacha": false, "FriendlyName": "Cry", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "emote_hi", "SkinID": "emote_hi", "hidden": false, "NoGacha": false, "FriendlyName": "Hi", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "emote_gg", "SkinID": "emote_gg", "hidden": false, "NoGacha": false, "FriendlyName": "GG", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
-    { "ID": "emote_haha", "SkinID": "emote_haha", "hidden": false, "NoGacha": false, "FriendlyName": "Haha", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
-  ],
-  "Animations_v2": [
-    { "ID": "animation1", "SkinID": "animation1", "hidden": false, "NoGacha": false, "FriendlyName": "Default Dance", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
-  ],
-  "Footsteps_v2": [
-    { "ID": "footsteps_smoke", "SkinID": "footsteps_smoke", "hidden": false, "NoGacha": false, "FriendlyName": "Smoke", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
-  ]
+ "Emotes_v2": [
+  {
+   "ID": "emote_happy",
+   "SkinID": "emote_happy",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote happy",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_cry",
+   "SkinID": "emote_cry",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote cry",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_angry",
+   "SkinID": "emote_angry",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote angry",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_cool",
+   "SkinID": "emote_cool",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote cool",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_thumb",
+   "SkinID": "emote_thumb",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote thumb",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_skull",
+   "SkinID": "emote_skull",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote skull",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_crown",
+   "SkinID": "emote_crown",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote crown",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_hug",
+   "SkinID": "emote_hug",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote hug",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_punch",
+   "SkinID": "emote_punch",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote punch",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_hi",
+   "SkinID": "emote_hi",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote hi",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_haha",
+   "SkinID": "emote_haha",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote haha",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_gg",
+   "SkinID": "emote_gg",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote gg",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_kick",
+   "SkinID": "emote_kick",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote kick",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt1",
+   "SkinID": "emote_taunt1",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt1",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt2",
+   "SkinID": "emote_taunt2",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt2",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt3",
+   "SkinID": "emote_taunt3",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt3",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt4",
+   "SkinID": "emote_taunt4",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt4",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt5",
+   "SkinID": "emote_taunt5",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt5",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt6",
+   "SkinID": "emote_taunt6",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt6",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt7",
+   "SkinID": "emote_taunt7",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt7",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt8",
+   "SkinID": "emote_taunt8",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt8",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt9",
+   "SkinID": "emote_taunt9",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt9",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_thumb2",
+   "SkinID": "emote_thumb2",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote thumb2",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt10",
+   "SkinID": "emote_taunt10",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt10",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt11",
+   "SkinID": "emote_taunt11",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt11",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_go",
+   "SkinID": "emote_go",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote go",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_dab",
+   "SkinID": "emote_dab",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote dab",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_rip",
+   "SkinID": "emote_rip",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote rip",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_boo",
+   "SkinID": "emote_boo",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote boo",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt12",
+   "SkinID": "emote_taunt12",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt12",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "emote_taunt13",
+   "SkinID": "emote_taunt13",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "emote taunt13",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote032_RedCard",
+   "SkinID": "Emote032_RedCard",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Red Card",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote033_FoamHand",
+   "SkinID": "Emote033_FoamHand",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Foam Hand",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote034_HappySoccerBall",
+   "SkinID": "Emote034_HappySoccerBall",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Happy Soccer Ball",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote035_SadSoccerBall",
+   "SkinID": "Emote035_SadSoccerBall",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Sad Soccer Ball",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote036_TooCool",
+   "SkinID": "Emote036_TooCool",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Too Cool",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote037_Taunt_Selfie",
+   "SkinID": "Emote037_Taunt_Selfie",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Selfie",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote038_Taunt_LayOnGround",
+   "SkinID": "Emote038_Taunt_LayOnGround",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Lay On Ground",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote039_Taunt_LaughingAtYou",
+   "SkinID": "Emote039_Taunt_LaughingAtYou",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Laughing At You",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote040_Taunt_Floss",
+   "SkinID": "Emote040_Taunt_Floss",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Floss",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote041_Taunt_ShoulderBrush",
+   "SkinID": "Emote041_Taunt_ShoulderBrush",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Shoulder Brush",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote042_Taunt_ButtShake",
+   "SkinID": "Emote042_Taunt_ButtShake",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Butt Shake",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote043_Taunt_Plank",
+   "SkinID": "Emote043_Taunt_Plank",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Plank",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote044_Taunt_Hearts",
+   "SkinID": "Emote044_Taunt_Hearts",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Hearts",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote045_Taunt_JumpingSit",
+   "SkinID": "Emote045_Taunt_JumpingSit",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Jumping Sit",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote046_LetsSnow",
+   "SkinID": "Emote046_LetsSnow",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Lets Snow",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote047_XmasSkull",
+   "SkinID": "Emote047_XmasSkull",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Xmas Skull",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote048_2023Glass",
+   "SkinID": "Emote048_2023Glass",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "2023Glass",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote049_SantaThumb",
+   "SkinID": "Emote049_SantaThumb",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Santa Thumb",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote050_IceFace",
+   "SkinID": "Emote050_IceFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Ice Face",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote051_GingerFace",
+   "SkinID": "Emote051_GingerFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Ginger Face",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote052_XmasGift",
+   "SkinID": "Emote052_XmasGift",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Xmas Gift",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote053_Poop",
+   "SkinID": "Emote053_Poop",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Poop",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote054_Loling",
+   "SkinID": "Emote054_Loling",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Loling",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote055_Banana",
+   "SkinID": "Emote055_Banana",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Banana",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote056_CapyIcon",
+   "SkinID": "Emote056_CapyIcon",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Capy Icon",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote057_PartyPop",
+   "SkinID": "Emote057_PartyPop",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Party Pop",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote058_RedRabbit",
+   "SkinID": "Emote058_RedRabbit",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Red Rabbit",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote059_HeartEyes",
+   "SkinID": "Emote059_HeartEyes",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Heart Eyes",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote060_HoldingTears",
+   "SkinID": "Emote060_HoldingTears",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Holding Tears",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote061_CapybaraTie",
+   "SkinID": "Emote061_CapybaraTie",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Capybara Tie",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote062_Oops",
+   "SkinID": "Emote062_Oops",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Oops",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote063_Zzzz",
+   "SkinID": "Emote063_Zzzz",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Zzzz",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote064_Goal",
+   "SkinID": "Emote064_Goal",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Goal",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote065_BlackEye",
+   "SkinID": "Emote065_BlackEye",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Black Eye",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote066_AmericanFootball",
+   "SkinID": "Emote066_AmericanFootball",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "American Football",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote067_KO",
+   "SkinID": "Emote067_KO",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "KO",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote068_BrokenHeart",
+   "SkinID": "Emote068_BrokenHeart",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Broken Heart",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote069_OMG",
+   "SkinID": "Emote069_OMG",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "OMG",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote070_RedPacket",
+   "SkinID": "Emote070_RedPacket",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Red Packet",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote071_Taunt_TheWave",
+   "SkinID": "Emote071_Taunt_TheWave",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt The Wave",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote072_Taunt_Bow",
+   "SkinID": "Emote072_Taunt_Bow",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Bow",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote073_Taunt_TheRobot",
+   "SkinID": "Emote073_Taunt_TheRobot",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt The Robot",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote074_Taunt_TheWorm",
+   "SkinID": "Emote074_Taunt_TheWorm",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt The Worm",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote075_Taunt_Wings",
+   "SkinID": "Emote075_Taunt_Wings",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Wings",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote076_Taunt_Sobs",
+   "SkinID": "Emote076_Taunt_Sobs",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Sobs",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote077_Taunt_ShadowBoxing",
+   "SkinID": "Emote077_Taunt_ShadowBoxing",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Shadow Boxing",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote078_Taunt_CraneKick",
+   "SkinID": "Emote078_Taunt_CraneKick",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Crane Kick",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote079_Taunt_Meditating",
+   "SkinID": "Emote079_Taunt_Meditating",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Meditating",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote080_Taunt_Crown",
+   "SkinID": "Emote080_Taunt_Crown",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Crown",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote081_Taunt_Guitar",
+   "SkinID": "Emote081_Taunt_Guitar",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Guitar",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote082_Taunt_Champagne",
+   "SkinID": "Emote082_Taunt_Champagne",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Champagne",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote083_Taunt_Football",
+   "SkinID": "Emote083_Taunt_Football",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Football",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote084_Taunt_GriddyDance",
+   "SkinID": "Emote084_Taunt_GriddyDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Griddy Dance",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote085_FirePunch",
+   "SkinID": "Emote085_FirePunch",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Fire Punch",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote086_AngryRabbidFace",
+   "SkinID": "Emote086_AngryRabbidFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Angry Rabbid Face",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote087_Taunt_FlexingMuscles",
+   "SkinID": "Emote087_Taunt_FlexingMuscles",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Flexing Muscles",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote088_Taunt_Samba",
+   "SkinID": "Emote088_Taunt_Samba",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Samba",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote089_HappyRabbidFace",
+   "SkinID": "Emote089_HappyRabbidFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Happy Rabbid Face",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote090_SadRabbidFace",
+   "SkinID": "Emote090_SadRabbidFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Sad Rabbid Face",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote091_HangLooseHand",
+   "SkinID": "Emote091_HangLooseHand",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Hang Loose Hand",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote092_ChibiHappy",
+   "SkinID": "Emote092_ChibiHappy",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Chibi Happy",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote093_ChibiSad",
+   "SkinID": "Emote093_ChibiSad",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Chibi Sad",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote094_ChibiMad",
+   "SkinID": "Emote094_ChibiMad",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Chibi Mad",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote095_Taunt_DJingMoves",
+   "SkinID": "Emote095_Taunt_DJingMoves",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt DJing Moves",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote096_Taunt_GoingSuper",
+   "SkinID": "Emote096_Taunt_GoingSuper",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Going Super",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote097_Taunt_HeadSpinBreakdance",
+   "SkinID": "Emote097_Taunt_HeadSpinBreakdance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Head Spin Breakdance",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote098_Taunt_PretendSurfing",
+   "SkinID": "Emote098_Taunt_PretendSurfing",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Pretend Surfing",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote099_Taunt_RabbitImitation",
+   "SkinID": "Emote099_Taunt_RabbitImitation",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Rabbit Imitation",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote100_Taunt_TheMacarena",
+   "SkinID": "Emote100_Taunt_TheMacarena",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt The Macarena",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote101_Taunt_NeonHeart",
+   "SkinID": "Emote101_Taunt_NeonHeart",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Neon Heart",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote102_Taunt_NeonSmileyFace",
+   "SkinID": "Emote102_Taunt_NeonSmileyFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Neon Smiley Face",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote103_Taunt_RainbowWave",
+   "SkinID": "Emote103_Taunt_RainbowWave",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Rainbow Wave",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote104_Taunt_PBJDance",
+   "SkinID": "Emote104_Taunt_PBJDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt PBJDance",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote105_Taunt_GetSturdyDance",
+   "SkinID": "Emote105_Taunt_GetSturdyDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Get Sturdy Dance",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote106_Taunt_NinjaRun",
+   "SkinID": "Emote106_Taunt_NinjaRun",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Ninja Run",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote107_GoodLuck",
+   "SkinID": "Emote107_GoodLuck",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Good Luck",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote108_AprilFools",
+   "SkinID": "Emote108_AprilFools",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "April Fools",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote109_FoolGuyGlasses",
+   "SkinID": "Emote109_FoolGuyGlasses",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Fool Guy Glasses",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote110_EasterEgg",
+   "SkinID": "Emote110_EasterEgg",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Easter Egg",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote111_EasterBunny",
+   "SkinID": "Emote111_EasterBunny",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Easter Bunny",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote112_AngryEasterBunny",
+   "SkinID": "Emote112_AngryEasterBunny",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Angry Easter Bunny",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote113_StormCloud",
+   "SkinID": "Emote113_StormCloud",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Storm Cloud",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote114_BlowingRaspberries",
+   "SkinID": "Emote114_BlowingRaspberries",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Blowing Raspberries",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote115_UWU",
+   "SkinID": "Emote115_UWU",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "UWU",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote116_Taunt_VroomVroom",
+   "SkinID": "Emote116_Taunt_VroomVroom",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Vroom Vroom",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote117_Taunt_RipYou",
+   "SkinID": "Emote117_Taunt_RipYou",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Rip You",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote118_Taunt_GSDance",
+   "SkinID": "Emote118_Taunt_GSDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt GSDance",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote119_Taunt_FireworksFire",
+   "SkinID": "Emote119_Taunt_FireworksFire",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Fireworks Fire",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote120_Taunt_TinyBike",
+   "SkinID": "Emote120_Taunt_TinyBike",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Tiny Bike",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote121_Taunt_YouLikeMe",
+   "SkinID": "Emote121_Taunt_YouLikeMe",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt You Like Me",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote122_Taunt_GoldenBanana",
+   "SkinID": "Emote122_Taunt_GoldenBanana",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Golden Banana",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote123_WaterSlideKick",
+   "SkinID": "Emote123_WaterSlideKick",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Water Slide Kick",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote124_ChargedHug",
+   "SkinID": "Emote124_ChargedHug",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Charged Hug",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote125_Pizza",
+   "SkinID": "Emote125_Pizza",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Pizza",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote126_Pirate",
+   "SkinID": "Emote126_Pirate",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Pirate",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote127_CheckeredFlag",
+   "SkinID": "Emote127_CheckeredFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Checkered Flag",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote128_GoodEvil",
+   "SkinID": "Emote128_GoodEvil",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Good Evil",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote129_FlamingTire",
+   "SkinID": "Emote129_FlamingTire",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Flaming Tire",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote130_Bullseye",
+   "SkinID": "Emote130_Bullseye",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Bullseye",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote131_Pride",
+   "SkinID": "Emote131_Pride",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Pride",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote132_BurningHeart",
+   "SkinID": "Emote132_BurningHeart",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Burning Heart",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote133_TwistedFace",
+   "SkinID": "Emote133_TwistedFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Twisted Face",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote134_Rainbow",
+   "SkinID": "Emote134_Rainbow",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Rainbow",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote135_3DGlasses",
+   "SkinID": "Emote135_3DGlasses",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "3DGlasses",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote136_NoCake",
+   "SkinID": "Emote136_NoCake",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "No Cake",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote137_Taunt_MoneyRain",
+   "SkinID": "Emote137_Taunt_MoneyRain",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Money Rain",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote138_Taunt_SideWiggle",
+   "SkinID": "Emote138_Taunt_SideWiggle",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Side Wiggle",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote139_Taunt_FireworksLaunch",
+   "SkinID": "Emote139_Taunt_FireworksLaunch",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Fireworks Launch",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote140_Taunt_Hamlet",
+   "SkinID": "Emote140_Taunt_Hamlet",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Hamlet",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote141_Taunt_MoneyExplosion",
+   "SkinID": "Emote141_Taunt_MoneyExplosion",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Money Explosion",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote142_Taunt_AlienAbduction",
+   "SkinID": "Emote142_Taunt_AlienAbduction",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Alien Abduction",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote143_Taunt",
+   "SkinID": "Emote143_Taunt",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote144_HighFive",
+   "SkinID": "Emote144_HighFive",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "High Five",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote145_Fire",
+   "SkinID": "Emote145_Fire",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Fire",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote146_DevilFace",
+   "SkinID": "Emote146_DevilFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Devil Face",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote147_PukeFace",
+   "SkinID": "Emote147_PukeFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Puke Face",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote148_GlitterPoop",
+   "SkinID": "Emote148_GlitterPoop",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Glitter Poop",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote149_AmericaSGGuy",
+   "SkinID": "Emote149_AmericaSGGuy",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "America SGGuy",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote150",
+   "SkinID": "Emote150",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote150",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote151_GirlPower",
+   "SkinID": "Emote151_GirlPower",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Girl Power",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote152",
+   "SkinID": "Emote152",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote152",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote153_MoneyInTheBank",
+   "SkinID": "Emote153_MoneyInTheBank",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Money In The Bank",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote154",
+   "SkinID": "Emote154",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote154",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote155_Taunt_Emote155",
+   "SkinID": "Emote155_Taunt_Emote155",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Emote155",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote156_Taunt_VolleyBall",
+   "SkinID": "Emote156_Taunt_VolleyBall",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Volley Ball",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote157_Hamburger",
+   "SkinID": "Emote157_Hamburger",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Hamburger",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote158_BanHammer",
+   "SkinID": "Emote158_BanHammer",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Ban Hammer",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote159_Banana",
+   "SkinID": "Emote159_Banana",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Banana",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote160_EZ",
+   "SkinID": "Emote160_EZ",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "EZ",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote161",
+   "SkinID": "Emote161",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote161",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote162_Taunt_Dizze",
+   "SkinID": "Emote162_Taunt_Dizze",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Dizze",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote163_Taunt_SadIcecream",
+   "SkinID": "Emote163_Taunt_SadIcecream",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Sad Icecream",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote164_Taunt_MoneyGun",
+   "SkinID": "Emote164_Taunt_MoneyGun",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Money Gun",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote165_Taunt_Descending",
+   "SkinID": "Emote165_Taunt_Descending",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Descending",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote166_Taunt_MasterThief",
+   "SkinID": "Emote166_Taunt_MasterThief",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Master Thief",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote167_Taunt",
+   "SkinID": "Emote167_Taunt",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote168_Taunt_Loser",
+   "SkinID": "Emote168_Taunt_Loser",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Loser",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote169_Taunt_MakingItRain",
+   "SkinID": "Emote169_Taunt_MakingItRain",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Making It Rain",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote170_Taunt",
+   "SkinID": "Emote170_Taunt",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote171_Taunt_ImTheBoss",
+   "SkinID": "Emote171_Taunt_ImTheBoss",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Im The Boss",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote172_GoToJail",
+   "SkinID": "Emote172_GoToJail",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Go To Jail",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote173_FlipTheTable",
+   "SkinID": "Emote173_FlipTheTable",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Flip The Table",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote174_Invisibility",
+   "SkinID": "Emote174_Invisibility",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Invisibility",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote175_Taunt_Atlas",
+   "SkinID": "Emote175_Taunt_Atlas",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Atlas",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote176_Taunt_ZeusThunder",
+   "SkinID": "Emote176_Taunt_ZeusThunder",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Zeus Thunder",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote177",
+   "SkinID": "Emote177",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote177",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote178",
+   "SkinID": "Emote178",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote178",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote179",
+   "SkinID": "Emote179",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote179",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote180",
+   "SkinID": "Emote180",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote180",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote181_Taunt",
+   "SkinID": "Emote181_Taunt",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote182",
+   "SkinID": "Emote182",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote182",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote183",
+   "SkinID": "Emote183",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote183",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote184",
+   "SkinID": "Emote184",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote184",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote185_Taunt",
+   "SkinID": "Emote185_Taunt",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote186_Smurfette",
+   "SkinID": "Emote186_Smurfette",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Smurfette",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote187_SmurfKiai",
+   "SkinID": "Emote187_SmurfKiai",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Smurf Kiai",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote188_SmurferousPow",
+   "SkinID": "Emote188_SmurferousPow",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Smurferous Pow",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote189_SmurfGoBlue",
+   "SkinID": "Emote189_SmurfGoBlue",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Smurf Go Blue",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote190_Taunt_BlahBlah",
+   "SkinID": "Emote190_Taunt_BlahBlah",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Blah Blah",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote191_Taunt_HeartStake",
+   "SkinID": "Emote191_Taunt_HeartStake",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Heart Stake",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote192_Ghost",
+   "SkinID": "Emote192_Ghost",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Ghost",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote193_Boo",
+   "SkinID": "Emote193_Boo",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Boo",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote194_BatsAndMoon",
+   "SkinID": "Emote194_BatsAndMoon",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Bats And Moon",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote195_Taunt_ZombieDance",
+   "SkinID": "Emote195_Taunt_ZombieDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Zombie Dance",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote196_Taunt_WitchSBrew",
+   "SkinID": "Emote196_Taunt_WitchSBrew",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Witch SBrew",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote197_Taunt_Maniackiller",
+   "SkinID": "Emote197_Taunt_Maniackiller",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Maniackiller",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote198_Taunt_Possessed",
+   "SkinID": "Emote198_Taunt_Possessed",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Possessed",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote199_Taunt_CryingSpongeBob",
+   "SkinID": "Emote199_Taunt_CryingSpongeBob",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Crying Sponge Bob",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote200_Taunt_Imagination",
+   "SkinID": "Emote200_Taunt_Imagination",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Imagination",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote201_Taunt_CarvingTheTurkey",
+   "SkinID": "Emote201_Taunt_CarvingTheTurkey",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Carving The Turkey",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote202_Taunt_CatrinaDanceOfTheDead",
+   "SkinID": "Emote202_Taunt_CatrinaDanceOfTheDead",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Catrina Dance Of The Dead",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote203_Taunt_CatrinDanceOfTheDead",
+   "SkinID": "Emote203_Taunt_CatrinDanceOfTheDead",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Catrin Dance Of The Dead",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote204_Taunt_DiwaliDance",
+   "SkinID": "Emote204_Taunt_DiwaliDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Diwali Dance",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote205_Taunt_RippingaFart",
+   "SkinID": "Emote205_Taunt_RippingaFart",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Rippinga Fart",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote206_Taunt_Shocker",
+   "SkinID": "Emote206_Taunt_Shocker",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Shocker",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote207_Taunt_SkateboardKickflip",
+   "SkinID": "Emote207_Taunt_SkateboardKickflip",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Skateboard Kickflip",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote208_Taunt_Nunchucks",
+   "SkinID": "Emote208_Taunt_Nunchucks",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Nunchucks",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote209_Taunt_Cheerleader",
+   "SkinID": "Emote209_Taunt_Cheerleader",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Cheerleader",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote210_CactusOoochhh",
+   "SkinID": "Emote210_CactusOoochhh",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Cactus Ooochhh",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote211_HappyDiwali",
+   "SkinID": "Emote211_HappyDiwali",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Happy Diwali",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote212_Thanksgiving",
+   "SkinID": "Emote212_Thanksgiving",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Thanksgiving",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote213_Turkey",
+   "SkinID": "Emote213_Turkey",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Turkey",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote214_Clown",
+   "SkinID": "Emote214_Clown",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Clown",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote215_Taunt_RightLeftSlide",
+   "SkinID": "Emote215_Taunt_RightLeftSlide",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Right Left Slide",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote216_GrinningSweat",
+   "SkinID": "Emote216_GrinningSweat",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Grinning Sweat",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote217_Taunt_LightningBolt",
+   "SkinID": "Emote217_Taunt_LightningBolt",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Lightning Bolt",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote218_BlockThrowAction",
+   "SkinID": "Emote218_BlockThrowAction",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Block Throw Action",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote219_2024SmileEmote",
+   "SkinID": "Emote219_2024SmileEmote",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "2024Smile Emote",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote220_MerryChristmas",
+   "SkinID": "Emote220_MerryChristmas",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Merry Christmas",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote221_HappyHanukkah",
+   "SkinID": "Emote221_HappyHanukkah",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Happy Hanukkah",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote222_HappyHolidays",
+   "SkinID": "Emote222_HappyHolidays",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Happy Holidays",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote223_HappyKwanzaa",
+   "SkinID": "Emote223_HappyKwanzaa",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Happy Kwanzaa",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote224_CandyCane",
+   "SkinID": "Emote224_CandyCane",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Candy Cane",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote225_HereComesSantaClaus",
+   "SkinID": "Emote225_HereComesSantaClaus",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Here Comes Santa Claus",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote226_Freezing",
+   "SkinID": "Emote226_Freezing",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Freezing",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote227_HappyNinjaDay",
+   "SkinID": "Emote227_HappyNinjaDay",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Happy Ninja Day",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote228_BaconDay",
+   "SkinID": "Emote228_BaconDay",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Bacon Day",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote229_HotCocoa",
+   "SkinID": "Emote229_HotCocoa",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Hot Cocoa",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote230_WarmFire",
+   "SkinID": "Emote230_WarmFire",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Warm Fire",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote231_HonkHonk",
+   "SkinID": "Emote231_HonkHonk",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Honk Honk",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote232_Mooooo",
+   "SkinID": "Emote232_Mooooo",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Mooooo",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote233_FlyingSnowball",
+   "SkinID": "Emote233_FlyingSnowball",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Flying Snowball",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote234_SnowballThrowAction",
+   "SkinID": "Emote234_SnowballThrowAction",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Snowball Throw Action",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote235_HandsomeSquidward",
+   "SkinID": "Emote235_HandsomeSquidward",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Handsome Squidward",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote236_SurprisedPatrick",
+   "SkinID": "Emote236_SurprisedPatrick",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Surprised Patrick",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote237_SurprisedSpongeBob",
+   "SkinID": "Emote237_SurprisedSpongeBob",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Surprised Sponge Bob",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote238_Gary",
+   "SkinID": "Emote238_Gary",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Gary",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote239_Taunt_SpatulaSlapAction",
+   "SkinID": "Emote239_Taunt_SpatulaSlapAction",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Spatula Slap Action",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote240_Taunt_KarateChopAction",
+   "SkinID": "Emote240_Taunt_KarateChopAction",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Karate Chop Action",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote241_TheEnd",
+   "SkinID": "Emote241_TheEnd",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "The End",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote242_DiwaliCandle",
+   "SkinID": "Emote242_DiwaliCandle",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Diwali Candle",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote243_HappyDiaDeLosMuertos",
+   "SkinID": "Emote243_HappyDiaDeLosMuertos",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Happy Dia De Los Muertos",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote244_SugarSkull",
+   "SkinID": "Emote244_SugarSkull",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Sugar Skull",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote246_BlueCatMushroomHat",
+   "SkinID": "Emote246_BlueCatMushroomHat",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Blue Cat Mushroom Hat",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote247_Taunt_GiddyUp",
+   "SkinID": "Emote247_Taunt_GiddyUp",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Giddy Up",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote248_Taunt_TheBow",
+   "SkinID": "Emote248_Taunt_TheBow",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt The Bow",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote249_Taunt_TheSprinkler",
+   "SkinID": "Emote249_Taunt_TheSprinkler",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt The Sprinkler",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote250_Taunt_Snake",
+   "SkinID": "Emote250_Taunt_Snake",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Snake",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote251_Taunt_Moshpit",
+   "SkinID": "Emote251_Taunt_Moshpit",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Taunt Moshpit",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote252_CoolCoolCool",
+   "SkinID": "Emote252_CoolCoolCool",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Cool Cool Cool",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote253",
+   "SkinID": "Emote253",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote253",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote254",
+   "SkinID": "Emote254",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Emote254",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote255_CorgiButt",
+   "SkinID": "Emote255_CorgiButt",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Corgi Butt",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote256_BrainFreeze",
+   "SkinID": "Emote256_BrainFreeze",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Brain Freeze",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote257_Yeet",
+   "SkinID": "Emote257_Yeet",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Yeet",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Emote258_Action_SprayWater",
+   "SkinID": "Emote258_Action_SprayWater",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Action Spray Water",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  }
+ ],
+ "Animations_v2": [
+  {
+   "ID": "animation1",
+   "SkinID": "animation1",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation1",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation2",
+   "SkinID": "animation2",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation2",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation3",
+   "SkinID": "animation3",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation3",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation4",
+   "SkinID": "animation4",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation4",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation5",
+   "SkinID": "animation5",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation5",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation6",
+   "SkinID": "animation6",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation6",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation7",
+   "SkinID": "animation7",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation7",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation8",
+   "SkinID": "animation8",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation8",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation9",
+   "SkinID": "animation9",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation9",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation10",
+   "SkinID": "animation10",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation10",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation11",
+   "SkinID": "animation11",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation11",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation12",
+   "SkinID": "animation12",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "animation12",
+   "Rarity": "UNCOMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory015_Shuffle",
+   "SkinID": "Victory015_Shuffle",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Shuffle",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory016_Moonwalk",
+   "SkinID": "Victory016_Moonwalk",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Moonwalk",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory017_Selfie",
+   "SkinID": "Victory017_Selfie",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Selfie",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory018_Fighting",
+   "SkinID": "Victory018_Fighting",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Fighting",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory019_Bow",
+   "SkinID": "Victory019_Bow",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Bow",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory020_Floss",
+   "SkinID": "Victory020_Floss",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Floss",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory021_Airplane",
+   "SkinID": "Victory021_Airplane",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Airplane",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory022_TheRobot",
+   "SkinID": "Victory022_TheRobot",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TheRobot",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory023_RunningMan",
+   "SkinID": "Victory023_RunningMan",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RunningMan",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory024_TheWorm",
+   "SkinID": "Victory024_TheWorm",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TheWorm",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory025_EgyptianDance",
+   "SkinID": "Victory025_EgyptianDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "EgyptianDance",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory026_Hearts",
+   "SkinID": "Victory026_Hearts",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Hearts",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory027_RaveDance",
+   "SkinID": "Victory027_RaveDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RaveDance",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory028_ButtShake",
+   "SkinID": "Victory028_ButtShake",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ButtShake",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory029_Wings",
+   "SkinID": "Victory029_Wings",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Wings",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory030_Sobs",
+   "SkinID": "Victory030_Sobs",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Sobs",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory031_ShadowBoxing",
+   "SkinID": "Victory031_ShadowBoxing",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ShadowBoxing",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory032_CraneKick",
+   "SkinID": "Victory032_CraneKick",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "CraneKick",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory033_Meditating",
+   "SkinID": "Victory033_Meditating",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Meditating",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory034_Crown",
+   "SkinID": "Victory034_Crown",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Crown",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory035_Guitar",
+   "SkinID": "Victory035_Guitar",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Guitar",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory036_Champagne",
+   "SkinID": "Victory036_Champagne",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Champagne",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory037_Football",
+   "SkinID": "Victory037_Football",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Football",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory038_GriddyDance",
+   "SkinID": "Victory038_GriddyDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "GriddyDance",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory041_FlexingMuscles",
+   "SkinID": "Victory041_FlexingMuscles",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "FlexingMuscles",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory042_Samba",
+   "SkinID": "Victory042_Samba",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Samba",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory043_DJingMoves",
+   "SkinID": "Victory043_DJingMoves",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "DJingMoves",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory044_GoingSuper",
+   "SkinID": "Victory044_GoingSuper",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "GoingSuper",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory045_HeadSpinBreakdance",
+   "SkinID": "Victory045_HeadSpinBreakdance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "HeadSpinBreakdance",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory046_PretendSurfing",
+   "SkinID": "Victory046_PretendSurfing",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PretendSurfing",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory047_RabbitImitation",
+   "SkinID": "Victory047_RabbitImitation",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RabbitImitation",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory048_SmokeBomb",
+   "SkinID": "Victory048_SmokeBomb",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SmokeBomb",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory049_TheMacarena",
+   "SkinID": "Victory049_TheMacarena",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TheMacarena",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory050_NeonHeart",
+   "SkinID": "Victory050_NeonHeart",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "NeonHeart",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory051_NeonSmileyFace",
+   "SkinID": "Victory051_NeonSmileyFace",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "NeonSmileyFace",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory052_RainbowWave",
+   "SkinID": "Victory052_RainbowWave",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RainbowWave",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory053_PBJDance",
+   "SkinID": "Victory053_PBJDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PBJDance",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory054_GetSturdyDance",
+   "SkinID": "Victory054_GetSturdyDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "GetSturdyDance",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory055_NinjaRun",
+   "SkinID": "Victory055_NinjaRun",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "NinjaRun",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory056_VroomVroom",
+   "SkinID": "Victory056_VroomVroom",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "VroomVroom",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory057_RipYou",
+   "SkinID": "Victory057_RipYou",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RipYou",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory058_GSDance",
+   "SkinID": "Victory058_GSDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "GSDance",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory059_FireworksFire",
+   "SkinID": "Victory059_FireworksFire",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "FireworksFire",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory060_TinyBike",
+   "SkinID": "Victory060_TinyBike",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TinyBike",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory061_YouLikeMe",
+   "SkinID": "Victory061_YouLikeMe",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "YouLikeMe",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory062_MoneyRain",
+   "SkinID": "Victory062_MoneyRain",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MoneyRain",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory063_SideWiggle",
+   "SkinID": "Victory063_SideWiggle",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SideWiggle",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory064_FireworksLaunch",
+   "SkinID": "Victory064_FireworksLaunch",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "FireworksLaunch",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory065_Hamlet",
+   "SkinID": "Victory065_Hamlet",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Hamlet",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory066_MoneyExplosion",
+   "SkinID": "Victory066_MoneyExplosion",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MoneyExplosion",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory067_AlienAbduction",
+   "SkinID": "Victory067_AlienAbduction",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "AlienAbduction",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory068",
+   "SkinID": "Victory068",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory068",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory069_Dizze",
+   "SkinID": "Victory069_Dizze",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Dizze",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory070_SadIcecream",
+   "SkinID": "Victory070_SadIcecream",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SadIcecream",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory071_MoneyGun",
+   "SkinID": "Victory071_MoneyGun",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MoneyGun",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory072_Descending",
+   "SkinID": "Victory072_Descending",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Descending",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory073_MasterThief",
+   "SkinID": "Victory073_MasterThief",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MasterThief",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory074",
+   "SkinID": "Victory074",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory074",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory075_Loser",
+   "SkinID": "Victory075_Loser",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Loser",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory076_MakingItRain",
+   "SkinID": "Victory076_MakingItRain",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MakingItRain",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory077",
+   "SkinID": "Victory077",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory077",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory078_ImTheBoss",
+   "SkinID": "Victory078_ImTheBoss",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ImTheBoss",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory079_ZeusThunder",
+   "SkinID": "Victory079_ZeusThunder",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ZeusThunder",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory080_Atlas",
+   "SkinID": "Victory080_Atlas",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Atlas",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory081",
+   "SkinID": "Victory081",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory081",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory082",
+   "SkinID": "Victory082",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory082",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory083",
+   "SkinID": "Victory083",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory083",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory084",
+   "SkinID": "Victory084",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory084",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory085",
+   "SkinID": "Victory085",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory085",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory086",
+   "SkinID": "Victory086",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory086",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory087",
+   "SkinID": "Victory087",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory087",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory088_BlahBlah",
+   "SkinID": "Victory088_BlahBlah",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "BlahBlah",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory089_HeartStake",
+   "SkinID": "Victory089_HeartStake",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "HeartStake",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory090_ZombieDance",
+   "SkinID": "Victory090_ZombieDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ZombieDance",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory091_WitchSBrew",
+   "SkinID": "Victory091_WitchSBrew",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "WitchSBrew",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory092_ManiacKiller",
+   "SkinID": "Victory092_ManiacKiller",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ManiacKiller",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory093_Possessed",
+   "SkinID": "Victory093_Possessed",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Possessed",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory094",
+   "SkinID": "Victory094",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory094",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory095",
+   "SkinID": "Victory095",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory095",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory096",
+   "SkinID": "Victory096",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory096",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory097_Twirl",
+   "SkinID": "Victory097_Twirl",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Twirl",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory098_Victory",
+   "SkinID": "Victory098_Victory",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory099",
+   "SkinID": "Victory099",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory099",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory100_CarvingTheTurkey",
+   "SkinID": "Victory100_CarvingTheTurkey",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "CarvingTheTurkey",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory101_CatrinaDanceOfTheDead",
+   "SkinID": "Victory101_CatrinaDanceOfTheDead",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "CatrinaDanceOfTheDead",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory102_CatrinDanceOfTheDead",
+   "SkinID": "Victory102_CatrinDanceOfTheDead",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "CatrinDanceOfTheDead",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory103_DiwaliDance",
+   "SkinID": "Victory103_DiwaliDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "DiwaliDance",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory104_RippingaFart",
+   "SkinID": "Victory104_RippingaFart",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RippingaFart",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory105_Shocker",
+   "SkinID": "Victory105_Shocker",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Shocker",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory106_SkateboardKickflip",
+   "SkinID": "Victory106_SkateboardKickflip",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SkateboardKickflip",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory107_Nunchucks",
+   "SkinID": "Victory107_Nunchucks",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Nunchucks",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory108_Cheerleader",
+   "SkinID": "Victory108_Cheerleader",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Cheerleader",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory109",
+   "SkinID": "Victory109",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Victory109",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory110_Puzzle",
+   "SkinID": "Victory110_Puzzle",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Puzzle",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory111_Present",
+   "SkinID": "Victory111_Present",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Present",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory112_GiftGiving",
+   "SkinID": "Victory112_GiftGiving",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "GiftGiving",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory113_SnowBallFight",
+   "SkinID": "Victory113_SnowBallFight",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SnowBallFight",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory114_Snowing",
+   "SkinID": "Victory114_Snowing",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Snowing",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory115_Freezing",
+   "SkinID": "Victory115_Freezing",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Freezing",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory116_LumpOfCoal",
+   "SkinID": "Victory116_LumpOfCoal",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "LumpOfCoal",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory117_CyberGothDance",
+   "SkinID": "Victory117_CyberGothDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "CyberGothDance",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory118_MoneyTreesDance",
+   "SkinID": "Victory118_MoneyTreesDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MoneyTreesDance",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory119_EyesoffyouDance",
+   "SkinID": "Victory119_EyesoffyouDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "EyesoffyouDance",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory120_TingTingTangTangDance",
+   "SkinID": "Victory120_TingTingTangTangDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TingTingTangTangDance",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory121_MCDance",
+   "SkinID": "Victory121_MCDance",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MCDance",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory122_GameOver",
+   "SkinID": "Victory122_GameOver",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "GameOver",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory123_ThePower",
+   "SkinID": "Victory123_ThePower",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ThePower",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory124_GiddyUp",
+   "SkinID": "Victory124_GiddyUp",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "GiddyUp",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory125_TheBow",
+   "SkinID": "Victory125_TheBow",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TheBow",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory126_TheSprinkler",
+   "SkinID": "Victory126_TheSprinkler",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TheSprinkler",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory127_Snake",
+   "SkinID": "Victory127_Snake",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Snake",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory128_RightLeftSlide",
+   "SkinID": "Victory128_RightLeftSlide",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RightLeftSlide",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Victory129_Moshpit",
+   "SkinID": "Victory129_Moshpit",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Moshpit",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation_thriller",
+   "SkinID": "animation_thriller",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "thriller",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "animation_zombie",
+   "SkinID": "animation_zombie",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "zombie",
+   "Rarity": "SPECIAL",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  }
+ ],
+ "Footsteps_v2": [
+  {
+   "ID": "footsteps_smoke",
+   "SkinID": "footsteps_smoke",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "smoke",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_bubble",
+   "SkinID": "footsteps_bubble",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "bubble",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_confetti",
+   "SkinID": "footsteps_confetti",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "confetti",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_sparkles",
+   "SkinID": "footsteps_sparkles",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "sparkles",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_fire",
+   "SkinID": "footsteps_fire",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "fire",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_haha",
+   "SkinID": "footsteps_haha",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "haha",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_money",
+   "SkinID": "footsteps_money",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "money",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_note",
+   "SkinID": "footsteps_note",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "note",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_skull",
+   "SkinID": "footsteps_skull",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "skull",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_heart",
+   "SkinID": "footsteps_heart",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "heart",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_banana",
+   "SkinID": "footsteps_banana",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "banana",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_rainbow",
+   "SkinID": "footsteps_rainbow",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "rainbow",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_candy",
+   "SkinID": "footsteps_candy",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "candy",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_machine",
+   "SkinID": "footsteps_machine",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "machine",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "footsteps_slime",
+   "SkinID": "footsteps_slime",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "slime",
+   "Rarity": "COMMON",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps016_SoccerBall",
+   "SkinID": "Steps016_SoccerBall",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SoccerBall",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps017_Trophies",
+   "SkinID": "Steps017_Trophies",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Trophies",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps018_Crowns",
+   "SkinID": "Steps018_Crowns",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Crowns",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps019_Lightning",
+   "SkinID": "Steps019_Lightning",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Lightning",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps020_Snowflakes",
+   "SkinID": "Steps020_Snowflakes",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Snowflakes",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps023_UsaTrail",
+   "SkinID": "Steps023_UsaTrail",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "UsaTrail",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps024_GermanyTrail",
+   "SkinID": "Steps024_GermanyTrail",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "GermanyTrail",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps025_ItalyTrail",
+   "SkinID": "Steps025_ItalyTrail",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ItalyTrail",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps026_SpainTrail",
+   "SkinID": "Steps026_SpainTrail",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SpainTrail",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps027_MexicoTrail",
+   "SkinID": "Steps027_MexicoTrail",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MexicoTrail",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps028_IndonesiaTrail",
+   "SkinID": "Steps028_IndonesiaTrail",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "IndonesiaTrail",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps029_BrazilTrail",
+   "SkinID": "Steps029_BrazilTrail",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "BrazilTrail",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps030_2023",
+   "SkinID": "Steps030_2023",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "2023",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps031_Number1",
+   "SkinID": "Steps031_Number1",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Number1",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps032_Carrots",
+   "SkinID": "Steps032_Carrots",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Carrots",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps033_Firecrackers",
+   "SkinID": "Steps033_Firecrackers",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Firecrackers",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps034_RedPackets",
+   "SkinID": "Steps034_RedPackets",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RedPackets",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps035_Fireworks",
+   "SkinID": "Steps035_Fireworks",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Fireworks",
+   "Rarity": "RARE",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps036_ChristmasGifts",
+   "SkinID": "Steps036_ChristmasGifts",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ChristmasGifts",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps037_RainbowLightning",
+   "SkinID": "Steps037_RainbowLightning",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RainbowLightning",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps038_SpiralEnergy",
+   "SkinID": "Steps038_SpiralEnergy",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SpiralEnergy",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps039_EnergyBlast",
+   "SkinID": "Steps039_EnergyBlast",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "EnergyBlast",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps040_Smoke",
+   "SkinID": "Steps040_Smoke",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Smoke",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps041_AmericanFootballs",
+   "SkinID": "Steps041_AmericanFootballs",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "AmericanFootballs",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps042_Metal",
+   "SkinID": "Steps042_Metal",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Metal",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps043_BoxingGloves",
+   "SkinID": "Steps043_BoxingGloves",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "BoxingGloves",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps044_PowBamWhack",
+   "SkinID": "Steps044_PowBamWhack",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PowBamWhack",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps045_Hearts",
+   "SkinID": "Steps045_Hearts",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Hearts",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps046_RabbidRabbitEars",
+   "SkinID": "Steps046_RabbidRabbitEars",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RabbidRabbitEars",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps047_RabbidFaceFlag",
+   "SkinID": "Steps047_RabbidFaceFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "RabbidFaceFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps048_MagicButterflies",
+   "SkinID": "Steps048_MagicButterflies",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MagicButterflies",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps049_EvilMagicFairies",
+   "SkinID": "Steps049_EvilMagicFairies",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "EvilMagicFairies",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps050_HAHAHAFlag",
+   "SkinID": "Steps050_HAHAHAFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "HAHAHAFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps051_ByeByeFlag",
+   "SkinID": "Steps051_ByeByeFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ByeByeFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps052_WaterFlag",
+   "SkinID": "Steps052_WaterFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "WaterFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps053_FrenchFlag",
+   "SkinID": "Steps053_FrenchFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "FrenchFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps054_PolandFlag",
+   "SkinID": "Steps054_PolandFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PolandFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps055_ChinaFlag",
+   "SkinID": "Steps055_ChinaFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ChinaFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps056_IndiaFlag",
+   "SkinID": "Steps056_IndiaFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "IndiaFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps057_ArgentinaFlag",
+   "SkinID": "Steps057_ArgentinaFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ArgentinaFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps058_ColumbiaFlag",
+   "SkinID": "Steps058_ColumbiaFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ColumbiaFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps059_EasterEgg",
+   "SkinID": "Steps059_EasterEgg",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "EasterEgg",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps060_SproutingFlowers",
+   "SkinID": "Steps060_SproutingFlowers",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SproutingFlowers",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps061_Ripples",
+   "SkinID": "Steps061_Ripples",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Ripples",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps062_Shuriken",
+   "SkinID": "Steps062_Shuriken",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Shuriken",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps063_VoxelPixel",
+   "SkinID": "Steps063_VoxelPixel",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "VoxelPixel",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps065_PirateFlag",
+   "SkinID": "Steps065_PirateFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PirateFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps066_UKFlag",
+   "SkinID": "Steps066_UKFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "UKFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps067_PizzaFlag",
+   "SkinID": "Steps067_PizzaFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PizzaFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps068_FlagOfCrowns",
+   "SkinID": "Steps068_FlagOfCrowns",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "FlagOfCrowns",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps069_PrideFlag",
+   "SkinID": "Steps069_PrideFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PrideFlag",
+   "Rarity": "EPIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps070_SkeletonFlag",
+   "SkinID": "Steps070_SkeletonFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SkeletonFlag",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps071_ZoomFlag",
+   "SkinID": "Steps071_ZoomFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ZoomFlag",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps073_Doves",
+   "SkinID": "Steps073_Doves",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Doves",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps074_TransFlag",
+   "SkinID": "Steps074_TransFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TransFlag",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps075_Speedy",
+   "SkinID": "Steps075_Speedy",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Speedy",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps076_SunglassSun",
+   "SkinID": "Steps076_SunglassSun",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SunglassSun",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps077_SharkChase",
+   "SkinID": "Steps077_SharkChase",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SharkChase",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps078_Vroom",
+   "SkinID": "Steps078_Vroom",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Vroom",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps079_AsexualFlag",
+   "SkinID": "Steps079_AsexualFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "AsexualFlag",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps080_NonBinaryFlag",
+   "SkinID": "Steps080_NonBinaryFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "NonBinaryFlag",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps081_PoopPopUps",
+   "SkinID": "Steps081_PoopPopUps",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PoopPopUps",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps082_PalmTreePopUps",
+   "SkinID": "Steps082_PalmTreePopUps",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PalmTreePopUps",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps083_BlockDashFloor",
+   "SkinID": "Steps083_BlockDashFloor",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "BlockDashFloor",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps084",
+   "SkinID": "Steps084",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps084",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps085",
+   "SkinID": "Steps085",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps085",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps087",
+   "SkinID": "Steps087",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps087",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps088_Hamburger",
+   "SkinID": "Steps088_Hamburger",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Hamburger",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps089_BearTrap",
+   "SkinID": "Steps089_BearTrap",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "BearTrap",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps090_Tentacle",
+   "SkinID": "Steps090_Tentacle",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Tentacle",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps091_StumbleGuysFlag",
+   "SkinID": "Steps091_StumbleGuysFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "StumbleGuysFlag",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps093_NeonBeam",
+   "SkinID": "Steps093_NeonBeam",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "NeonBeam",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps094_PinkLightning",
+   "SkinID": "Steps094_PinkLightning",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "PinkLightning",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps096_SteelCases",
+   "SkinID": "Steps096_SteelCases",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SteelCases",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps097_Shapes",
+   "SkinID": "Steps097_Shapes",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Shapes",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps100",
+   "SkinID": "Steps100",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps100",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps101",
+   "SkinID": "Steps101",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps101",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps102",
+   "SkinID": "Steps102",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps102",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps103",
+   "SkinID": "Steps103",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps103",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps104_MoneyBriefcase",
+   "SkinID": "Steps104_MoneyBriefcase",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MoneyBriefcase",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps105_BundleOfCash",
+   "SkinID": "Steps105_BundleOfCash",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "BundleOfCash",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps106_DusaSteps",
+   "SkinID": "Steps106_DusaSteps",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "DusaSteps",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps107_FlamingoSteps",
+   "SkinID": "Steps107_FlamingoSteps",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "FlamingoSteps",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps108_ZeusSteps",
+   "SkinID": "Steps108_ZeusSteps",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ZeusSteps",
+   "Rarity": "LEGENDARY",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps109_ConstellationSteps",
+   "SkinID": "Steps109_ConstellationSteps",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ConstellationSteps",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps110",
+   "SkinID": "Steps110",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps110",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps111",
+   "SkinID": "Steps111",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps111",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps112",
+   "SkinID": "Steps112",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps112",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps113",
+   "SkinID": "Steps113",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps113",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps114",
+   "SkinID": "Steps114",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps114",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps115",
+   "SkinID": "Steps115",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps115",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps116",
+   "SkinID": "Steps116",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps116",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps117",
+   "SkinID": "Steps117",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps117",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps118",
+   "SkinID": "Steps118",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps118",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps119_Tombstone",
+   "SkinID": "Steps119_Tombstone",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Tombstone",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps121_Frog",
+   "SkinID": "Steps121_Frog",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Frog",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps122_Ghost",
+   "SkinID": "Steps122_Ghost",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Ghost",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps123_Boo",
+   "SkinID": "Steps123_Boo",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Boo",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps124",
+   "SkinID": "Steps124",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps124",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps125",
+   "SkinID": "Steps125",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps125",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps126",
+   "SkinID": "Steps126",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps126",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps127",
+   "SkinID": "Steps127",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps127",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps128_CropDusting",
+   "SkinID": "Steps128_CropDusting",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "CropDusting",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps129_BloodyFootprints",
+   "SkinID": "Steps129_BloodyFootprints",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "BloodyFootprints",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps130_AutumnLeaves",
+   "SkinID": "Steps130_AutumnLeaves",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "AutumnLeaves",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps131_HappyThanksgiving",
+   "SkinID": "Steps131_HappyThanksgiving",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "HappyThanksgiving",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps132_HappyDiwali",
+   "SkinID": "Steps132_HappyDiwali",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "HappyDiwali",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps133_HappyDiaDeLosMuertos",
+   "SkinID": "Steps133_HappyDiaDeLosMuertos",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "HappyDiaDeLosMuertos",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps134_DiwaliFireworks",
+   "SkinID": "Steps134_DiwaliFireworks",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "DiwaliFireworks",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps135_Marigold",
+   "SkinID": "Steps135_Marigold",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Marigold",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps136_ThanksgivingDiner",
+   "SkinID": "Steps136_ThanksgivingDiner",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ThanksgivingDiner",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps137",
+   "SkinID": "Steps137",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps137",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps138_MerryChristmasFlag",
+   "SkinID": "Steps138_MerryChristmasFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "MerryChristmasFlag",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps139_HappyHolidaysFlag",
+   "SkinID": "Steps139_HappyHolidaysFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "HappyHolidaysFlag",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps140_XmasLightFlag",
+   "SkinID": "Steps140_XmasLightFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "XmasLightFlag",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps141_CandyCanePopUp",
+   "SkinID": "Steps141_CandyCanePopUp",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "CandyCanePopUp",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps142_FestivalofLightsPopUp",
+   "SkinID": "Steps142_FestivalofLightsPopUp",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "FestivalofLightsPopUp",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps143_ChristmasPresentPopUp",
+   "SkinID": "Steps143_ChristmasPresentPopUp",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ChristmasPresentPopUp",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps144_SingaporeFlag",
+   "SkinID": "Steps144_SingaporeFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "SingaporeFlag",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps146",
+   "SkinID": "Steps146",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps146",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps147",
+   "SkinID": "Steps147",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps147",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps148",
+   "SkinID": "Steps148",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps148",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps149_BurnRubber",
+   "SkinID": "Steps149_BurnRubber",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "BurnRubber",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps150_TiresPopUp",
+   "SkinID": "Steps150_TiresPopUp",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TiresPopUp",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps151",
+   "SkinID": "Steps151",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "Steps151",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps152_CheckeredFlag",
+   "SkinID": "Steps152_CheckeredFlag",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "CheckeredFlag",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps153_ChimichangaPopUp",
+   "SkinID": "Steps153_ChimichangaPopUp",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "ChimichangaPopUp",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps154_TacoPopUp",
+   "SkinID": "Steps154_TacoPopUp",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "TacoPopUp",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps155_FlowerPower",
+   "SkinID": "Steps155_FlowerPower",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "FlowerPower",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  },
+  {
+   "ID": "Steps157_BlueCatMushroomHat",
+   "SkinID": "Steps157_BlueCatMushroomHat",
+   "hidden": false,
+   "NoGacha": false,
+   "FriendlyName": "BlueCatMushroomHat",
+   "Rarity": "MYTHIC",
+   "Version": "0.63.2",
+   "RequiredShards": 0
+  }
+ ]
 }

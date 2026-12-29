@@ -1,60 +1,769 @@
 {
-  "ShopDef": {
-    "GeneralConfig": { "RecommendedGemOfferID": "gems_1", "RedirectToGemOffer": false, "TriggerGemOfferBuy": false },
-    "Categories": [
-      { "Header": "OFFERS", "Items": ["coins_1", "spin_1"], "Offers": [], "useGrid": false },
-      { "Header": "GEMS", "Items": ["gems_1"], "Offers": [], "useGrid": false },
-      { "Header": "SKINS", "Items": ["SKIN1", "SKIN2", "SKIN3", "SKIN4", "SKIN5"], "Offers": [], "useGrid": true }
-    ],
-    "OfferRotations_v2": [],
-    "OfferPopupMinSeconds": 0,
-    "Offers_v2": [
-      { "EndDateTime": "2027-12-31T23:59:59Z", "StartDateTime": "2026-01-01T00:00:00Z", "PurchasableItem": "coins_1", "Popup": false, "Version": "0.63.2", "Header": "Coins Pack", "Description": "500 Coins", "IsOneTimeOffer": false, "MaxBuyCount": 0, "Category": "OFFERS", "Priority": 1, "BackgroundColor": "#FFFFFF", "ShowDiscount": false, "Discount": "" },
-      { "EndDateTime": "2027-12-31T23:59:59Z", "StartDateTime": "2026-01-01T00:00:00Z", "PurchasableItem": "gems_1", "Popup": false, "Version": "0.63.2", "Header": "Gems Pack", "Description": "100 Gems", "IsOneTimeOffer": false, "MaxBuyCount": 0, "Category": "GEMS", "Priority": 2, "BackgroundColor": "#FFFFFF", "ShowDiscount": false, "Discount": "" },
-      { "EndDateTime": "2027-12-31T23:59:59Z", "StartDateTime": "2026-01-01T00:00:00Z", "PurchasableItem": "spin_1", "Popup": false, "Version": "0.63.2", "Header": "Lucky Spin", "Description": "1 Spin", "IsOneTimeOffer": false, "MaxBuyCount": 0, "Category": "OFFERS", "Priority": 3, "BackgroundColor": "#FF6B35", "ShowDiscount": false, "Discount": "" }
-    ],
-    "Gachas": [],
-    "LuckySpinWheel": {
-      "Id": "spin_1",
-      "ShopItemHeader": "Lucky Spin",
-      "ShopItemDescription": "Gire e ganhe prêmios!",
-      "ShopItemBackgroundImage": "",
-      "PopupHeader": "Roleta da Sorte",
-      "PopupSubHeader": "Teste sua sorte!",
-      "PopupDescription": "Gire a roleta para ganhar skins, gems e coins!",
-      "PopupBackgroundImage": "",
-      "SpinHeader": "GIRAR",
-      "LuckySpinWheelPurchasableItem": "spin_1",
-      "RotationItemList": ["SKIN1", "SKIN2", "SKIN3", "SKIN4", "SKIN5"],
-      "SpinVisualDropsList": ["SKIN1", "SKIN2", "SKIN3", "SKIN4", "SKIN5"],
-      "DropChancesVisuals": {},
-      "AdSpinCooldownSeconds": 300,
-      "GlobalResetTimeSeconds": 86400,
-      "RawGlobalResetTimeSeconds": 86400,
-      "GlobalResetTimeOffsetSeconds": 0,
-      "AdSpinMaxAmountPerCycle": 3,
-      "SpinMode": 0,
-      "Category": "OFFERS",
-      "Priority": 1
-    },
-    "ClassicSpinWheel": {},
-    "LuckySpinWheelPurchasableItems": [
-      {
-        "Name": "spin_1",
-        "rewards": [
-          { "chance": 0.1, "min": 1, "type": "SKIN", "typeInfo": "SKIN5", "image": "", "dropGroup": "" },
-          { "chance": 0.2, "min": 1, "type": "SKIN", "typeInfo": "SKIN3", "image": "", "dropGroup": "" },
-          { "chance": 0.3, "min": 50, "type": "CURRENCY", "typeInfo": "gems", "image": "", "dropGroup": "" },
-          { "chance": 0.4, "min": 200, "type": "CURRENCY", "typeInfo": "coins", "image": "", "dropGroup": "" }
-        ]
-      }
-    ],
-    "CreatorCode": {},
-    "BattlePass": []
+ "ShopDef": {
+  "GeneralConfig": {
+   "RecommendedGemOfferID": "gems_1",
+   "RedirectToGemOffer": false,
+   "TriggerGemOfferBuy": false
   },
-  "PurchasableItems": [
-    { "Name": "gems_1", "prices": [{ "amount": 100, "currency": "gems", "skuid": "" }], "rewards": [{ "chance": 1.0, "min": 100, "type": "CURRENCY", "typeInfo": "gems", "image": "", "dropGroup": "" }] },
-    { "Name": "coins_1", "prices": [{ "amount": 50, "currency": "coins", "skuid": "" }], "rewards": [{ "chance": 1.0, "min": 500, "type": "CURRENCY", "typeInfo": "coins", "image": "", "dropGroup": "" }] },
-    { "Name": "spin_1", "prices": [{ "amount": 30, "currency": "gems", "skuid": "" }], "rewards": [] }
+  "Categories": [
+   {
+    "Header": "OFFERS",
+    "Items": [
+     "coins_1",
+     "spin_1"
+    ],
+    "Offers": [],
+    "useGrid": false
+   },
+   {
+    "Header": "GEMS",
+    "Items": [
+     "gems_1",
+     "gems_2"
+    ],
+    "Offers": [],
+    "useGrid": false
+   },
+   {
+    "Header": "SKINS",
+    "Items": [
+     "skin_legendary_1",
+     "skin_mythic_1",
+     "skin_special_1",
+     "skin_epic_pack",
+     "skin_rare_pack"
+    ],
+    "Offers": [],
+    "useGrid": true
+   },
+   {
+    "Header": "ITEMS",
+    "Items": [
+     "emote_pack",
+     "anim_pack",
+     "footsteps_pack",
+     "tokens_pack",
+     "keys_pack",
+     "shards_pack"
+    ],
+    "Offers": [],
+    "useGrid": true
+   },
+   {
+    "Header": "BATTLEPASS",
+    "Items": [
+     "battlepass_21"
+    ],
+    "Offers": [],
+    "useGrid": false
+   }
+  ],
+  "OfferRotations_v2": [],
+  "OfferPopupMinSeconds": 0,
+  "Offers_v2": [
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "coins_1",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Coins Pack",
+    "Description": "500 Coins",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "OFFERS",
+    "Priority": 1,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "gems_1",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Gems Pack",
+    "Description": "100 Gems",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "GEMS",
+    "Priority": 2,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "gems_2",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Gems Pack",
+    "Description": "500 Gems",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "GEMS",
+    "Priority": 3,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "skin_legendary_1",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Legendary Skin",
+    "Description": "Uma skin LEGENDARY",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "SKINS",
+    "Priority": 10,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "skin_mythic_1",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Mythic Skin",
+    "Description": "Uma skin MYTHIC",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "SKINS",
+    "Priority": 11,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "skin_special_1",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Special Skin",
+    "Description": "Uma skin SPECIAL",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "SKINS",
+    "Priority": 12,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "skin_epic_pack",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Epic Pack",
+    "Description": "3 skins EPIC",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "SKINS",
+    "Priority": 13,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "skin_rare_pack",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Rare Pack",
+    "Description": "3 skins RARE",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "SKINS",
+    "Priority": 14,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "emote_pack",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Emote Pack",
+    "Description": "2 emotes",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "ITEMS",
+    "Priority": 20,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "anim_pack",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Victory Pack",
+    "Description": "2 animações de vitória",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "ITEMS",
+    "Priority": 21,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "footsteps_pack",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Footsteps Pack",
+    "Description": "2 pegadas",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "ITEMS",
+    "Priority": 22,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "tokens_pack",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Tokens Pack",
+    "Description": "200 Tokens",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "ITEMS",
+    "Priority": 23,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "keys_pack",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Keys Pack",
+    "Description": "3 Chaves",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "ITEMS",
+    "Priority": 24,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "shards_pack",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Shards Pack",
+    "Description": "100 Shards",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "ITEMS",
+    "Priority": 25,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "spin_1",
+    "Popup": true,
+    "Version": "0.63.2",
+    "Header": "Lucky Spin",
+    "Description": "1 Spin",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "OFFERS",
+    "Priority": 30,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   },
+   {
+    "EndDateTime": "2027-12-31T23:59:59Z",
+    "StartDateTime": "2026-01-01T00:00:00Z",
+    "PurchasableItem": "battlepass_21",
+    "Popup": false,
+    "Version": "0.63.2",
+    "Header": "Stumble Pass",
+    "Description": "Battle Pass Premium",
+    "IsOneTimeOffer": false,
+    "MaxBuyCount": 0,
+    "Category": "BATTLEPASS",
+    "Priority": 40,
+    "BackgroundColor": "#FFFFFF",
+    "ShowDiscount": false,
+    "Discount": ""
+   }
+  ],
+  "Gachas": [],
+  "LuckySpinWheel": {
+   "Id": "spin_1",
+   "ShopItemHeader": "Lucky Spin",
+   "ShopItemDescription": "Gire e ganhe prêmios!",
+   "ShopItemBackgroundImage": "",
+   "PopupHeader": "Roleta da Sorte",
+   "PopupSubHeader": "Teste sua sorte!",
+   "PopupDescription": "Gire a roleta para ganhar skins, gems e coins!",
+   "PopupBackgroundImage": "",
+   "SpinHeader": "GIRAR",
+   "LuckySpinWheelPurchasableItem": "spin_1",
+   "RotationItemList": [
+    "SKIN1",
+    "SKIN2",
+    "SKIN3",
+    "SKIN4",
+    "SKIN5"
+   ],
+   "SpinVisualDropsList": [
+    "SKIN1",
+    "SKIN2",
+    "SKIN3",
+    "SKIN4",
+    "SKIN5"
+   ],
+   "DropChancesVisuals": {},
+   "AdSpinCooldownSeconds": 300,
+   "GlobalResetTimeSeconds": 86400,
+   "RawGlobalResetTimeSeconds": 86400,
+   "GlobalResetTimeOffsetSeconds": 0,
+   "AdSpinMaxAmountPerCycle": 3,
+   "SpinMode": 0,
+   "Category": "OFFERS",
+   "Priority": 1
+  },
+  "ClassicSpinWheel": {},
+  "LuckySpinWheelPurchasableItems": [
+   {
+    "Name": "spin_1",
+    "rewards": [
+     {
+      "chance": 0.1,
+      "min": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN5",
+      "image": "",
+      "dropGroup": ""
+     },
+     {
+      "chance": 0.2,
+      "min": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN3",
+      "image": "",
+      "dropGroup": ""
+     },
+     {
+      "chance": 0.3,
+      "min": 50,
+      "type": "CURRENCY",
+      "typeInfo": "gems",
+      "image": "",
+      "dropGroup": ""
+     },
+     {
+      "chance": 0.4,
+      "min": 200,
+      "type": "CURRENCY",
+      "typeInfo": "coins",
+      "image": "",
+      "dropGroup": ""
+     }
+    ]
+   }
+  ],
+  "CreatorCode": {},
+  "BattlePass": [
+   {
+    "Id": "battlepass_21",
+    "ShopItemHeader": "Stumble Pass",
+    "ShopItemDescription": "Battle Pass Premium - 50 tiers",
+    "rewards": [],
+    "Category": "BATTLEPASS",
+    "Priority": 1
+   }
   ]
+ },
+ "PurchasableItems": [
+  {
+   "Name": "coins_1",
+   "prices": [
+    {
+     "amount": 10,
+     "currency": "tokens",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 500,
+     "type": "CURRENCY",
+     "typeInfo": "coins",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "gems_1",
+   "prices": [
+    {
+     "amount": 100,
+     "currency": "tokens",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 100,
+     "type": "CURRENCY",
+     "typeInfo": "gems",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "gems_2",
+   "prices": [
+    {
+     "amount": 400,
+     "currency": "tokens",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 500,
+     "type": "CURRENCY",
+     "typeInfo": "gems",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "tokens_pack",
+   "prices": [
+    {
+     "amount": 60,
+     "currency": "gems",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 200,
+     "type": "CURRENCY",
+     "typeInfo": "tokens",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "keys_pack",
+   "prices": [
+    {
+     "amount": 80,
+     "currency": "gems",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 3,
+     "type": "CURRENCY",
+     "typeInfo": "keys",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "shards_pack",
+   "prices": [
+    {
+     "amount": 40,
+     "currency": "coins",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 100,
+     "type": "CURRENCY",
+     "typeInfo": "shards",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "skin_legendary_1",
+   "prices": [
+    {
+     "amount": 250,
+     "currency": "gems",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "SKIN",
+     "typeInfo": "SKIN69",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "skin_mythic_1",
+   "prices": [
+    {
+     "amount": 400,
+     "currency": "gems",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "SKIN",
+     "typeInfo": "SKIN301",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "skin_special_1",
+   "prices": [
+    {
+     "amount": 800,
+     "currency": "gems",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "SKIN",
+     "typeInfo": "SKIN331",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "skin_epic_pack",
+   "prices": [
+    {
+     "amount": 120,
+     "currency": "gems",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "SKIN",
+     "typeInfo": "SKIN5",
+     "image": "",
+     "dropGroup": ""
+    },
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "SKIN",
+     "typeInfo": "SKIN16",
+     "image": "",
+     "dropGroup": ""
+    },
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "SKIN",
+     "typeInfo": "SKIN17",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "skin_rare_pack",
+   "prices": [
+    {
+     "amount": 60,
+     "currency": "gems",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "SKIN",
+     "typeInfo": "SKIN9",
+     "image": "",
+     "dropGroup": ""
+    },
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "SKIN",
+     "typeInfo": "SKIN11",
+     "image": "",
+     "dropGroup": ""
+    },
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "SKIN",
+     "typeInfo": "SKIN12",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "emote_pack",
+   "prices": [
+    {
+     "amount": 50,
+     "currency": "tokens",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "EMOTE",
+     "typeInfo": "emote_taunt1",
+     "image": "",
+     "dropGroup": ""
+    },
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "EMOTE",
+     "typeInfo": "emote_thumb",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "anim_pack",
+   "prices": [
+    {
+     "amount": 60,
+     "currency": "tokens",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "ANIMATION",
+     "typeInfo": "Victory063_SideWiggle",
+     "image": "",
+     "dropGroup": ""
+    },
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "ANIMATION",
+     "typeInfo": "Victory064_FireworksLaunch",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "footsteps_pack",
+   "prices": [
+    {
+     "amount": 100,
+     "currency": "dust",
+     "skuid": ""
+    }
+   ],
+   "rewards": [
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "FOOTSTEPS",
+     "typeInfo": "Steps036_ChristmasGifts",
+     "image": "",
+     "dropGroup": ""
+    },
+    {
+     "chance": 1,
+     "min": 1,
+     "type": "FOOTSTEPS",
+     "typeInfo": "Steps040_Smoke",
+     "image": "",
+     "dropGroup": ""
+    }
+   ]
+  },
+  {
+   "Name": "spin_1",
+   "prices": [
+    {
+     "amount": 30,
+     "currency": "gems",
+     "skuid": ""
+    }
+   ],
+   "rewards": []
+  },
+  {
+   "Name": "battlepass_21",
+   "prices": [
+    {
+     "amount": 500,
+     "currency": "gems",
+     "skuid": ""
+    }
+   ],
+   "rewards": []
+  }
+ ]
 }

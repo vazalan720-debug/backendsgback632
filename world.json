@@ -1,171 +1,2424 @@
 {
-  "Levels": [
-    { "RequiredXP": 0 }, { "RequiredXP": 100 }, { "RequiredXP": 250 }, { "RequiredXP": 450 },
-    { "RequiredXP": 700 }, { "RequiredXP": 1000 }, { "RequiredXP": 1350 }, { "RequiredXP": 1750 },
-    { "RequiredXP": 2200 }, { "RequiredXP": 2700 }, { "RequiredXP": 3250 }, { "RequiredXP": 3850 },
-    { "RequiredXP": 4500 }, { "RequiredXP": 5200 }, { "RequiredXP": 5950 }, { "RequiredXP": 6750 },
-    { "RequiredXP": 7600 }, { "RequiredXP": 8500 }, { "RequiredXP": 9450 }, { "RequiredXP": 10450 },
-    { "RequiredXP": 11500 }, { "RequiredXP": 12600 }, { "RequiredXP": 13750 }, { "RequiredXP": 14950 },
-    { "RequiredXP": 16200 }, { "RequiredXP": 17500 }, { "RequiredXP": 18850 }, { "RequiredXP": 20250 },
-    { "RequiredXP": 21700 }, { "RequiredXP": 23200 }, { "RequiredXP": 24750 }, { "RequiredXP": 26350 },
-    { "RequiredXP": 28000 }, { "RequiredXP": 29700 }, { "RequiredXP": 31450 }, { "RequiredXP": 33250 },
-    { "RequiredXP": 35100 }, { "RequiredXP": 37000 }, { "RequiredXP": 38950 }, { "RequiredXP": 40950 },
-    { "RequiredXP": 43000 }, { "RequiredXP": 45100 }, { "RequiredXP": 47250 }, { "RequiredXP": 49450 },
-    { "RequiredXP": 51700 }, { "RequiredXP": 54000 }, { "RequiredXP": 56350 }, { "RequiredXP": 58750 },
-    { "RequiredXP": 61200 }, { "RequiredXP": 63700 }, { "RequiredXP": 66250 }, { "RequiredXP": 68850 },
-    { "RequiredXP": 71500 }, { "RequiredXP": 74200 }, { "RequiredXP": 76950 }, { "RequiredXP": 79750 },
-    { "RequiredXP": 82600 }, { "RequiredXP": 85500 }, { "RequiredXP": 88450 }, { "RequiredXP": 91450 },
-    { "RequiredXP": 94500 }, { "RequiredXP": 97600 }, { "RequiredXP": 100750 }, { "RequiredXP": 103950 },
-    { "RequiredXP": 107200 }, { "RequiredXP": 110500 }, { "RequiredXP": 113850 }, { "RequiredXP": 117250 },
-    { "RequiredXP": 120700 }, { "RequiredXP": 124200 }, { "RequiredXP": 127750 }, { "RequiredXP": 131350 },
-    { "RequiredXP": 135000 }, { "RequiredXP": 138700 }, { "RequiredXP": 142450 }, { "RequiredXP": 146250 },
-    { "RequiredXP": 150100 }, { "RequiredXP": 154000 }, { "RequiredXP": 157950 }, { "RequiredXP": 161950 }
-  ],
-  "RoundLevels_v2": [],
-  "RoundRewards": [
-    { "PassTokens": 0, "Trophies": 5, "XP": 25, "Crowns": 0 },
-    { "PassTokens": 0, "Trophies": 8, "XP": 35, "Crowns": 0 },
-    { "PassTokens": 1, "Trophies": 12, "XP": 50, "Crowns": 0 },
-    { "PassTokens": 1, "Trophies": 16, "XP": 65, "Crowns": 0 },
-    { "PassTokens": 2, "Trophies": 20, "XP": 80, "Crowns": 0 },
-    { "PassTokens": 2, "Trophies": 25, "XP": 100, "Crowns": 0 },
-    { "PassTokens": 3, "Trophies": 30, "XP": 120, "Crowns": 0 },
-    { "PassTokens": 3, "Trophies": 35, "XP": 140, "Crowns": 0 },
-    { "PassTokens": 5, "Trophies": 45, "XP": 170, "Crowns": 1 },
-    { "PassTokens": 5, "Trophies": 55, "XP": 200, "Crowns": 1 }
-  ],
-  "MatchmakingPools": [
-    { "ID": 1, "Name": "Casual", "MinBotDifficulty": 1, "MaxBotDifficulty": 3, "MaxPlayers": 8, "MinRating": 0, "WaitTime": 30 },
-    { "ID": 2, "Name": "Ranked", "MinBotDifficulty": 3, "MaxBotDifficulty": 5, "MaxPlayers": 8, "MinRating": 0, "WaitTime": 45 }
-  ],
-  "Currencies": {
-    "coins": [
-      { "Name": "coins", "FriendlyName": "Coins", "Description": "Moeda principal", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
-    ],
-    "gems": [
-      { "Name": "gems", "FriendlyName": "Gems", "Description": "Gemas premium", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
-    ],
-    "dust": [
-      { "Name": "dust", "FriendlyName": "Dust", "Description": "Pó cosmético", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
-    ],
-    "shards": [
-      { "Name": "shards", "FriendlyName": "Shards", "Description": "Fragmentos", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
-    ],
-    "tokens": [
-      { "Name": "tokens", "FriendlyName": "Tokens", "Description": "Tokens", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
-    ],
-    "stumbleTokens": [
-      { "Name": "stumbleTokens", "FriendlyName": "Stumble Tokens", "Description": "Tokens do Stumble", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
-    ]
+ "Levels": [
+  {
+   "RequiredXP": 0
   },
-  "Versions": {
-    "MinimumVersionToPlay": "0.0.1",
-    "AndroidLastVersionAvailable": "0.63.2",
-    "IOSLastVersionAvailable": "0.63.2",
-    "SteamLastVersionAvailable": "0.63.2"
+  {
+   "RequiredXP": 100
   },
-  "PhotonSettings": {
-    "ClientDisconnectTimeoutMillis": 10000,
-    "ClientSentCountAllowance": 5,
-    "MatchmakingTimeoutSeconds": 60,
-    "PhotonServiceTimeWarningThresholdSeconds": 20,
-    "DelayToCloseRoomSeconds": 5,
-    "NetworkKeepAlive": true,
-    "DisconnectAfterKeepAlive": false,
-    "DisconnectAfterKeepAliveMatchmaking": false,
-    "ManualDisconnectTimeout": 10,
-    "NetworkKeepAliveTime": 30,
-    "NetworkKeepAliveTimeMatchmaking": 60,
-    "MaxRoomMergeSearchTimeSeconds": 15,
-    "ExtraTimeToJoinMasterIfPartyMergeFailedSeconds": 10,
-    "QuantumRuntimeConfig": { "LevelPickFrame": 60, "LevelIntroFrame": 180, "StartTimerFrame": 300, "GameStartFrame": 420 },
-    "BotsSettings": {
-      "MinAddTimer": 1.0, "MaxAddTimer": 5.0,
-      "MaxChanceToSlowDownBotTimerIncrease": 50, "MinChanceToSlowDownBotTimerIncrease": 10,
-      "MaxBotTimerIncreaseSlow": 2.0, "MinBotTimerIncreaseSlow": 0.5,
-      "MaxBotTimerIncreaseFast": 4.0, "MinBotTimerIncreaseFast": 1.0
+  {
+   "RequiredXP": 250
+  },
+  {
+   "RequiredXP": 450
+  },
+  {
+   "RequiredXP": 700
+  },
+  {
+   "RequiredXP": 1000
+  },
+  {
+   "RequiredXP": 1350
+  },
+  {
+   "RequiredXP": 1750
+  },
+  {
+   "RequiredXP": 2200
+  },
+  {
+   "RequiredXP": 2700
+  },
+  {
+   "RequiredXP": 3250
+  },
+  {
+   "RequiredXP": 3850
+  },
+  {
+   "RequiredXP": 4500
+  },
+  {
+   "RequiredXP": 5200
+  },
+  {
+   "RequiredXP": 5950
+  },
+  {
+   "RequiredXP": 6750
+  },
+  {
+   "RequiredXP": 7600
+  },
+  {
+   "RequiredXP": 8500
+  },
+  {
+   "RequiredXP": 9450
+  },
+  {
+   "RequiredXP": 10450
+  },
+  {
+   "RequiredXP": 11500
+  },
+  {
+   "RequiredXP": 12600
+  },
+  {
+   "RequiredXP": 13750
+  },
+  {
+   "RequiredXP": 14950
+  },
+  {
+   "RequiredXP": 16200
+  },
+  {
+   "RequiredXP": 17500
+  },
+  {
+   "RequiredXP": 18850
+  },
+  {
+   "RequiredXP": 20250
+  },
+  {
+   "RequiredXP": 21700
+  },
+  {
+   "RequiredXP": 23200
+  },
+  {
+   "RequiredXP": 24750
+  },
+  {
+   "RequiredXP": 26350
+  },
+  {
+   "RequiredXP": 28000
+  },
+  {
+   "RequiredXP": 29700
+  },
+  {
+   "RequiredXP": 31450
+  },
+  {
+   "RequiredXP": 33250
+  },
+  {
+   "RequiredXP": 35100
+  },
+  {
+   "RequiredXP": 37000
+  },
+  {
+   "RequiredXP": 38950
+  },
+  {
+   "RequiredXP": 40950
+  },
+  {
+   "RequiredXP": 43000
+  },
+  {
+   "RequiredXP": 45100
+  },
+  {
+   "RequiredXP": 47250
+  },
+  {
+   "RequiredXP": 49450
+  },
+  {
+   "RequiredXP": 51700
+  },
+  {
+   "RequiredXP": 54000
+  },
+  {
+   "RequiredXP": 56350
+  },
+  {
+   "RequiredXP": 58750
+  },
+  {
+   "RequiredXP": 61200
+  },
+  {
+   "RequiredXP": 63700
+  },
+  {
+   "RequiredXP": 66250
+  },
+  {
+   "RequiredXP": 68850
+  },
+  {
+   "RequiredXP": 71500
+  },
+  {
+   "RequiredXP": 74200
+  },
+  {
+   "RequiredXP": 76950
+  },
+  {
+   "RequiredXP": 79750
+  },
+  {
+   "RequiredXP": 82600
+  },
+  {
+   "RequiredXP": 85500
+  },
+  {
+   "RequiredXP": 88450
+  },
+  {
+   "RequiredXP": 91450
+  },
+  {
+   "RequiredXP": 94500
+  },
+  {
+   "RequiredXP": 97600
+  },
+  {
+   "RequiredXP": 100750
+  },
+  {
+   "RequiredXP": 103950
+  },
+  {
+   "RequiredXP": 107200
+  },
+  {
+   "RequiredXP": 110500
+  },
+  {
+   "RequiredXP": 113850
+  },
+  {
+   "RequiredXP": 117250
+  },
+  {
+   "RequiredXP": 120700
+  },
+  {
+   "RequiredXP": 124200
+  },
+  {
+   "RequiredXP": 127750
+  },
+  {
+   "RequiredXP": 131350
+  },
+  {
+   "RequiredXP": 135000
+  },
+  {
+   "RequiredXP": 138700
+  },
+  {
+   "RequiredXP": 142450
+  },
+  {
+   "RequiredXP": 146250
+  },
+  {
+   "RequiredXP": 150100
+  },
+  {
+   "RequiredXP": 154000
+  },
+  {
+   "RequiredXP": 157950
+  },
+  {
+   "RequiredXP": 161950
+  }
+ ],
+ "RoundLevels_v2": [
+  {
+   "LevelID": "eventlevel1_dash",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
     },
-    "TournamentRoundsSettings": { "ExpectedPlayersOnTournamentSecondRound": 16, "ExpectedPlayersOnTournamentThirdRound": 8 },
-    "RegionsWithMergeParties": ["eu", "us", "asia", "sa", "au"],
-    "RegionsWithRoomManagement": ["eu", "us", "asia", "sa", "au"],
-    "RegionsWithPluginFactory": ["eu", "us", "asia", "sa", "au"],
-    "AmountOfPingsToConsiderItAHighConfidentPing": 3,
-    "PingCalculationIntervalSeconds": 5,
-    "GoodPingThreshold": 100,
-    "MinimumPingDifferenceToRecommendAChange": 30,
-    "MapHydrationTimeoutSeconds": 30,
-    "MapBakingTimeoutSeconds": 60,
-    "CarouselWarningThresholdSeconds": 10
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
   },
-  "PusherSettings": { "RetrySeconds": 5 },
-  "GeneralSettings": {
-    "AskNewConsent": false,
-    "MatchmakingTimes": [],
-    "OverrideLevels": [],
-    "UseOverrideLevels": false,
-    "UseLegacyNews": false,
-    "TermsOfServiceURL": "",
-    "PrivacyPolicyURL": "",
-    "OldTermsOfServiceURL": "",
-    "OldPrivacyPolicyURL": "",
-    "GooglePlayBundleId": "",
-    "AppStoreApplicationId": "",
-    "SteamAppId": "1677740",
-    "SupportURL": "https://backendsgback632.onrender.com",
-    "AuthorizeTransferredAppleId": false,
-    "Rarities": [
-      { "Name": "BASE", "SortOrder": 0, "AddTabInCustomizeView": false },
-      { "Name": "COMMON", "SortOrder": 1, "AddTabInCustomizeView": true },
-      { "Name": "UNCOMMON", "SortOrder": 2, "AddTabInCustomizeView": true },
-      { "Name": "RARE", "SortOrder": 3, "AddTabInCustomizeView": true },
-      { "Name": "EPIC", "SortOrder": 4, "AddTabInCustomizeView": true },
-      { "Name": "LEGENDARY", "SortOrder": 5, "AddTabInCustomizeView": true },
-      { "Name": "MYTHIC", "SortOrder": 6, "AddTabInCustomizeView": true },
-      { "Name": "SPECIAL", "SortOrder": 7, "AddTabInCustomizeView": true }
-    ],
-    "PlatformStoreConfigurations": [],
-    "MissionResetLoadingTimeRandomRange": [1.0, 3.0],
-    "AndroidInstallRefer": false,
-    "SteamPurchaseGems": 0,
-    "ConsensusRoundWaitMaxWaitSeconds": 30,
-    "ConsensusRewardsWaitMaxWaitSeconds": 30
+  {
+   "LevelID": "eventlevel10_terrortumble",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
   },
-  "AdSettings": {
-    "UseTestAds": false,
-    "UseRewardedAdLimit": false,
-    "AdRankLimit": 0,
-    "RewardedDisabled": false,
-    "RewardedCount": 0,
-    "AgeSettings": {},
-    "InterstitialSettings": { "DefaultDisableInterstitials": true, "DefaultIntervalSeconds": 300, "CountrySettings": [] },
-    "TestDevices": [],
-    "DisableForDevices": []
+  {
+   "LevelID": "eventLevel12_collectionRocket",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
   },
-  "AnalyticsSettings": { "PerformanceAnalyticsIntervalMinutes": 60 },
-  "InGameNotifications": { "TimeDisplayingNotification": 5, "PartyInviteBlackoutSeconds": 0 },
-  "FriendsListSettings": { "MaxFriendsNumber": 100, "SecondsToRefreshFriendsData": 60, "NickNameColor": "#FFFFFF", "SecondsToInviteAgainToAParty": 30 },
-  "CustomPartySettings": {
-    "MaxStartingPlayers": 8,
-    "MaxStartingRounds": 3,
-    "PlayWithBotsSelected": true,
-    "ExcludedMapsPerRound": {},
-    "RoundsLogic": [],
-    "RoundsQualificationLogic": {},
-    "BlockedEmoteIDs": []
+  {
+   "LevelID": "eventlevel5_paintsl",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
   },
-  "CurrencyMetadata": { "CurrencyMetadata": {} },
-  "MessageRewards": [],
-  "RewardPacks": [],
-  "EndOfMatchReward": { "GameCurrencies": [], "Items": [] },
-  "Themes": { "ThemeDict": {}, "Themes": [] },
-  "LootBoxes": { "LootBoxes": [], "LootTables": {} },
-  "MissionRequirementTypes": [
-    { "Id": "REQ_WIN", "Type": "GAMEPLAY", "Subtype": "wins" },
-    { "Id": "REQ_GAMES", "Type": "GAMEPLAY", "Subtype": "games_played" },
-    { "Id": "REQ_ROUNDS", "Type": "GAMEPLAY", "Subtype": "rounds_played" },
-    { "Id": "REQ_LEVELS", "Type": "GAMEPLAY", "Subtype": "levels_completed" }
+  {
+   "LevelID": "eventlevel6_lavasl",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "eventlevel7_pivotsl",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "eventlevel9_cannonchaos",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_031_Plastic",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_033_OrangeDM",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_034_OrangeGravity",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_038_Capital",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_039_Cheese1",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_041_Cheese3",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_044_Coconut",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_047_Flame",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_048_Protractor",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "IPL_050_Pizza",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "L_035_beachCarnival",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "L_036_purple",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "L_037_UFO2",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "L_042_Chicken",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "L_049_AcidPool",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "L_43_UFO3",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level1_whirly",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level10_soccer",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level11_lava",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level12_bomb",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level13_gravity",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "Level14_ResetPLane",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level14_slide",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level15_laser",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level16_temple",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level17_rocket",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level18_jungle",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level19_block",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level2_tile",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level20_paint",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level21_pillar",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level22_bot",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level23_wheels",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level24_streamtiles",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level25_collectcarrots",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "Level25_Fences01",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "Level25_LostTempleWall01",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "Level25_SpringBoardC",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level26_JungleTemple",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "Level26_RacingConfig",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "Level26_RacingConfig0",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level27_orange",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level28_ufo",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level29_rollingtowers",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level3_ice",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level30_Jumping",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level32_mall",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level4_pushy",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level49_FallingBarrelDef",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level49_FallingBarrelDef7",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level49_FallingBarrelEntityView",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level49_HitSurfaceFlippingGate",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level49_SlipperySurfaceRing",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level5_pivot",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level6_hill",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level7_moving",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level8_honey",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "level9_seesaw",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "SSL_011_SharkPirate",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "SSL_014_Sharktanic",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "SSL_015_slides",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "SSL_016_IceSki",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  },
+  {
+   "LevelID": "SSL_017_Vertigo",
+   "AllowedRounds": [
+    {
+     "Chance": 1,
+     "RoundNumber": 0
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 1
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 2
+    },
+    {
+     "Chance": 1,
+     "RoundNumber": 3
+    }
+   ],
+   "MatchmakingPool": 1
+  }
+ ],
+ "RoundRewards": [
+  {
+   "PassTokens": 0,
+   "Trophies": 5,
+   "XP": 25,
+   "Crowns": 0
+  },
+  {
+   "PassTokens": 0,
+   "Trophies": 8,
+   "XP": 35,
+   "Crowns": 0
+  },
+  {
+   "PassTokens": 1,
+   "Trophies": 12,
+   "XP": 50,
+   "Crowns": 0
+  },
+  {
+   "PassTokens": 1,
+   "Trophies": 16,
+   "XP": 65,
+   "Crowns": 0
+  },
+  {
+   "PassTokens": 2,
+   "Trophies": 20,
+   "XP": 80,
+   "Crowns": 0
+  },
+  {
+   "PassTokens": 2,
+   "Trophies": 25,
+   "XP": 100,
+   "Crowns": 0
+  },
+  {
+   "PassTokens": 3,
+   "Trophies": 30,
+   "XP": 120,
+   "Crowns": 0
+  },
+  {
+   "PassTokens": 3,
+   "Trophies": 35,
+   "XP": 140,
+   "Crowns": 0
+  },
+  {
+   "PassTokens": 5,
+   "Trophies": 45,
+   "XP": 170,
+   "Crowns": 1
+  },
+  {
+   "PassTokens": 5,
+   "Trophies": 55,
+   "XP": 200,
+   "Crowns": 1
+  }
+ ],
+ "MatchmakingPools": [
+  {
+   "ID": 1,
+   "Name": "Casual",
+   "MinBotDifficulty": 1,
+   "MaxBotDifficulty": 3,
+   "MaxPlayers": 32,
+   "MinRating": 0,
+   "WaitTime": 20
+  },
+  {
+   "ID": 2,
+   "Name": "Competitive",
+   "MinBotDifficulty": 3,
+   "MaxBotDifficulty": 5,
+   "MaxPlayers": 32,
+   "MinRating": 500,
+   "WaitTime": 30
+  }
+ ],
+ "Currencies": {
+  "coins": [
+   {
+    "Name": "coins",
+    "FriendlyName": "Coins",
+    "Description": "Coins",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
   ],
-  "MissionObjectives": [],
-  "LocalNotifications": {},
-  "UGCSettings": { "EdEnabled": false, "AutoSaveFrequency": "00:00:30", "FeaturedMaps": [], "AvailableTemplates": [] }
+  "COINS": [
+   {
+    "Name": "COINS",
+    "FriendlyName": "Coins",
+    "Description": "Coins",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "gems": [
+   {
+    "Name": "gems",
+    "FriendlyName": "Gems",
+    "Description": "Gems",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "GEMS": [
+   {
+    "Name": "GEMS",
+    "FriendlyName": "Gems",
+    "Description": "Gems",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "tokens": [
+   {
+    "Name": "tokens",
+    "FriendlyName": "Tokens",
+    "Description": "Tokens",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "TOKENS": [
+   {
+    "Name": "TOKENS",
+    "FriendlyName": "Tokens",
+    "Description": "Tokens",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "stumbleTokens": [
+   {
+    "Name": "stumbleTokens",
+    "FriendlyName": "Stumble Tokens",
+    "Description": "Stumble Tokens",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "STUMBLE_TOKENS": [
+   {
+    "Name": "STUMBLE_TOKENS",
+    "FriendlyName": "Stumble Tokens",
+    "Description": "Stumble Tokens",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "shards": [
+   {
+    "Name": "shards",
+    "FriendlyName": "Shards",
+    "Description": "Shards",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "SHARDS": [
+   {
+    "Name": "SHARDS",
+    "FriendlyName": "Shards",
+    "Description": "Shards",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "keys": [
+   {
+    "Name": "keys",
+    "FriendlyName": "Keys",
+    "Description": "Keys",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "KEYS": [
+   {
+    "Name": "KEYS",
+    "FriendlyName": "Keys",
+    "Description": "Keys",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "dust": [
+   {
+    "Name": "dust",
+    "FriendlyName": "Dust",
+    "Description": "Dust",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "DUST": [
+   {
+    "Name": "DUST",
+    "FriendlyName": "Dust",
+    "Description": "Dust",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "crowns": [
+   {
+    "Name": "crowns",
+    "FriendlyName": "Crowns",
+    "Description": "Crowns",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "CROWNS": [
+   {
+    "Name": "CROWNS",
+    "FriendlyName": "Crowns",
+    "Description": "Crowns",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "trophies": [
+   {
+    "Name": "trophies",
+    "FriendlyName": "Trophies",
+    "Description": "Trophies",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "TROPHIES": [
+   {
+    "Name": "TROPHIES",
+    "FriendlyName": "Trophies",
+    "Description": "Trophies",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "stars": [
+   {
+    "Name": "stars",
+    "FriendlyName": "Stars",
+    "Description": "Stars",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "STARS": [
+   {
+    "Name": "STARS",
+    "FriendlyName": "Stars",
+    "Description": "Stars",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "passTokens": [
+   {
+    "Name": "passTokens",
+    "FriendlyName": "Pass Tokens",
+    "Description": "Pass Tokens",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ],
+  "PASS_TOKENS": [
+   {
+    "Name": "PASS_TOKENS",
+    "FriendlyName": "Pass Tokens",
+    "Description": "Pass Tokens",
+    "Icon": "",
+    "Icon3D": "",
+    "SoftCap": 0,
+    "IsIAA": false
+   }
+  ]
+ },
+ "Versions": {
+  "MinimumVersionToPlay": "0.0.1",
+  "AndroidLastVersionAvailable": "0.63.2",
+  "IOSLastVersionAvailable": "0.63.2",
+  "SteamLastVersionAvailable": "0.63.2"
+ },
+ "PhotonSettings": {
+  "ClientDisconnectTimeoutMillis": 10000,
+  "ClientSentCountAllowance": 5,
+  "MatchmakingTimeoutSeconds": 60,
+  "PhotonServiceTimeWarningThresholdSeconds": 20,
+  "DelayToCloseRoomSeconds": 5,
+  "NetworkKeepAlive": true,
+  "DisconnectAfterKeepAlive": false,
+  "DisconnectAfterKeepAliveMatchmaking": false,
+  "ManualDisconnectTimeout": 10,
+  "NetworkKeepAliveTime": 30,
+  "NetworkKeepAliveTimeMatchmaking": 60,
+  "MaxRoomMergeSearchTimeSeconds": 15,
+  "ExtraTimeToJoinMasterIfPartyMergeFailedSeconds": 10,
+  "QuantumRuntimeConfig": {
+   "LevelPickFrame": 60,
+   "LevelIntroFrame": 180,
+   "StartTimerFrame": 300,
+   "GameStartFrame": 420
+  },
+  "BotsSettings": {
+   "MinAddTimer": 1,
+   "MaxAddTimer": 5,
+   "MaxChanceToSlowDownBotTimerIncrease": 50,
+   "MinChanceToSlowDownBotTimerIncrease": 10,
+   "MaxBotTimerIncreaseSlow": 2,
+   "MinBotTimerIncreaseSlow": 0.5,
+   "MaxBotTimerIncreaseFast": 4,
+   "MinBotTimerIncreaseFast": 1
+  },
+  "TournamentRoundsSettings": {
+   "ExpectedPlayersOnTournamentSecondRound": 16,
+   "ExpectedPlayersOnTournamentThirdRound": 8
+  },
+  "RegionsWithMergeParties": [
+   "eu",
+   "us",
+   "asia",
+   "sa",
+   "au"
+  ],
+  "RegionsWithRoomManagement": [
+   "eu",
+   "us",
+   "asia",
+   "sa",
+   "au"
+  ],
+  "RegionsWithPluginFactory": [
+   "eu",
+   "us",
+   "asia",
+   "sa",
+   "au"
+  ],
+  "AmountOfPingsToConsiderItAHighConfidentPing": 3,
+  "PingCalculationIntervalSeconds": 5,
+  "GoodPingThreshold": 100,
+  "MinimumPingDifferenceToRecommendAChange": 30,
+  "MapHydrationTimeoutSeconds": 30,
+  "MapBakingTimeoutSeconds": 60,
+  "CarouselWarningThresholdSeconds": 10
+ },
+ "PusherSettings": {
+  "RetrySeconds": 5
+ },
+ "GeneralSettings": {
+  "AskNewConsent": false,
+  "MatchmakingTimes": [],
+  "OverrideLevels": [],
+  "UseOverrideLevels": false,
+  "UseLegacyNews": false,
+  "TermsOfServiceURL": "",
+  "PrivacyPolicyURL": "",
+  "OldTermsOfServiceURL": "",
+  "OldPrivacyPolicyURL": "",
+  "GooglePlayBundleId": "",
+  "AppStoreApplicationId": "",
+  "SteamAppId": "1677740",
+  "SupportURL": "https://backendsgback632.onrender.com",
+  "AuthorizeTransferredAppleId": false,
+  "Rarities": [
+   {
+    "Name": "COMMON",
+    "SortOrder": 0,
+    "AddTabInCustomizeView": true
+   },
+   {
+    "Name": "UNCOMMON",
+    "SortOrder": 1,
+    "AddTabInCustomizeView": true
+   },
+   {
+    "Name": "RARE",
+    "SortOrder": 2,
+    "AddTabInCustomizeView": true
+   },
+   {
+    "Name": "EPIC",
+    "SortOrder": 3,
+    "AddTabInCustomizeView": true
+   },
+   {
+    "Name": "LEGENDARY",
+    "SortOrder": 4,
+    "AddTabInCustomizeView": true
+   },
+   {
+    "Name": "MYTHIC",
+    "SortOrder": 5,
+    "AddTabInCustomizeView": true
+   },
+   {
+    "Name": "SPECIAL",
+    "SortOrder": 6,
+    "AddTabInCustomizeView": true
+   }
+  ],
+  "PlatformStoreConfigurations": [],
+  "MissionResetLoadingTimeRandomRange": [
+   1,
+   3
+  ],
+  "AndroidInstallRefer": false,
+  "SteamPurchaseGems": 0,
+  "ConsensusRoundWaitMaxWaitSeconds": 30,
+  "ConsensusRewardsWaitMaxWaitSeconds": 30
+ },
+ "AdSettings": {
+  "UseTestAds": false,
+  "UseRewardedAdLimit": false,
+  "AdRankLimit": 0,
+  "RewardedDisabled": false,
+  "RewardedCount": 0,
+  "AgeSettings": {},
+  "InterstitialSettings": {
+   "DefaultDisableInterstitials": true,
+   "DefaultIntervalSeconds": 300,
+   "CountrySettings": []
+  },
+  "TestDevices": [],
+  "DisableForDevices": []
+ },
+ "AnalyticsSettings": {
+  "PerformanceAnalyticsIntervalMinutes": 60
+ },
+ "InGameNotifications": {
+  "TimeDisplayingNotification": 5,
+  "PartyInviteBlackoutSeconds": 0
+ },
+ "FriendsListSettings": {
+  "MaxFriendsNumber": 100,
+  "SecondsToRefreshFriendsData": 60,
+  "NickNameColor": "#FFFFFF",
+  "SecondsToInviteAgainToAParty": 30
+ },
+ "CustomPartySettings": {
+  "MaxStartingPlayers": 16,
+  "MaxStartingRounds": 3,
+  "PlayWithBotsSelected": true,
+  "ExcludedMapsPerRound": {},
+  "RoundsLogic": [
+   {
+    "FromPlayers": 2,
+    "ToPlayers": 8,
+    "MaxRoundsAllowed": 3
+   },
+   {
+    "FromPlayers": 9,
+    "ToPlayers": 16,
+    "MaxRoundsAllowed": 2
+   }
+  ],
+  "RoundsQualificationLogic": {},
+  "BlockedEmoteIDs": []
+ },
+ "CurrencyMetadata": {
+  "CurrencyMetadata": {}
+ },
+ "MessageRewards": [],
+ "RewardPacks": [],
+ "EndOfMatchReward": {
+  "GameCurrencies": [
+   {
+    "GameType": "",
+    "CurrencyName": "coins",
+    "GameSubType": ""
+   },
+   {
+    "GameType": "br",
+    "CurrencyName": "coins",
+    "GameSubType": ""
+   },
+   {
+    "GameType": "battle",
+    "CurrencyName": "coins",
+    "GameSubType": ""
+   },
+   {
+    "GameType": "race",
+    "CurrencyName": "coins",
+    "GameSubType": ""
+   },
+   {
+    "GameType": "team",
+    "CurrencyName": "coins",
+    "GameSubType": ""
+   },
+   {
+    "GameType": "tdm",
+    "CurrencyName": "coins",
+    "GameSubType": ""
+   },
+   {
+    "GameType": "ctf",
+    "CurrencyName": "coins",
+    "GameSubType": ""
+   },
+   {
+    "GameType": "payload",
+    "CurrencyName": "coins",
+    "GameSubType": ""
+   },
+   {
+    "GameType": "arcade",
+    "CurrencyName": "coins",
+    "GameSubType": ""
+   }
+  ],
+  "Items": [
+   {
+    "Id": "default",
+    "CurrencyName": "coins",
+    "Round": 0,
+    "Default": true,
+    "Rewards": [
+     {
+      "Type": "CURRENCY",
+      "TypeInfo": "coins",
+      "Min": 50,
+      "Max": 150,
+      "Chance": 1
+     },
+     {
+      "Type": "CURRENCY",
+      "TypeInfo": "gems",
+      "Min": 5,
+      "Max": 15,
+      "Chance": 0.3
+     },
+     {
+      "Type": "CURRENCY",
+      "TypeInfo": "tokens",
+      "Min": 10,
+      "Max": 30,
+      "Chance": 0.5
+     },
+     {
+      "Type": "CURRENCY",
+      "TypeInfo": "shards",
+      "Min": 5,
+      "Max": 20,
+      "Chance": 0.4
+     }
+    ]
+   }
+  ]
+ },
+ "Themes": {
+  "ThemeDict": {},
+  "Themes": []
+ },
+ "LootBoxes": {
+  "LootBoxes": [],
+  "LootTables": {}
+ },
+ "MissionRequirementTypes": [
+  {
+   "Id": "REQ_WIN",
+   "Type": "GAMEPLAY",
+   "Subtype": "wins"
+  },
+  {
+   "Id": "REQ_GAMES",
+   "Type": "GAMEPLAY",
+   "Subtype": "games_played"
+  },
+  {
+   "Id": "REQ_ROUNDS",
+   "Type": "GAMEPLAY",
+   "Subtype": "rounds_played"
+  },
+  {
+   "Id": "REQ_LEVELS",
+   "Type": "GAMEPLAY",
+   "Subtype": "levels_completed"
+  }
+ ],
+ "MissionObjectives": [],
+ "LocalNotifications": {},
+ "UGCSettings": {
+  "EdEnabled": false,
+  "AutoSaveFrequency": "00:00:30",
+  "FeaturedMaps": [],
+  "AvailableTemplates": []
+ }
 }

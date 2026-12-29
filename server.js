@@ -93,8 +93,10 @@ function defaultBalances() {
   return {
     Coins: 50000, Gems: 50000, Tokens: 50000, StumbleTokens: 50000,
     Shards: 50000, Keys: 50, Dust: 50000, Crowns: 10, Trophies: 1000,
+    Stars: 500, PassTokens: 500,
     coins: 50000, gems: 50000, tokens: 50000, stumbleTokens: 50000,
-    shards: 50000, keys: 50, dust: 50000
+    shards: 50000, keys: 50, dust: 50000, crowns: 10, trophies: 1000,
+    stars: 500, passTokens: 500
   };
 }
 
@@ -133,10 +135,17 @@ function numericId(key) {
 
 function buildBalancesList() {
   const bal = defaultBalances();
-  const names = ['coins', 'gems', 'dust', 'shards', 'tokens', 'stumbleTokens', 'keys'];
+  const names = ['coins', 'gems', 'dust', 'shards', 'tokens', 'stumbleTokens', 'keys', 'crowns', 'trophies', 'stars', 'passTokens',
+    'COINS', 'GEMS', 'DUST', 'SHARDS', 'TOKENS', 'STUMBLE_TOKENS', 'KEYS', 'CROWNS', 'TROPHIES', 'STARS', 'PASS_TOKENS'];
+  const lookup = (n) => {
+    if (bal[n] != null) return bal[n];
+    const lower = n.toLowerCase();
+    for (const k of Object.keys(bal)) if (k.toLowerCase() === lower) return bal[k];
+    return 0;
+  };
   return names.map(n => ({
     Name: n,
-    Amount: bal[n] != null ? bal[n] : (bal[n.charAt(0).toUpperCase() + n.slice(1)] || 0),
+    Amount: lookup(n),
     SecondsPerUnit: 0,
     MaxAmount: 0,
     SecondsSince: 0,
@@ -222,7 +231,7 @@ function buildUserPayload(u, deviceId, stumbleId) {
     Version: '0.63.2',
     Friends: [],
     Skins: allSkinIds(),
-    SkinVariants: ['COLOR1'],
+    SkinVariants: ['COLOR1','COLOR2','COLOR3','COLOR4','COLOR5','COLOR6','COLOR7','COLOR8','COLOR9','COLOR10','COLOR11','COLOR12'],
     Rewards: [],
     Balances: buildBalancesList(),
     balances: bal,
