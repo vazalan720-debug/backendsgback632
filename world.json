@@ -1,0 +1,171 @@
+{
+  "Levels": [
+    { "RequiredXP": 0 }, { "RequiredXP": 100 }, { "RequiredXP": 250 }, { "RequiredXP": 450 },
+    { "RequiredXP": 700 }, { "RequiredXP": 1000 }, { "RequiredXP": 1350 }, { "RequiredXP": 1750 },
+    { "RequiredXP": 2200 }, { "RequiredXP": 2700 }, { "RequiredXP": 3250 }, { "RequiredXP": 3850 },
+    { "RequiredXP": 4500 }, { "RequiredXP": 5200 }, { "RequiredXP": 5950 }, { "RequiredXP": 6750 },
+    { "RequiredXP": 7600 }, { "RequiredXP": 8500 }, { "RequiredXP": 9450 }, { "RequiredXP": 10450 },
+    { "RequiredXP": 11500 }, { "RequiredXP": 12600 }, { "RequiredXP": 13750 }, { "RequiredXP": 14950 },
+    { "RequiredXP": 16200 }, { "RequiredXP": 17500 }, { "RequiredXP": 18850 }, { "RequiredXP": 20250 },
+    { "RequiredXP": 21700 }, { "RequiredXP": 23200 }, { "RequiredXP": 24750 }, { "RequiredXP": 26350 },
+    { "RequiredXP": 28000 }, { "RequiredXP": 29700 }, { "RequiredXP": 31450 }, { "RequiredXP": 33250 },
+    { "RequiredXP": 35100 }, { "RequiredXP": 37000 }, { "RequiredXP": 38950 }, { "RequiredXP": 40950 },
+    { "RequiredXP": 43000 }, { "RequiredXP": 45100 }, { "RequiredXP": 47250 }, { "RequiredXP": 49450 },
+    { "RequiredXP": 51700 }, { "RequiredXP": 54000 }, { "RequiredXP": 56350 }, { "RequiredXP": 58750 },
+    { "RequiredXP": 61200 }, { "RequiredXP": 63700 }, { "RequiredXP": 66250 }, { "RequiredXP": 68850 },
+    { "RequiredXP": 71500 }, { "RequiredXP": 74200 }, { "RequiredXP": 76950 }, { "RequiredXP": 79750 },
+    { "RequiredXP": 82600 }, { "RequiredXP": 85500 }, { "RequiredXP": 88450 }, { "RequiredXP": 91450 },
+    { "RequiredXP": 94500 }, { "RequiredXP": 97600 }, { "RequiredXP": 100750 }, { "RequiredXP": 103950 },
+    { "RequiredXP": 107200 }, { "RequiredXP": 110500 }, { "RequiredXP": 113850 }, { "RequiredXP": 117250 },
+    { "RequiredXP": 120700 }, { "RequiredXP": 124200 }, { "RequiredXP": 127750 }, { "RequiredXP": 131350 },
+    { "RequiredXP": 135000 }, { "RequiredXP": 138700 }, { "RequiredXP": 142450 }, { "RequiredXP": 146250 },
+    { "RequiredXP": 150100 }, { "RequiredXP": 154000 }, { "RequiredXP": 157950 }, { "RequiredXP": 161950 }
+  ],
+  "RoundLevels_v2": [],
+  "RoundRewards": [
+    { "PassTokens": 0, "Trophies": 5, "XP": 25, "Crowns": 0 },
+    { "PassTokens": 0, "Trophies": 8, "XP": 35, "Crowns": 0 },
+    { "PassTokens": 1, "Trophies": 12, "XP": 50, "Crowns": 0 },
+    { "PassTokens": 1, "Trophies": 16, "XP": 65, "Crowns": 0 },
+    { "PassTokens": 2, "Trophies": 20, "XP": 80, "Crowns": 0 },
+    { "PassTokens": 2, "Trophies": 25, "XP": 100, "Crowns": 0 },
+    { "PassTokens": 3, "Trophies": 30, "XP": 120, "Crowns": 0 },
+    { "PassTokens": 3, "Trophies": 35, "XP": 140, "Crowns": 0 },
+    { "PassTokens": 5, "Trophies": 45, "XP": 170, "Crowns": 1 },
+    { "PassTokens": 5, "Trophies": 55, "XP": 200, "Crowns": 1 }
+  ],
+  "MatchmakingPools": [
+    { "ID": 1, "Name": "Casual", "MinBotDifficulty": 1, "MaxBotDifficulty": 3, "MaxPlayers": 8, "MinRating": 0, "WaitTime": 30 },
+    { "ID": 2, "Name": "Ranked", "MinBotDifficulty": 3, "MaxBotDifficulty": 5, "MaxPlayers": 8, "MinRating": 0, "WaitTime": 45 }
+  ],
+  "Currencies": {
+    "coins": [
+      { "Name": "coins", "FriendlyName": "Coins", "Description": "Moeda principal", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
+    ],
+    "gems": [
+      { "Name": "gems", "FriendlyName": "Gems", "Description": "Gemas premium", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
+    ],
+    "dust": [
+      { "Name": "dust", "FriendlyName": "Dust", "Description": "Pó cosmético", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
+    ],
+    "shards": [
+      { "Name": "shards", "FriendlyName": "Shards", "Description": "Fragmentos", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
+    ],
+    "tokens": [
+      { "Name": "tokens", "FriendlyName": "Tokens", "Description": "Tokens", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
+    ],
+    "stumbleTokens": [
+      { "Name": "stumbleTokens", "FriendlyName": "Stumble Tokens", "Description": "Tokens do Stumble", "Icon": "", "Icon3D": "", "SoftCap": 0, "IsIAA": false }
+    ]
+  },
+  "Versions": {
+    "MinimumVersionToPlay": "0.0.1",
+    "AndroidLastVersionAvailable": "0.63.2",
+    "IOSLastVersionAvailable": "0.63.2",
+    "SteamLastVersionAvailable": "0.63.2"
+  },
+  "PhotonSettings": {
+    "ClientDisconnectTimeoutMillis": 10000,
+    "ClientSentCountAllowance": 5,
+    "MatchmakingTimeoutSeconds": 60,
+    "PhotonServiceTimeWarningThresholdSeconds": 20,
+    "DelayToCloseRoomSeconds": 5,
+    "NetworkKeepAlive": true,
+    "DisconnectAfterKeepAlive": false,
+    "DisconnectAfterKeepAliveMatchmaking": false,
+    "ManualDisconnectTimeout": 10,
+    "NetworkKeepAliveTime": 30,
+    "NetworkKeepAliveTimeMatchmaking": 60,
+    "MaxRoomMergeSearchTimeSeconds": 15,
+    "ExtraTimeToJoinMasterIfPartyMergeFailedSeconds": 10,
+    "QuantumRuntimeConfig": { "LevelPickFrame": 60, "LevelIntroFrame": 180, "StartTimerFrame": 300, "GameStartFrame": 420 },
+    "BotsSettings": {
+      "MinAddTimer": 1.0, "MaxAddTimer": 5.0,
+      "MaxChanceToSlowDownBotTimerIncrease": 50, "MinChanceToSlowDownBotTimerIncrease": 10,
+      "MaxBotTimerIncreaseSlow": 2.0, "MinBotTimerIncreaseSlow": 0.5,
+      "MaxBotTimerIncreaseFast": 4.0, "MinBotTimerIncreaseFast": 1.0
+    },
+    "TournamentRoundsSettings": { "ExpectedPlayersOnTournamentSecondRound": 16, "ExpectedPlayersOnTournamentThirdRound": 8 },
+    "RegionsWithMergeParties": ["eu", "us", "asia", "sa", "au"],
+    "RegionsWithRoomManagement": ["eu", "us", "asia", "sa", "au"],
+    "RegionsWithPluginFactory": ["eu", "us", "asia", "sa", "au"],
+    "AmountOfPingsToConsiderItAHighConfidentPing": 3,
+    "PingCalculationIntervalSeconds": 5,
+    "GoodPingThreshold": 100,
+    "MinimumPingDifferenceToRecommendAChange": 30,
+    "MapHydrationTimeoutSeconds": 30,
+    "MapBakingTimeoutSeconds": 60,
+    "CarouselWarningThresholdSeconds": 10
+  },
+  "PusherSettings": { "RetrySeconds": 5 },
+  "GeneralSettings": {
+    "AskNewConsent": false,
+    "MatchmakingTimes": [],
+    "OverrideLevels": [],
+    "UseOverrideLevels": false,
+    "UseLegacyNews": false,
+    "TermsOfServiceURL": "",
+    "PrivacyPolicyURL": "",
+    "OldTermsOfServiceURL": "",
+    "OldPrivacyPolicyURL": "",
+    "GooglePlayBundleId": "",
+    "AppStoreApplicationId": "",
+    "SteamAppId": "1677740",
+    "SupportURL": "https://backendsgback632.onrender.com",
+    "AuthorizeTransferredAppleId": false,
+    "Rarities": [
+      { "Name": "BASE", "SortOrder": 0, "AddTabInCustomizeView": false },
+      { "Name": "COMMON", "SortOrder": 1, "AddTabInCustomizeView": true },
+      { "Name": "UNCOMMON", "SortOrder": 2, "AddTabInCustomizeView": true },
+      { "Name": "RARE", "SortOrder": 3, "AddTabInCustomizeView": true },
+      { "Name": "EPIC", "SortOrder": 4, "AddTabInCustomizeView": true },
+      { "Name": "LEGENDARY", "SortOrder": 5, "AddTabInCustomizeView": true },
+      { "Name": "MYTHIC", "SortOrder": 6, "AddTabInCustomizeView": true },
+      { "Name": "SPECIAL", "SortOrder": 7, "AddTabInCustomizeView": true }
+    ],
+    "PlatformStoreConfigurations": [],
+    "MissionResetLoadingTimeRandomRange": [1.0, 3.0],
+    "AndroidInstallRefer": false,
+    "SteamPurchaseGems": 0,
+    "ConsensusRoundWaitMaxWaitSeconds": 30,
+    "ConsensusRewardsWaitMaxWaitSeconds": 30
+  },
+  "AdSettings": {
+    "UseTestAds": false,
+    "UseRewardedAdLimit": false,
+    "AdRankLimit": 0,
+    "RewardedDisabled": false,
+    "RewardedCount": 0,
+    "AgeSettings": {},
+    "InterstitialSettings": { "DefaultDisableInterstitials": true, "DefaultIntervalSeconds": 300, "CountrySettings": [] },
+    "TestDevices": [],
+    "DisableForDevices": []
+  },
+  "AnalyticsSettings": { "PerformanceAnalyticsIntervalMinutes": 60 },
+  "InGameNotifications": { "TimeDisplayingNotification": 5, "PartyInviteBlackoutSeconds": 0 },
+  "FriendsListSettings": { "MaxFriendsNumber": 100, "SecondsToRefreshFriendsData": 60, "NickNameColor": "#FFFFFF", "SecondsToInviteAgainToAParty": 30 },
+  "CustomPartySettings": {
+    "MaxStartingPlayers": 8,
+    "MaxStartingRounds": 3,
+    "PlayWithBotsSelected": true,
+    "ExcludedMapsPerRound": {},
+    "RoundsLogic": [],
+    "RoundsQualificationLogic": {},
+    "BlockedEmoteIDs": []
+  },
+  "CurrencyMetadata": { "CurrencyMetadata": {} },
+  "MessageRewards": [],
+  "RewardPacks": [],
+  "EndOfMatchReward": { "GameCurrencies": [], "Items": [] },
+  "Themes": { "ThemeDict": {}, "Themes": [] },
+  "LootBoxes": { "LootBoxes": [], "LootTables": {} },
+  "MissionRequirementTypes": [
+    { "Id": "REQ_WIN", "Type": "GAMEPLAY", "Subtype": "wins" },
+    { "Id": "REQ_GAMES", "Type": "GAMEPLAY", "Subtype": "games_played" },
+    { "Id": "REQ_ROUNDS", "Type": "GAMEPLAY", "Subtype": "rounds_played" },
+    { "Id": "REQ_LEVELS", "Type": "GAMEPLAY", "Subtype": "levels_completed" }
+  ],
+  "MissionObjectives": [],
+  "LocalNotifications": {},
+  "UGCSettings": { "EdEnabled": false, "AutoSaveFrequency": "00:00:30", "FeaturedMaps": [], "AvailableTemplates": [] }
+}

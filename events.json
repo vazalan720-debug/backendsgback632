@@ -26,7 +26,17 @@
       "Visible": true,
       "RewardPriorities": [],
       "EventRounds": [
-        { "RoundNumber": 1, "Players": 8, "Winners": 4, "LevelID": "", "RandomLevels": [] }
+        {
+          "RoundNumber": 1,
+          "Players": 8,
+          "Winners": 4,
+          "LevelID": "",
+          "RandomLevels": [],
+          "RoundRewards": [
+            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 50, "Max": 50, "Sprite": "" },
+            { "Type": "CURRENCY", "TypeInfo": "coins", "Source": "", "Chance": 1.0, "Min": 200, "Max": 200, "Sprite": "" }
+          ]
+        }
       ],
       "EventGraphics": {
         "Color": "#FF6B35",
@@ -37,7 +47,12 @@
         "RewardsBoxImage": "",
         "LobbyGeneralBackground": ""
       },
-      "WinnerRewards": { "Rewards": [] },
+      "WinnerRewards": {
+        "Rewards": [
+          { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 100, "Max": 100, "Sprite": "" },
+          { "Type": "SKIN", "TypeInfo": "SKIN3", "Source": "", "Chance": 0.1, "Min": 1, "Max": 1, "Sprite": "" }
+        ]
+      },
       "Requirements": [],
       "MinVersion": "0.63.2"
     }
@@ -46,9 +61,30 @@
     {
       "Id": "PROG001",
       "Milestones": [
-        { "Id": "MILESTONE001", "MilestoneRewards": [{ "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 100 }], "InitialXP": 0, "TotalXP": 100 },
-        { "Id": "MILESTONE002", "MilestoneRewards": [{ "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 200 }], "InitialXP": 100, "TotalXP": 300 },
-        { "Id": "MILESTONE003", "MilestoneRewards": [{ "Type": "SKIN", "TypeInfo": "SKIN3", "Amount": 1 }], "InitialXP": 300, "TotalXP": 600 }
+        {
+          "Id": "MILESTONE001",
+          "MilestoneRewards": [
+            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 100, "Max": 100, "Sprite": "" }
+          ],
+          "InitialXP": 0,
+          "TotalXP": 100
+        },
+        {
+          "Id": "MILESTONE002",
+          "MilestoneRewards": [
+            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 200, "Max": 200, "Sprite": "" }
+          ],
+          "InitialXP": 100,
+          "TotalXP": 300
+        },
+        {
+          "Id": "MILESTONE003",
+          "MilestoneRewards": [
+            { "Type": "SKIN", "TypeInfo": "SKIN3", "Source": "", "Chance": 1.0, "Min": 1, "Max": 1, "Sprite": "" }
+          ],
+          "InitialXP": 300,
+          "TotalXP": 600
+        }
       ],
       "RewardPriorities": []
     }
@@ -61,9 +97,27 @@
       "LeaderboardRewardsConfigId": "LB001",
       "LeaderboardRankingCriteria": "EventXP",
       "LeaderboardRewards": [
-        { "Positions": [1], "IsPercentageRange": false, "Rewards": [{ "Type": "SKIN", "TypeInfo": "SKIN5", "Amount": 1 }] },
-        { "Positions": [2, 3], "IsPercentageRange": false, "Rewards": [{ "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 500 }] },
-        { "Positions": [4, 5, 6, 7, 8, 9, 10], "IsPercentageRange": false, "Rewards": [{ "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 200 }] }
+        {
+          "Positions": [1],
+          "IsPercentageRange": false,
+          "Rewards": [
+            { "Type": "SKIN", "TypeInfo": "SKIN5", "Source": "", "Chance": 1.0, "Min": 1, "Max": 1, "Sprite": "" }
+          ]
+        },
+        {
+          "Positions": [2, 3],
+          "IsPercentageRange": false,
+          "Rewards": [
+            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 500, "Max": 500, "Sprite": "" }
+          ]
+        },
+        {
+          "Positions": [4, 5, 6, 7, 8, 9, 10],
+          "IsPercentageRange": false,
+          "Rewards": [
+            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 200, "Max": 200, "Sprite": "" }
+          ]
+        }
       ],
       "RewardPriorities": []
     }

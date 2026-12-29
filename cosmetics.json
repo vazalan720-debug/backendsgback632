@@ -1,0 +1,15 @@
+{
+  "Emotes_v2": [
+    { "ID": "emote_happy", "SkinID": "emote_happy", "hidden": false, "NoGacha": false, "FriendlyName": "Happy", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "emote_cry", "SkinID": "emote_cry", "hidden": false, "NoGacha": false, "FriendlyName": "Cry", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "emote_hi", "SkinID": "emote_hi", "hidden": false, "NoGacha": false, "FriendlyName": "Hi", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "emote_gg", "SkinID": "emote_gg", "hidden": false, "NoGacha": false, "FriendlyName": "GG", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 },
+    { "ID": "emote_haha", "SkinID": "emote_haha", "hidden": false, "NoGacha": false, "FriendlyName": "Haha", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
+  ],
+  "Animations_v2": [
+    { "ID": "animation1", "SkinID": "animation1", "hidden": false, "NoGacha": false, "FriendlyName": "Default Dance", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
+  ],
+  "Footsteps_v2": [
+    { "ID": "footsteps_smoke", "SkinID": "footsteps_smoke", "hidden": false, "NoGacha": false, "FriendlyName": "Smoke", "Rarity": "COMMON", "Version": "0.63.2", "RequiredShards": 0 }
+  ]
+}

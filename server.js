@@ -40,6 +40,8 @@ function rebuildSharedData() {
   const missions = loadJsonFile('missions.json');
   const battlepass = loadJsonFile('battlepass.json');
   const events = loadJsonFile('events.json');
+  const cosmetics = loadJsonFile('cosmetics.json');
+  const world = loadJsonFile('world.json');
 
   // Merge: base primeiro, depois os modulares sobrescrevem
   sharedData = {
@@ -48,7 +50,9 @@ function rebuildSharedData() {
     ...shop,
     ...missions,
     ...battlepass,
-    ...events
+    ...events,
+    ...cosmetics,
+    ...world
   };
 
   sharedHash = 'sha256:' + crypto.createHash('sha256').update(JSON.stringify(sharedData)).digest('hex');
@@ -99,13 +103,45 @@ function defaultEquipped() {
     equippedItems: [
       { slot: 'SKIN', item: { id: 'SKIN1', flags: [], type: 'SKIN', modelUrl: '', textureUrl: '' } },
       { slot: 'COLOR', item: { id: 'COLOR1', flags: [], type: 'COLOR', modelUrl: '', textureUrl: '' } },
-      { slot: 'ANIMATION', item: { id: '', flags: [], type: 'ANIMATION', modelUrl: '', textureUrl: '' } },
-      { slot: 'FOOTSTEPS', item: { id: '', flags: [], type: 'FOOTSTEPS', modelUrl: '', textureUrl: '' } }
+      { slot: 'ANIMATION', item: { id: 'animation1', flags: [], type: 'ANIMATION', modelUrl: '', textureUrl: '' } },
+      { slot: 'FOOTSTEPS', item: { id: 'footsteps_smoke', flags: [], type: 'FOOTSTEPS', modelUrl: '', textureUrl: '' } },
+      { slot: 'EMOTE0', item: { id: 'emote_happy', flags: [], type: 'EMOTE', modelUrl: '', textureUrl: '' } },
+      { slot: 'EMOTE1', item: { id: 'emote_cry', flags: [], type: 'EMOTE', modelUrl: '', textureUrl: '' } },
+      { slot: 'EMOTE2', item: { id: 'emote_hi', flags: [], type: 'EMOTE', modelUrl: '', textureUrl: '' } },
+      { slot: 'EMOTE3', item: { id: 'emote_gg', flags: [], type: 'EMOTE', modelUrl: '', textureUrl: '' } },
+      { slot: 'EMOTE4', item: { id: 'emote_haha', flags: [], type: 'EMOTE', modelUrl: '', textureUrl: '' } }
     ],
     hairModelUri: '',
     hairTextureUri: '',
     skinTextureUri: ''
   };
+}
+
+function idsOf(list) {
+  return (list || []).map(s => s && (s.ID || s.id || s.SkinID)).filter(Boolean);
+}
+
+function allSkinIds() { return idsOf(sharedData.Skins_v4); }
+function allEmoteIds() { return idsOf(sharedData.Emotes_v2); }
+function allAnimationIds() { return idsOf(sharedData.Animations_v2); }
+function allFootstepsIds() { return idsOf(sharedData.Footsteps_v2); }
+
+function numericId(key) {
+  const h = crypto.createHash('md5').update(String(key)).digest('hex');
+  return (parseInt(h.slice(0, 8), 16) % 2000000000) + 1;
+}
+
+function buildBalancesList() {
+  const bal = defaultBalances();
+  const names = ['coins', 'gems', 'dust', 'shards', 'tokens', 'stumbleTokens', 'keys'];
+  return names.map(n => ({
+    Name: n,
+    Amount: bal[n] != null ? bal[n] : (bal[n.charAt(0).toUpperCase() + n.slice(1)] || 0),
+    SecondsPerUnit: 0,
+    MaxAmount: 0,
+    SecondsSince: 0,
+    LastGiven: new Date().toISOString()
+  }));
 }
 
 function defaultUser(deviceId, stumbleId) {
@@ -159,49 +195,126 @@ function makeJwt(id, extra = {}) {
 }
 
 function buildUserPayload(u, deviceId, stumbleId) {
-  const id = String(u.id || u.deviceId || deviceId);
+  const key = String(u.deviceId || u.id || deviceId || 'anon');
+  const idNum = numericId(key);
   const bal = Object.assign(defaultBalances(), u.balances || {});
   const eq = Object.assign(defaultEquipped(), u.equipped || {});
-  const name = u.name || ('Player' + id.slice(0, 6));
-  const allSkins = (sharedData.Skins_v4 || []).map(s => s.ID);
-  return {
-    id, Id: id,
-    deviceId: deviceId || id, DeviceId: deviceId || id,
-    stumbleId: stumbleId || id, StumbleId: stumbleId || id,
-    name, Name: name,
-    country: u.country || 'BR', Country: u.country || 'BR',
-    level: u.level || 4, Level: u.level || 4,
-    xp: u.xp || 200, Xp: u.xp || 200, XP: u.xp || 200,
+  const name = u.name || ('Player' + key.replace(/[^a-zA-Z0-9]/g, '').slice(0, 6) || '0d460b');
+  const xp = u.xp != null ? u.xp : 200;
+  const crowns = u.crowns != null ? u.crowns : 10;
+  const passStars = u.passStars != null ? u.passStars : 75;
+  const bpTier = u.battlePassTier || 1;
+  const now = new Date().toISOString();
+
+  const userObj = {
+    // ===== schema real do jogo (class User) =====
+    Id: idNum,
+    id: idNum,
+    StumbleId: stumbleId || key,
+    DeviceId: deviceId || key,
+    ScopelyJWT: '',
+    Username: name,
+    Name: name,
+    name: name,
+    Country: u.country || 'BR',
+    Region: '',
+    Token: '',
+    Version: '0.63.2',
+    Friends: [],
+    Skins: allSkinIds(),
+    SkinVariants: ['COLOR1'],
+    Rewards: [],
+    Balances: buildBalancesList(),
+    balances: bal,
+    Created: now,
+    LastLogin: now,
+    SkillRating: u.trophies != null ? u.trophies : 1000,
+    Crowns: crowns,
+    crowns: crowns,
+    HiddenRating: 0,
+    Experience: xp,
+    xp: xp,
+    XP: xp,
+    level: u.level || 4,
+    Level: u.level || 4,
+    NewsVersion: 0,
+    AvailableNewsVersion: 0,
+    LatestNewsIdBackend: 0,
+    Emotes: allEmoteIds(),
+    Animations: allAnimationIds(),
+    Footsteps: allFootstepsIds(),
+    HasBattlePass: true,
+    PassTokens: passStars,
+    FreePassRewards: [],
+    PremiumPassRewards: [],
+    KidFriendlyMode: 0,
+    Age: 0,
+    TermsOfServiceAccepted: true,
+    FeaturesEnabled: [],
+    BattlePass: {
+      PassID: 21,
+      PassTokens: passStars,
+      HasPurchased: true,
+      FreePassRewards: [],
+      PremiumPassRewards: [],
+      SecondsToEnd: 31536000
+    },
+    SecondsSinceCreated: 0,
+    RewardID: '',
+    PhotonJwt: '',
+    NativeId: '',
+    PlatformType: 0,
+    Inventory: [],
+    Settings: {
+      FriendIsOnlinePush: false,
+      InvitedToPartyPush: false,
+      PartyInviteToastNotification: true,
+      PartyInviteInGameToastNotification: true,
+      PhotonServerRegion: ''
+    },
+    InventoryShards: {},
+    // ===== campos legados/compat =====
+    deviceId: deviceId || key,
+    stumbleId: stumbleId || key,
+    country: u.country || 'BR',
     trophies: u.trophies != null ? u.trophies : 1000,
     Trophies: u.trophies != null ? u.trophies : 1000,
-    crowns: u.crowns != null ? u.crowns : 10,
-    Crowns: u.crowns != null ? u.crowns : 10,
-    balances: bal, Balances: bal,
-    equipped: eq, Equipped: eq, EquippedCosmetics: eq,
-    Skins: allSkins,
-    Footsteps: [],
-    Animations: [],
-    Emotes: [],
-    PassStars: u.passStars != null ? u.passStars : 75,
-    BattlePassStars: u.passStars != null ? u.passStars : 75,
-    BattlePassLevel: u.battlePassTier || 1, BattlePassTier: u.battlePassTier || 1,
-    IsPremiumPass: u.isPremiumPass !== false, HasPremiumPass: u.isPremiumPass !== false
+    PassStars: passStars,
+    BattlePassStars: passStars,
+    BattlePassLevel: bpTier,
+    BattlePassTier: bpTier,
+    IsPremiumPass: u.isPremiumPass !== false,
+    HasPremiumPass: u.isPremiumPass !== false,
+    IsPremium: true,
+    HasPremium: true,
+    equipped: eq,
+    Equipped: eq,
+    EquippedCosmetics: eq,
+    equippedCosmetics: eq
   };
+  return userObj;
 }
 
 function loginResponse(u, deviceId, stumbleId) {
   const userObj = buildUserPayload(u, deviceId, stumbleId);
-  const id = userObj.Id;
-  const ph = makeJwt(id, { deviceId: userObj.DeviceId, stumbleId: userObj.StumbleId, country: userObj.Country });
-  const rewardHash = 'sha256:' + crypto.createHash('sha256').update(`reward-${id}`).digest('hex');
+  const idNum = userObj.Id;
+  const ph = makeJwt(String(idNum), { deviceId: userObj.DeviceId, stumbleId: userObj.StumbleId, country: userObj.Country });
+  userObj.PhotonJwt = ph;
+  const rewardHash = 'sha256:' + crypto.createHash('sha256').update(`reward-${idNum}`).digest('hex');
   return {
-    success: true, Success: true, User: userObj, user: userObj,
-    TermsOfServiceAccepted: true, PhotonJwt: ph, photonJwt: ph, PhotonToken: ph,
-    ScopelyId: id, FeatureFlags: {}, EquippedCosmetics: userObj.EquippedCosmetics,
-    HelpshiftUserIdentity: null, RewardHash: rewardHash, SharedHash: sharedHash,
-    Balances: userObj.Balances, balances: userObj.Balances,
-    Id: id, id: id, DeviceId: userObj.DeviceId, StumbleId: userObj.StumbleId,
-    Name: userObj.Name, Country: userObj.Country
+    success: true, Success: true,
+    User: userObj, user: userObj,
+    TermsOfServiceAccepted: true,
+    PhotonJwt: ph, photonJwt: ph, PhotonToken: ph,
+    ScopelyId: String(idNum),
+    FeatureFlags: [], featureFlags: [],
+    EquippedCosmetics: userObj.EquippedCosmetics,
+    HelpshiftUserIdentity: null,
+    RewardHash: rewardHash, SharedHash: sharedHash,
+    Balances: userObj.Balances, balances: userObj.balances,
+    Id: idNum, id: idNum,
+    DeviceId: userObj.DeviceId, StumbleId: userObj.StumbleId,
+    Name: userObj.Name, Username: userObj.Username, Country: userObj.Country
   };
 }
 
@@ -319,7 +432,85 @@ app.get('/photon/get', (_req, res) => {
 app.post(['/economy/purchase/:itemId', '/economy/purchaseskinv2/:id', '/economy/purchaserandomskinv4/:minTier', '/economy/skindrop/:category/:count', '/economy/rewardpack/claim/:name', '/economy/luckyspin/:id'], (_req, res) => res.status(200).json({ success: true, Success: true }));
 app.get(['/economy/rewardpack/give/:name', '/economy/purchases/:id'], (_req, res) => res.status(200).json({ success: true, Success: true }));
 app.post(['/round/check'], (_req, res) => res.status(200).json({ Valid: true, valid: true, success: true }));
-app.get(['/round/finish/:round', '/round/finishv2/:round', '/round/finish'], (_req, res) => res.status(200).json({ success: true, Success: true }));
+app.get(['/round/finish/:round', '/round/finishv2/:round', '/round/finish', '/round/finish/v3/:round', '/round/finish/v3', '/round/eventfinish/v3/:round', '/round/eventfinish/v3', '/round/customroundfinish/:round', '/round/customroundfinish', '/round/tournament/finish/v2'], (_req, res) => res.status(200).json({ success: true, Success: true, Rewards: [], rewards: [] }));
+
+// ===== INVENTORY / EQUIP =====
+app.all(['/user/inventory/selection', '/user/inventory/selection/'], async (req, res) => {
+  const b = req.body || {};
+  const deviceId = b.deviceId || b.DeviceId || req.query.deviceId || req.query.id || 'unknown-device';
+  const u = await getUser(deviceId);
+  if (req.method !== 'GET') {
+    const itemType = b.itemType || b.ItemType || b.type || b.Type || '';
+    const itemId = b.itemId || b.ItemId || b.item || b.Item || b.id || '';
+    if (itemType && itemId) {
+      u.equippedItems = u.equippedItems || {};
+      u.equippedItems[itemType] = itemId;
+      if (dbReady) { try { await UserModel.updateOne({ deviceId }, { $set: { equippedItems: u.equippedItems, updatedAt: new Date() } }); } catch {} }
+    }
+  }
+  const eq = u.equipped || defaultEquipped();
+  res.status(200).json({ success: true, Success: true, equipped: eq, Equipped: eq, EquippedCosmetics: eq, equippedCosmetics: eq, items: u.equippedItems || {} });
+});
+
+// ===== USER EXTRA =====
+app.post(['/user/update', '/user/update/'], async (req, res) => {
+  const b = req.body || {};
+  const deviceId = b.deviceId || b.DeviceId || b.Id || 'unknown-device';
+  const u = await getUser(deviceId);
+  if (b.name || b.Name || b.Username || b.username) u.name = b.name || b.Name || b.Username || b.username;
+  if (dbReady) { try { await UserModel.updateOne({ deviceId }, { $set: { name: u.name, updatedAt: new Date() } }); } catch {} }
+  res.status(200).json({ success: true, Success: true, User: buildUserPayload(u, deviceId, u.stumbleId), user: buildUserPayload(u, deviceId, u.stumbleId) });
+});
+app.post(['/user/age', '/user/age/'], (_req, res) => res.status(200).json({ success: true, Success: true }));
+app.get(['/user/news', '/user/news/'], (_req, res) => res.status(200).json({ News: [], news: [], LatestNewsId: 0, success: true }));
+app.get(['/usersettings', '/usersettings/'], (_req, res) => res.status(200).json({ FriendIsOnlinePush: false, InvitedToPartyPush: false, PartyInviteToastNotification: true, PartyInviteInGameToastNotification: true, PhotonServerRegion: '', success: true }));
+app.post(['/usersettings', '/usersettings/', '/usersettings/photonregion', '/usersettings/photonregion/'], (_req, res) => res.status(200).json({ success: true, Success: true }));
+app.post(['/user/refresheconomy', '/user/refresheconomy/'], async (req, res) => {
+  const b = req.body || {};
+  const deviceId = b.deviceId || b.DeviceId || 'unknown-device';
+  const u = await getUser(deviceId);
+  res.status(200).json({ success: true, Success: true, User: buildUserPayload(u, deviceId, u.stumbleId), user: buildUserPayload(u, deviceId, u.stumbleId), Balances: buildBalancesList() });
+});
+app.get(['/cosmetic-sources-config', '/cosmetic-sources-config/'], (_req, res) => res.status(200).json({ sources: [], Sources: [], success: true }));
+app.get(['/me/permissions', '/me/permissions/'], (_req, res) => res.status(200).json({ permissions: [], Permissions: [], success: true }));
+app.post(['/user/terms-of-service', '/user/terms-of-service/'], (_req, res) => res.status(200).json({ success: true, Success: true, TermsOfServiceAccepted: true }));
+app.post(['/user/check-campaign-was-claimed/:id', '/user/check-campaign-was-claimed'], (_req, res) => res.status(200).json({ claimed: false, Claimed: false, success: true }));
+app.get(['/user/claim-signed-content', '/user/claim-signed-content/'], (_req, res) => res.status(200).json({ success: true, Success: true }));
+app.get(['/user/creator-codes', '/user/creator-codes/', '/user/creator-codes/:code'], (_req, res) => res.status(200).json({ Code: '', code: '', ExpirationDate: null, success: true }));
+app.post(['/user/creator-codes', '/user/creator-codes/', '/user/creator-codes/:code'], (_req, res) => res.status(200).json({ success: true, Success: true }));
+app.post(['/user/deleteaccount', '/user/deleteaccount/'], (_req, res) => res.status(200).json({ success: true, Success: true }));
+app.post(['/user/linkapple', '/user/linkfacebook', '/user/linkgoogle', '/user/linkscopely', '/user/linksocial', '/user/unlinkapple', '/user/unlinkscopely'], (_req, res) => res.status(200).json({ success: true, Success: true }));
+app.post(['/social-consoles/native-user-profiles'], (_req, res) => res.status(200).json({ profiles: [], Profiles: [], success: true }));
+app.get(['/user/steampricesv2', '/user/steampricesv2/'], (_req, res) => res.status(200).json({ prices: [], Prices: [], success: true }));
+
+// ===== GAME EVENTS / COLLECTION EVENTS =====
+app.all(['/game-events/', '/game-events', '/game-events/me/', '/game-events/me', '/game-events/join/', '/game-events/join', '/game-events/me/:id', '/game-events/:id'], async (req, res) => {
+  const events = sharedData.GameEvents || [];
+  const progressions = sharedData.GameEventProgressions || [];
+  const xpTypes = sharedData.GameEventXPTypes || [];
+  const lbRewards = sharedData.GameEventsLeaderboardRewards || [];
+  if (req.method === 'GET' && /\/me/.test(req.path)) {
+    return res.status(200).json({ PlayerEventData: [], playerEventData: [], Events: events, events: events, success: true });
+  }
+  res.status(200).json({ Events: events, events: events, GameEvents: events, GameEventProgressions: progressions, GameEventXPTypes: xpTypes, GameEventsLeaderboardRewards: lbRewards, success: true });
+});
+app.all(['/collection-events/', '/collection-events', '/collection-events/me', '/collection-events/me/'], (_req, res) => res.status(200).json({ Events: [], events: [], CollectionEvents: [], success: true }));
+
+// ===== MISSIONS =====
+app.post(['/missions/buy', '/missions/buy/'], (_req, res) => res.status(200).json({ success: true, Success: true, MissionsProgressionsUpdated: [], Balances: [] }));
+app.all(['/missions/objective/', '/missions/objective', '/missions/objective/:id'], (_req, res) => res.status(200).json({ MissionObjectiveProgression: null, missionObjectiveProgression: null, success: true }));
+
+// ===== TOURNAMENTX =====
+app.all(['/tournamentx/active/v2', '/tournamentx/active/v2/', '/tournamentx/seasons', '/tournamentx/seasons/', '/tournamentx/:id/join/v2', '/tournamentx/:id/join/v2/', '/tournamentx/season/:season/claim/:reward', '/tournamentx/season/:season/progress', '/tournamentx/:id'], (_req, res) => {
+  const t = (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [];
+  res.status(200).json({ tournaments: t, Tournaments: t, active: t, Active: t, seasons: [], Seasons: [], success: true });
+});
+
+// ===== BATTLEPASS EXTRA =====
+app.post(['/battlepass/purchase', '/battlepass/purchase/', '/battlepass/purchasetier', '/battlepass/purchasetier/', '/battlepass/purchasev2', '/battlepass/purchasev2/', '/battlepass/purchasetier', '/battlepass/purchasetier/', '/battlepass/purchasetier/v2', '/battlepass/purchasetier/v2/'], (_req, res) => res.status(200).json({ success: true, Success: true, HasPremiumPass: true, IsPremiumPass: true }));
+
+// ===== ECONOMY EXTRA =====
+app.post(['/economy/purchasedrop/:id/:count', '/economy/purchasedrop/:id', '/economy/purchasegacha/:id/:count', '/economy/purchasegacha/:id', '/economy/purchaseiapv2/', '/economy/purchaseiapv2', '/economy/offers/purchasedV2/:id', '/economy/offers/purchasedV2'], (_req, res) => res.status(200).json({ success: true, Success: true, Rewards: [], rewards: [], User: null }));
 
 app.use((req, res, next) => {
   const u = req.originalUrl.toLowerCase();

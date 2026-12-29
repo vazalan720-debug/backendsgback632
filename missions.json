@@ -4,15 +4,15 @@
       "Id": "MISSION001",
       "Type": "DAILY",
       "Category": "DAILY",
-      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
       "Rewards": [
-        { "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 50, "duplicateCurrencyAmount": 0, "duplicateCurrency": "" }
+        { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 50, "Max": 50, "Sprite": "" }
       ],
       "RewardPriorities": [],
       "MinVersion": "0.63.2",
       "MissionRequirementsAmount": 1,
       "MissionRequirements": [
-        { "RequirementId": "REQ001", "Amount": 3, "Type": "GAMEPLAY", "TypeInfo": "wins", "ToolTip": "Vença 3 partidas" }
+        { "RequirementId": "REQ001", "Action": "REQ_WIN", "Amount": 3, "ParametersDictionary": {} }
       ],
       "EventId": "",
       "SkipCost": 10,
@@ -24,15 +24,15 @@
       "Id": "MISSION002",
       "Type": "DAILY",
       "Category": "DAILY",
-      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
       "Rewards": [
-        { "Type": "CURRENCY", "TypeInfo": "coins", "Amount": 200, "duplicateCurrencyAmount": 0, "duplicateCurrency": "" }
+        { "Type": "CURRENCY", "TypeInfo": "coins", "Source": "", "Chance": 1.0, "Min": 200, "Max": 200, "Sprite": "" }
       ],
       "RewardPriorities": [],
       "MinVersion": "0.63.2",
       "MissionRequirementsAmount": 1,
       "MissionRequirements": [
-        { "RequirementId": "REQ002", "Amount": 5, "Type": "GAMEPLAY", "TypeInfo": "games_played", "ToolTip": "Jogue 5 partidas" }
+        { "RequirementId": "REQ002", "Action": "REQ_GAMES", "Amount": 5, "ParametersDictionary": {} }
       ],
       "EventId": "",
       "SkipCost": 10,
@@ -44,28 +44,43 @@
       "Id": "MISSION003",
       "Type": "DAILY",
       "Category": "DAILY",
-      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
       "Rewards": [
-        { "Type": "CURRENCY", "TypeInfo": "gems", "Amount": 25, "duplicateCurrencyAmount": 0, "duplicateCurrency": "" }
+        { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 25, "Max": 25, "Sprite": "" }
       ],
       "RewardPriorities": [],
       "MinVersion": "0.63.2",
       "MissionRequirementsAmount": 1,
       "MissionRequirements": [
-        { "RequirementId": "REQ003", "Amount": 10, "Type": "GAMEPLAY", "TypeInfo": "eliminations", "ToolTip": "Elimine 10 jogadores" }
+        { "RequirementId": "REQ003", "Action": "REQ_ROUNDS", "Amount": 10, "ParametersDictionary": {} }
       ],
       "EventId": "",
       "SkipCost": 10,
       "StartDate": "2026-01-01T00:00:00Z",
       "EndDate": "2027-12-31T23:59:59Z",
       "Segmented": false
+    },
+    {
+      "Id": "MISSION004",
+      "Type": "WEEKLY",
+      "Category": "WEEKLY",
+      "PlayerLevels": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+      "Rewards": [
+        { "Type": "CURRENCY", "TypeInfo": "coins", "Source": "", "Chance": 1.0, "Min": 1000, "Max": 1000, "Sprite": "" },
+        { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 100, "Max": 100, "Sprite": "" }
+      ],
+      "RewardPriorities": [],
+      "MinVersion": "0.63.2",
+      "MissionRequirementsAmount": 1,
+      "MissionRequirements": [
+        { "RequirementId": "REQ004", "Action": "REQ_WIN", "Amount": 15, "ParametersDictionary": {} }
+      ],
+      "EventId": "",
+      "SkipCost": 50,
+      "StartDate": "2026-01-01T00:00:00Z",
+      "EndDate": "2027-12-31T23:59:59Z",
+      "Segmented": false
     }
-  ],
-  "MissionRequirementTypes": [
-    { "Type": "GAMEPLAY", "TypeInfo": "wins" },
-    { "Type": "GAMEPLAY", "TypeInfo": "games_played" },
-    { "Type": "GAMEPLAY", "TypeInfo": "eliminations" },
-    { "Type": "GAMEPLAY", "TypeInfo": "top3_finishes" }
   ],
   "MissionObjectives": []
 }
