@@ -2241,7 +2241,108 @@
   "AndroidInstallRefer": false,
   "SteamPurchaseGems": 0,
   "ConsensusRoundWaitMaxWaitSeconds": 30,
-  "ConsensusRewardsWaitMaxWaitSeconds": 30
+  "ConsensusRewardsWaitMaxWaitSeconds": 30,
+  "SkinDrops_v2": {
+   "Purchases": [
+    {
+     "EndDateTime": "2099-12-31T23:59:59Z",
+     "StartDateTime": "2020-01-01T00:00:00Z",
+     "PurchasableItem": "",
+     "Popup": false,
+     "Version": "0.63.2",
+     "Header": "Common Skin Drop",
+     "Description": "",
+     "IsOneTimeOffer": false,
+     "MaxBuyCount": 0,
+     "Category": "SKINS",
+     "Priority": 1,
+     "ID": "skin_drop_common",
+     "Visible": true,
+     "Prices": [
+      {
+       "Currency": "gems",
+       "Amount": 100
+      }
+     ]
+    },
+    {
+     "EndDateTime": "2099-12-31T23:59:59Z",
+     "StartDateTime": "2020-01-01T00:00:00Z",
+     "PurchasableItem": "",
+     "Popup": false,
+     "Version": "0.63.2",
+     "Header": "Rare Skin Drop",
+     "Description": "",
+     "IsOneTimeOffer": false,
+     "MaxBuyCount": 0,
+     "Category": "SKINS",
+     "Priority": 2,
+     "ID": "skin_drop_rare",
+     "Visible": true,
+     "Prices": [
+      {
+       "Currency": "gems",
+       "Amount": 250
+      }
+     ]
+    },
+    {
+     "EndDateTime": "2099-12-31T23:59:59Z",
+     "StartDateTime": "2020-01-01T00:00:00Z",
+     "PurchasableItem": "",
+     "Popup": false,
+     "Version": "0.63.2",
+     "Header": "Epic Skin Drop",
+     "Description": "",
+     "IsOneTimeOffer": false,
+     "MaxBuyCount": 0,
+     "Category": "SKINS",
+     "Priority": 3,
+     "ID": "skin_drop_epic",
+     "Visible": true,
+     "Prices": [
+      {
+       "Currency": "gems",
+       "Amount": 400
+      }
+     ]
+    },
+    {
+     "EndDateTime": "2099-12-31T23:59:59Z",
+     "StartDateTime": "2020-01-01T00:00:00Z",
+     "PurchasableItem": "",
+     "Popup": false,
+     "Version": "0.63.2",
+     "Header": "Legendary Skin Drop",
+     "Description": "",
+     "IsOneTimeOffer": false,
+     "MaxBuyCount": 0,
+     "Category": "SKINS",
+     "Priority": 4,
+     "ID": "skin_drop_legendary",
+     "Visible": true,
+     "Prices": [
+      {
+       "Currency": "gems",
+       "Amount": 600
+      }
+     ]
+    }
+   ]
+  },
+  "DropSettings": {
+   "DropDefs_v2": [],
+   "Purchases": []
+  },
+  "SocialLinks": {
+   "EnableSocialLinks": false,
+   "GlobalLinks": [],
+   "CountrySettings": []
+  },
+  "RoomCode": {
+   "Max": 9999,
+   "Min": 1000
+  }
  },
  "AdSettings": {
   "UseTestAds": false,
@@ -2420,5 +2521,17 @@
   "AutoSaveFrequency": "00:00:30",
   "FeaturedMaps": [],
   "AvailableTemplates": []
+ },
+ "SupportSettings": {
+  "EnableSupportRequests": false,
+  "SendAnyLogs": false,
+  "SendNormalLogs": false,
+  "MaxLogConditionLength": 0,
+  "SkipLogsStartingWith": []
+ },
+ "SocialLinks": {
+  "EnableSocialLinks": false,
+  "GlobalLinks": [],
+  "CountrySettings": []
  }
 }

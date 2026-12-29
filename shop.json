@@ -10,7 +10,10 @@
     "Header": "OFFERS",
     "Items": [
      "coins_1",
-     "spin_1"
+     "gems_1",
+     "gems_2",
+     "spin_1",
+     "battlepass_21"
     ],
     "Offers": [],
     "useGrid": false
@@ -37,7 +40,7 @@
     "useGrid": true
    },
    {
-    "Header": "ITEMS",
+    "Header": "SHOP_EXTRAS",
     "Items": [
      "emote_pack",
      "anim_pack",
@@ -48,14 +51,6 @@
     ],
     "Offers": [],
     "useGrid": true
-   },
-   {
-    "Header": "BATTLEPASS",
-    "Items": [
-     "battlepass_21"
-    ],
-    "Offers": [],
-    "useGrid": false
    }
   ],
   "OfferRotations_v2": [],
@@ -199,7 +194,7 @@
     "Description": "2 emotes",
     "IsOneTimeOffer": false,
     "MaxBuyCount": 0,
-    "Category": "ITEMS",
+    "Category": "SHOP_EXTRAS",
     "Priority": 20,
     "BackgroundColor": "#FFFFFF",
     "ShowDiscount": false,
@@ -215,7 +210,7 @@
     "Description": "2 animações de vitória",
     "IsOneTimeOffer": false,
     "MaxBuyCount": 0,
-    "Category": "ITEMS",
+    "Category": "SHOP_EXTRAS",
     "Priority": 21,
     "BackgroundColor": "#FFFFFF",
     "ShowDiscount": false,
@@ -231,7 +226,7 @@
     "Description": "2 pegadas",
     "IsOneTimeOffer": false,
     "MaxBuyCount": 0,
-    "Category": "ITEMS",
+    "Category": "SHOP_EXTRAS",
     "Priority": 22,
     "BackgroundColor": "#FFFFFF",
     "ShowDiscount": false,
@@ -247,7 +242,7 @@
     "Description": "200 Tokens",
     "IsOneTimeOffer": false,
     "MaxBuyCount": 0,
-    "Category": "ITEMS",
+    "Category": "SHOP_EXTRAS",
     "Priority": 23,
     "BackgroundColor": "#FFFFFF",
     "ShowDiscount": false,
@@ -263,7 +258,7 @@
     "Description": "3 Chaves",
     "IsOneTimeOffer": false,
     "MaxBuyCount": 0,
-    "Category": "ITEMS",
+    "Category": "SHOP_EXTRAS",
     "Priority": 24,
     "BackgroundColor": "#FFFFFF",
     "ShowDiscount": false,
@@ -279,7 +274,7 @@
     "Description": "100 Shards",
     "IsOneTimeOffer": false,
     "MaxBuyCount": 0,
-    "Category": "ITEMS",
+    "Category": "SHOP_EXTRAS",
     "Priority": 25,
     "BackgroundColor": "#FFFFFF",
     "ShowDiscount": false,
@@ -311,7 +306,7 @@
     "Description": "Battle Pass Premium",
     "IsOneTimeOffer": false,
     "MaxBuyCount": 0,
-    "Category": "BATTLEPASS",
+    "Category": "OFFERS",
     "Priority": 40,
     "BackgroundColor": "#FFFFFF",
     "ShowDiscount": false,
@@ -399,7 +394,7 @@
    {
     "Id": "battlepass_21",
     "ShopItemHeader": "Stumble Pass",
-    "ShopItemDescription": "Battle Pass Premium - 50 tiers",
+    "ShopItemDescription": "Battle Pass Premium - 30 tiers",
     "rewards": [],
     "Category": "BATTLEPASS",
     "Priority": 1

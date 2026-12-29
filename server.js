@@ -510,16 +510,42 @@ app.post(['/missions/buy', '/missions/buy/'], (_req, res) => res.status(200).jso
 app.all(['/missions/objective/', '/missions/objective', '/missions/objective/:id'], (_req, res) => res.status(200).json({ MissionObjectiveProgression: null, missionObjectiveProgression: null, success: true }));
 
 // ===== TOURNAMENTX =====
-app.all(['/tournamentx/active/v2', '/tournamentx/active/v2/', '/tournamentx/seasons', '/tournamentx/seasons/', '/tournamentx/:id/join/v2', '/tournamentx/:id/join/v2/', '/tournamentx/season/:season/claim/:reward', '/tournamentx/season/:season/progress', '/tournamentx/:id'], (_req, res) => {
-  const t = (sharedData.TournamentXConfig && sharedData.TournamentXConfig.Tournaments) || [];
-  res.status(200).json({ tournaments: t, Tournaments: t, active: t, Active: t, seasons: [], Seasons: [], success: true });
+function txData() {
+  const cfg = sharedData.TournamentXConfig || {};
+  return { tournaments: cfg.Tournaments || [], seasons: cfg.Seasons || [], config: cfg };
+}
+app.get(['/tournamentx/active/v2', '/tournamentx/active/v2/'], (_req, res) => {
+  const tx = txData();
+  res.status(200).json({
+    AreAdditionalTournamentsVersionRestricted: false,
+    UserActiveTournaments: tx.tournaments,
+    tournaments: tx.tournaments, Tournaments: tx.tournaments,
+    active: tx.tournaments, Active: tx.tournaments, success: true
+  });
+});
+app.get(['/tournamentx/seasons', '/tournamentx/seasons/'], (_req, res) => {
+  const tx = txData();
+  res.status(200).json({ Seasons: tx.seasons, seasons: tx.seasons, TournamentSeasons: tx.seasons, success: true });
+});
+app.get(['/tournamentx/season/:season/progress', '/tournamentx/season/:season/progress/'], (req, res) => {
+  res.status(200).json({ SeasonId: parseInt(req.params.season) || 0, UserId: 0, Xp: 0, ClaimedAwards: [], success: true });
+});
+app.all(['/tournamentx/:id/join/v2', '/tournamentx/:id/join/v2/', '/tournamentx/:id/join', '/tournamentx/:id/join/'], (req, res) => {
+  const tx = txData();
+  const t = (tx.tournaments || []).find(x => String(x.Id) === String(req.params.id)) || (tx.tournaments || [])[0] || null;
+  res.status(200).json({ success: true, Success: true, tournament: t, Tournament: t, TournamentX: t, JoinedTournament: t });
+});
+app.all(['/tournamentx/:id/leave', '/tournamentx/:id/leave/'], (_req, res) => res.status(200).json({ success: true, Success: true }));
+app.all(['/tournamentx/season/:season/claim/:reward', '/tournamentx/season/:season/claim/:reward/', '/tournamentx/:id'], (_req, res) => {
+  const tx = txData();
+  res.status(200).json({ tournaments: tx.tournaments, Tournaments: tx.tournaments, seasons: tx.seasons, Seasons: tx.seasons, success: true });
 });
 
 // ===== BATTLEPASS EXTRA =====
-app.post(['/battlepass/purchase', '/battlepass/purchase/', '/battlepass/purchasetier', '/battlepass/purchasetier/', '/battlepass/purchasev2', '/battlepass/purchasev2/', '/battlepass/purchasetier', '/battlepass/purchasetier/', '/battlepass/purchasetier/v2', '/battlepass/purchasetier/v2/'], (_req, res) => res.status(200).json({ success: true, Success: true, HasPremiumPass: true, IsPremiumPass: true }));
+app.post(['/battlepass/purchase', '/battlepass/purchase/', '/battlepass/purchasetier', '/battlepass/purchasetier/', '/battlepass/purchasev2', '/battlepass/purchasev2/', '/battlepass/purchasetier', '/battlepass/purchasetier/', '/battlepass/purchasetier/v2', '/battlepass/purchasetier/v2/', '/battlepass/purchasetierv2', '/battlepass/purchasetierv2/'], (_req, res) => res.status(200).json({ success: true, Success: true, HasPremiumPass: true, IsPremiumPass: true, Claimed: true, claimed: true }));
 
 // ===== ECONOMY EXTRA =====
-app.post(['/economy/purchasedrop/:id/:count', '/economy/purchasedrop/:id', '/economy/purchasegacha/:id/:count', '/economy/purchasegacha/:id', '/economy/purchaseiapv2/', '/economy/purchaseiapv2', '/economy/offers/purchasedV2/:id', '/economy/offers/purchasedV2'], (_req, res) => res.status(200).json({ success: true, Success: true, Rewards: [], rewards: [], User: null }));
+app.post(['/economy/purchasedrop/:id/:count', '/economy/purchasedrop/:id', '/economy/purchasegacha/:id/:count', '/economy/purchasegacha/:id', '/economy/purchaseiapv2/', '/economy/purchaseiapv2', '/economy/offers/purchasedV2/:id', '/economy/offers/purchasedV2', '/economy/purchase/endofmatchreward/', '/economy/purchase/endofmatchreward', '/economy/purchaseluckyspinwheel', '/economy/purchaseluckyspinwheel/'], (_req, res) => res.status(200).json({ success: true, Success: true, Rewards: [], rewards: [], User: null }));
 
 app.use((req, res, next) => {
   const u = req.originalUrl.toLowerCase();

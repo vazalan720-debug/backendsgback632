@@ -1,150 +1,400 @@
 {
-  "GameEvents": [
+ "GameEvents": [
+  {
+   "Id": "EVENT001",
+   "Type": "PLAYABLE",
+   "CurrencyId": "gems",
+   "ProgressionId": "PROG001",
+   "EventXPId": "XP001",
+   "LeaderboardRewardsId": "LB001",
+   "LeaderboardEndSafetyPeriod": "00:00:00",
+   "Name": "Stumble Cup",
+   "Description": "Evento ativo - Vença partidas para ganhar prêmios!",
+   "DescriptionTitle": "Stumble Cup",
+   "PreviewDateTime": "2026-01-01T00:00:00Z",
+   "StartDateTime": "2026-01-01T00:00:00Z",
+   "EndDateTime": "2027-12-31T23:59:59Z",
+   "CollectRewardsEndDateTime": "2027-12-31T23:59:59Z",
+   "Players": 8,
+   "Priority": 1,
+   "CustomPartyAllowed": true,
+   "RealPlayersTargetAmount": 8,
+   "UsePlayerPoolsForMatchmaking": false,
+   "MinBotDifficulty": 1,
+   "MaxBotDifficulty": 3,
+   "MatchmakingMaxSearchTime": 30,
+   "Visible": true,
+   "RewardPriorities": [],
+   "EventRounds": [
     {
-      "Id": "EVENT001",
-      "Type": "PLAYABLE",
-      "CurrencyId": "gems",
-      "ProgressionId": "PROG001",
-      "EventXPId": "XP001",
-      "LeaderboardRewardsId": "LB001",
-      "LeaderboardEndSafetyPeriod": "00:00:00",
-      "Name": "Stumble Cup",
-      "Description": "Evento ativo - Vença partidas para ganhar prêmios!",
-      "DescriptionTitle": "Stumble Cup",
-      "PreviewDateTime": "2026-01-01T00:00:00Z",
-      "StartDateTime": "2026-01-01T00:00:00Z",
-      "EndDateTime": "2027-12-31T23:59:59Z",
-      "CollectRewardsEndDateTime": "2027-12-31T23:59:59Z",
-      "Players": 8,
-      "Priority": 1,
-      "CustomPartyAllowed": true,
-      "RealPlayersTargetAmount": 8,
-      "UsePlayerPoolsForMatchmaking": false,
-      "MinBotDifficulty": 1,
-      "MaxBotDifficulty": 3,
-      "MatchmakingMaxSearchTime": 30,
-      "Visible": true,
-      "RewardPriorities": [],
-      "EventRounds": [
-        {
-          "RoundNumber": 1,
-          "Players": 8,
-          "Winners": 4,
-          "LevelID": "",
-          "RandomLevels": [],
-          "RoundRewards": [
-            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 50, "Max": 50, "Sprite": "" },
-            { "Type": "CURRENCY", "TypeInfo": "coins", "Source": "", "Chance": 1.0, "Min": 200, "Max": 200, "Sprite": "" }
-          ]
-        }
-      ],
-      "EventGraphics": {
-        "Color": "#FF6B35",
-        "Icon": "",
-        "HubButtonImage": "",
-        "LobbyBackgroundImage": "",
-        "RewardsBackgroundImage": "",
-        "RewardsBoxImage": "",
-        "LobbyGeneralBackground": ""
-      },
-      "WinnerRewards": {
-        "Rewards": [
-          { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 100, "Max": 100, "Sprite": "" },
-          { "Type": "SKIN", "TypeInfo": "SKIN3", "Source": "", "Chance": 0.1, "Min": 1, "Max": 1, "Sprite": "" }
-        ]
-      },
-      "Requirements": [],
-      "MinVersion": "0.63.2"
-    }
-  ],
-  "GameEventProgressions": [
-    {
-      "Id": "PROG001",
-      "Milestones": [
-        {
-          "Id": "MILESTONE001",
-          "MilestoneRewards": [
-            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 100, "Max": 100, "Sprite": "" }
-          ],
-          "InitialXP": 0,
-          "TotalXP": 100
-        },
-        {
-          "Id": "MILESTONE002",
-          "MilestoneRewards": [
-            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 200, "Max": 200, "Sprite": "" }
-          ],
-          "InitialXP": 100,
-          "TotalXP": 300
-        },
-        {
-          "Id": "MILESTONE003",
-          "MilestoneRewards": [
-            { "Type": "SKIN", "TypeInfo": "SKIN3", "Source": "", "Chance": 1.0, "Min": 1, "Max": 1, "Sprite": "" }
-          ],
-          "InitialXP": 300,
-          "TotalXP": 600
-        }
-      ],
-      "RewardPriorities": []
-    }
-  ],
-  "GameEventXPTypes": [
-    { "ExperienceId": "XP001", "EventRoundsExperience": [10, 20, 30, 40] }
-  ],
-  "GameEventsLeaderboardRewards": [
-    {
-      "LeaderboardRewardsConfigId": "LB001",
-      "LeaderboardRankingCriteria": "EventXP",
-      "LeaderboardRewards": [
-        {
-          "Positions": [1],
-          "IsPercentageRange": false,
-          "Rewards": [
-            { "Type": "SKIN", "TypeInfo": "SKIN5", "Source": "", "Chance": 1.0, "Min": 1, "Max": 1, "Sprite": "" }
-          ]
-        },
-        {
-          "Positions": [2, 3],
-          "IsPercentageRange": false,
-          "Rewards": [
-            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 500, "Max": 500, "Sprite": "" }
-          ]
-        },
-        {
-          "Positions": [4, 5, 6, 7, 8, 9, 10],
-          "IsPercentageRange": false,
-          "Rewards": [
-            { "Type": "CURRENCY", "TypeInfo": "gems", "Source": "", "Chance": 1.0, "Min": 200, "Max": 200, "Sprite": "" }
-          ]
-        }
-      ],
-      "RewardPriorities": []
-    }
-  ],
-  "TournamentXConfig": {
-    "Tournaments": [
+     "RoundNumber": 1,
+     "Players": 8,
+     "Winners": 4,
+     "LevelID": "",
+     "RandomLevels": [],
+     "RoundRewards": [
       {
-        "Id": "TOURNEY001",
-        "TournamentId": "TOURNEY001",
-        "Name": "Stumble Tournament",
-        "Title": "Stumble Tournament",
-        "DisplayName": "Stumble Tournament",
-        "Description": "Torneio ativo - Compete com outros jogadores!",
-        "StartTime": "2026-01-01T00:00:00Z",
-        "StartDate": "2026-01-01T00:00:00Z",
-        "EndTime": "2027-12-31T23:59:59Z",
-        "EndDate": "2027-12-31T23:59:59Z",
-        "Enabled": true,
-        "IsEnabled": true,
-        "Rewards": [],
-        "Progressions": [],
-        "Leaderboard": [],
-        "Milestones": [],
-        "AccessRequirements": [],
-        "EventRewards": [],
-        "LeaderboardRewards": []
+       "Type": "CURRENCY",
+       "TypeInfo": "gems",
+       "Source": "",
+       "Chance": 1,
+       "Min": 50,
+       "Max": 50,
+       "Sprite": ""
+      },
+      {
+       "Type": "CURRENCY",
+       "TypeInfo": "coins",
+       "Source": "",
+       "Chance": 1,
+       "Min": 200,
+       "Max": 200,
+       "Sprite": ""
       }
+     ]
+    }
+   ],
+   "EventGraphics": {
+    "Color": "#FF6B35",
+    "Icon": "",
+    "HubButtonImage": "",
+    "LobbyBackgroundImage": "",
+    "RewardsBackgroundImage": "",
+    "RewardsBoxImage": "",
+    "LobbyGeneralBackground": ""
+   },
+   "WinnerRewards": {
+    "Rewards": [
+     {
+      "Type": "CURRENCY",
+      "TypeInfo": "gems",
+      "Source": "",
+      "Chance": 1,
+      "Min": 100,
+      "Max": 100,
+      "Sprite": ""
+     },
+     {
+      "Type": "SKIN",
+      "TypeInfo": "SKIN3",
+      "Source": "",
+      "Chance": 0.1,
+      "Min": 1,
+      "Max": 1,
+      "Sprite": ""
+     }
     ]
+   },
+   "Requirements": [],
+   "MinVersion": "0.63.2"
   }
+ ],
+ "GameEventProgressions": [
+  {
+   "Id": "PROG001",
+   "Milestones": [
+    {
+     "Id": "MILESTONE001",
+     "MilestoneRewards": [
+      {
+       "Type": "CURRENCY",
+       "TypeInfo": "gems",
+       "Source": "",
+       "Chance": 1,
+       "Min": 100,
+       "Max": 100,
+       "Sprite": ""
+      }
+     ],
+     "InitialXP": 0,
+     "TotalXP": 100
+    },
+    {
+     "Id": "MILESTONE002",
+     "MilestoneRewards": [
+      {
+       "Type": "CURRENCY",
+       "TypeInfo": "gems",
+       "Source": "",
+       "Chance": 1,
+       "Min": 200,
+       "Max": 200,
+       "Sprite": ""
+      }
+     ],
+     "InitialXP": 100,
+     "TotalXP": 300
+    },
+    {
+     "Id": "MILESTONE003",
+     "MilestoneRewards": [
+      {
+       "Type": "SKIN",
+       "TypeInfo": "SKIN3",
+       "Source": "",
+       "Chance": 1,
+       "Min": 1,
+       "Max": 1,
+       "Sprite": ""
+      }
+     ],
+     "InitialXP": 300,
+     "TotalXP": 600
+    }
+   ],
+   "RewardPriorities": []
+  }
+ ],
+ "GameEventXPTypes": [
+  {
+   "ExperienceId": "XP001",
+   "EventRoundsExperience": [
+    10,
+    20,
+    30,
+    40
+   ]
+  }
+ ],
+ "GameEventsLeaderboardRewards": [
+  {
+   "LeaderboardRewardsConfigId": "LB001",
+   "LeaderboardRankingCriteria": "EventXP",
+   "LeaderboardRewards": [
+    {
+     "Positions": [
+      1
+     ],
+     "IsPercentageRange": false,
+     "Rewards": [
+      {
+       "Type": "SKIN",
+       "TypeInfo": "SKIN5",
+       "Source": "",
+       "Chance": 1,
+       "Min": 1,
+       "Max": 1,
+       "Sprite": ""
+      }
+     ]
+    },
+    {
+     "Positions": [
+      2,
+      3
+     ],
+     "IsPercentageRange": false,
+     "Rewards": [
+      {
+       "Type": "CURRENCY",
+       "TypeInfo": "gems",
+       "Source": "",
+       "Chance": 1,
+       "Min": 500,
+       "Max": 500,
+       "Sprite": ""
+      }
+     ]
+    },
+    {
+     "Positions": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "IsPercentageRange": false,
+     "Rewards": [
+      {
+       "Type": "CURRENCY",
+       "TypeInfo": "gems",
+       "Source": "",
+       "Chance": 1,
+       "Min": 200,
+       "Max": 200,
+       "Sprite": ""
+      }
+     ]
+    }
+   ],
+   "RewardPriorities": []
+  }
+ ],
+ "TournamentXConfig": {
+  "RequestActiveTournamentsRateLimitSeconds": 60,
+  "Tournaments": [
+   {
+    "Id": 1001,
+    "Type": 1,
+    "IsEnabled": true,
+    "StartTime": "2026-01-01T00:00:00Z",
+    "EndTime": "2099-12-31T23:59:59Z",
+    "NameKey": "TOURNAMENTX_NAME_RANKED",
+    "DescriptionKey": "TOURNAMENTX_DESC_RANKED",
+    "ListItemBackgroundImage": "",
+    "DetailsPanelBackgroundImage": "",
+    "ColourData": {
+     "DetailsPanelMainColour": "#1a1a2e",
+     "DetailsPanelBorderColour": "#e94560",
+     "HeaderGradientRight": "#e94560",
+     "HeaderGradientLeft": "#0f3460",
+     "InfoWidgetsGradientRight": "#e94560",
+     "InfoWidgetsGradientLeft": "#0f3460",
+     "InfoWidgetsBorderColour": "#e94560"
+    },
+    "ListPriority": 1,
+    "MinPlayers": 4,
+    "MaxPlayers": 16,
+    "MaxRounds": 3,
+    "MinMatchmakingSeconds": 15,
+    "EntryCurrencyType": "",
+    "EntryCurrencyCost": 0,
+    "EntryCurrencyType2": "",
+    "EntryCurrencyCost2": 0,
+    "AreEmotesRestricted": false,
+    "ProhibitedEmotes": [],
+    "Rounds": [
+     {
+      "RoundOrder": 1,
+      "MaxPlayersToProgress": 8,
+      "MinPlayersPerMatch": 4,
+      "MaxPlayersPerMatch": 8,
+      "AreLevelsRestricted": false,
+      "PermittedLevels": []
+     },
+     {
+      "RoundOrder": 2,
+      "MaxPlayersToProgress": 4,
+      "MinPlayersPerMatch": 4,
+      "MaxPlayersPerMatch": 8,
+      "AreLevelsRestricted": false,
+      "PermittedLevels": []
+     },
+     {
+      "RoundOrder": 3,
+      "MaxPlayersToProgress": 1,
+      "MinPlayersPerMatch": 4,
+      "MaxPlayersPerMatch": 8,
+      "AreLevelsRestricted": false,
+      "PermittedLevels": []
+     }
+    ],
+    "Awards": [
+     {
+      "AwardId": 1,
+      "PlacementRangeLowest": 1,
+      "PlacementRangeHighest": 1,
+      "Type": "SKIN",
+      "Amount": 1,
+      "AwardJson": {
+       "skinId": "SKIN212"
+      }
+     },
+     {
+      "AwardId": 2,
+      "PlacementRangeLowest": 2,
+      "PlacementRangeHighest": 3,
+      "Type": "CURRENCY",
+      "Amount": 500,
+      "AwardJson": {
+       "currency": "gems"
+      }
+     },
+     {
+      "AwardId": 3,
+      "PlacementRangeLowest": 4,
+      "PlacementRangeHighest": 16,
+      "Type": "CURRENCY",
+      "Amount": 200,
+      "AwardJson": {
+       "currency": "coins"
+      }
+     }
+    ],
+    "SeasonXPAwards": [],
+    "OtherAwards": []
+   },
+   {
+    "Id": 1002,
+    "Type": 1,
+    "IsEnabled": true,
+    "StartTime": "2026-01-01T00:00:00Z",
+    "EndTime": "2099-12-31T23:59:59Z",
+    "NameKey": "TOURNAMENTX_NAME_CASUAL",
+    "DescriptionKey": "TOURNAMENTX_DESC_RANKED",
+    "ListItemBackgroundImage": "",
+    "DetailsPanelBackgroundImage": "",
+    "ColourData": {
+     "DetailsPanelMainColour": "#1a1a2e",
+     "DetailsPanelBorderColour": "#e94560",
+     "HeaderGradientRight": "#e94560",
+     "HeaderGradientLeft": "#0f3460",
+     "InfoWidgetsGradientRight": "#e94560",
+     "InfoWidgetsGradientLeft": "#0f3460",
+     "InfoWidgetsBorderColour": "#e94560"
+    },
+    "ListPriority": 2,
+    "MinPlayers": 2,
+    "MaxPlayers": 8,
+    "MaxRounds": 1,
+    "MinMatchmakingSeconds": 15,
+    "EntryCurrencyType": "",
+    "EntryCurrencyCost": 0,
+    "EntryCurrencyType2": "",
+    "EntryCurrencyCost2": 0,
+    "AreEmotesRestricted": false,
+    "ProhibitedEmotes": [],
+    "Rounds": [
+     {
+      "RoundOrder": 1,
+      "MaxPlayersToProgress": 1,
+      "MinPlayersPerMatch": 2,
+      "MaxPlayersPerMatch": 8,
+      "AreLevelsRestricted": false,
+      "PermittedLevels": []
+     }
+    ],
+    "Awards": [
+     {
+      "AwardId": 11,
+      "PlacementRangeLowest": 1,
+      "PlacementRangeHighest": 8,
+      "Type": "CURRENCY",
+      "Amount": 100,
+      "AwardJson": {
+       "currency": "tokens"
+      }
+     }
+    ],
+    "SeasonXPAwards": [],
+    "OtherAwards": []
+   }
+  ],
+  "Seasons": [
+   {
+    "Id": 5001,
+    "IsEnabled": true,
+    "StartTime": "2026-01-01T00:00:00Z",
+    "EndTime": "2099-12-31T23:59:59Z",
+    "AwardExpiry": null,
+    "NameKey": "TOURNAMENTX_SEASON_NAME",
+    "DescriptionKey": "TOURNAMENTX_SEASON_DESC",
+    "BackgroundImageKey": "",
+    "Awards": [
+     {
+      "AwardId": 101,
+      "Xp": 100,
+      "Type": "CURRENCY",
+      "Amount": 250,
+      "AwardJson": {
+       "currency": "gems"
+      }
+     }
+    ]
+   }
+  ]
+ }
 }

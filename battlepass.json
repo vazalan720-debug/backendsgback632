@@ -1,52 +1,1111 @@
 {
-  "BattlePass": {
-    "Title": "STUMBLE_PASS",
-    "ThemeName": "Default",
-    "PremiumCost": 500,
-    "TierCost": 30,
-    "PassID": 21,
-    "ShopOfferID": "battlepass_21",
-    "Tiers": [
-      { "Tokens": 100, "FreeReward": [{ "amount": 50, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN1" }] },
-      { "Tokens": 200, "FreeReward": [{ "amount": 100, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 25, "type": "CURRENCY", "typeInfo": "gems" }] },
-      { "Tokens": 300, "FreeReward": [{ "amount": 15, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN2" }] },
-      { "Tokens": 400, "FreeReward": [{ "amount": 200, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 50, "type": "CURRENCY", "typeInfo": "gems" }] },
-      { "Tokens": 500, "FreeReward": [{ "amount": 20, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN3" }] },
-      { "Tokens": 600, "FreeReward": [{ "amount": 300, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 75, "type": "CURRENCY", "typeInfo": "gems" }] },
-      { "Tokens": 700, "FreeReward": [{ "amount": 25, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN4" }] },
-      { "Tokens": 800, "FreeReward": [{ "amount": 400, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 100, "type": "CURRENCY", "typeInfo": "gems" }] },
-      { "Tokens": 900, "FreeReward": [{ "amount": 30, "type": "CURRENCY", "typeInfo": "gems" }], "PremiumReward": [{ "amount": 1, "type": "SKIN", "typeInfo": "SKIN5" }] },
-      { "Tokens": 1000, "FreeReward": [{ "amount": 500, "type": "CURRENCY", "typeInfo": "coins" }], "PremiumReward": [{ "amount": 150, "type": "CURRENCY", "typeInfo": "gems" }] }
+ "BattlePass": {
+  "Title": "STUMBLE_PASS",
+  "ThemeName": "Default",
+  "PremiumCost": 500,
+  "TierCost": 30,
+  "PassID": 21,
+  "ShopOfferID": "battlepass_21",
+  "Tiers": [
+   {
+    "Tokens": 100,
+    "FreeReward": [
+     {
+      "amount": 100,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN26"
+     }
     ]
-  },
-  "BattlePasses": [],
-  "BattlePassesV3": [
-    {
-      "BonusLevelUpCost": 0,
-      "BonusMaxLevel": 0,
-      "Bundles": {
-        "Bundles": [{ "IsFirstSpecialRewardIncluded": true, "Name": "pass_bundle_1", "Title": "STUMBLE_PASS_OFFERS_OFFER_1" }],
-        "DefaultBundle": 0,
-        "RewardsShown": [{ "InstantUnlock": true, "Reward": { "Amount": 0, "Type": "SKIN", "TypeInfo": "SKIN1" }, "ShowAsCard": false }]
-      },
-      "Content": {
-        "Pages": [
-          {
-            "HideUntilUnlocked": false,
-            "IsBonusPage": false,
-            "Sections": [
-              {
-                "Slots": [
-                  { "IsPremium": true, "Rewards": [{ "Amount": 50, "Type": "CURRENCY", "TypeInfo": "gems" }], "SlotCategory": "NORMAL", "UnlockCost": 70 },
-                  { "IsPremium": false, "Rewards": [{ "Amount": 1, "Type": "SKIN", "TypeInfo": "SKIN1" }], "SlotCategory": "NORMAL", "UnlockCost": 90 }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      "PassID": 21,
-      "Title": "STUMBLE_PASS"
-    }
+   },
+   {
+    "Tokens": 200,
+    "FreeReward": [
+     {
+      "amount": 150,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 20,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ]
+   },
+   {
+    "Tokens": 300,
+    "FreeReward": [
+     {
+      "amount": 15,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 20,
+      "type": "SHARDS",
+      "typeInfo": "shards"
+     }
+    ]
+   },
+   {
+    "Tokens": 400,
+    "FreeReward": [
+     {
+      "amount": 200,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN72"
+     }
+    ]
+   },
+   {
+    "Tokens": 500,
+    "FreeReward": [
+     {
+      "amount": 30,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 25,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   },
+   {
+    "Tokens": 600,
+    "FreeReward": [
+     {
+      "amount": 250,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 30,
+      "type": "SHARDS",
+      "typeInfo": "shards"
+     }
+    ]
+   },
+   {
+    "Tokens": 700,
+    "FreeReward": [
+     {
+      "amount": 30,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN160"
+     }
+    ]
+   },
+   {
+    "Tokens": 800,
+    "FreeReward": [
+     {
+      "amount": 300,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 35,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   },
+   {
+    "Tokens": 900,
+    "FreeReward": [
+     {
+      "amount": 50,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 40,
+      "type": "SHARDS",
+      "typeInfo": "shards"
+     }
+    ]
+   },
+   {
+    "Tokens": 1000,
+    "FreeReward": [
+     {
+      "amount": 350,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN26"
+     }
+    ]
+   },
+   {
+    "Tokens": 1100,
+    "FreeReward": [
+     {
+      "amount": 100,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 10,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   },
+   {
+    "Tokens": 1200,
+    "FreeReward": [
+     {
+      "amount": 150,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 20,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ]
+   },
+   {
+    "Tokens": 1300,
+    "FreeReward": [
+     {
+      "amount": 15,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN72"
+     }
+    ]
+   },
+   {
+    "Tokens": 1400,
+    "FreeReward": [
+     {
+      "amount": 200,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 20,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   },
+   {
+    "Tokens": 1500,
+    "FreeReward": [
+     {
+      "amount": 30,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 25,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   },
+   {
+    "Tokens": 1600,
+    "FreeReward": [
+     {
+      "amount": 250,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN160"
+     }
+    ]
+   },
+   {
+    "Tokens": 1700,
+    "FreeReward": [
+     {
+      "amount": 30,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 40,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ]
+   },
+   {
+    "Tokens": 1800,
+    "FreeReward": [
+     {
+      "amount": 300,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 35,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   },
+   {
+    "Tokens": 1900,
+    "FreeReward": [
+     {
+      "amount": 50,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN26"
+     }
+    ]
+   },
+   {
+    "Tokens": 2000,
+    "FreeReward": [
+     {
+      "amount": 350,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 40,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   },
+   {
+    "Tokens": 2100,
+    "FreeReward": [
+     {
+      "amount": 100,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 10,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   },
+   {
+    "Tokens": 2200,
+    "FreeReward": [
+     {
+      "amount": 150,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN72"
+     }
+    ]
+   },
+   {
+    "Tokens": 2300,
+    "FreeReward": [
+     {
+      "amount": 15,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 20,
+      "type": "SHARDS",
+      "typeInfo": "shards"
+     }
+    ]
+   },
+   {
+    "Tokens": 2400,
+    "FreeReward": [
+     {
+      "amount": 200,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 20,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   },
+   {
+    "Tokens": 2500,
+    "FreeReward": [
+     {
+      "amount": 30,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN160"
+     }
+    ]
+   },
+   {
+    "Tokens": 2600,
+    "FreeReward": [
+     {
+      "amount": 250,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 30,
+      "type": "SHARDS",
+      "typeInfo": "shards"
+     }
+    ]
+   },
+   {
+    "Tokens": 2700,
+    "FreeReward": [
+     {
+      "amount": 30,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 40,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ]
+   },
+   {
+    "Tokens": 2800,
+    "FreeReward": [
+     {
+      "amount": 300,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 1,
+      "type": "SKIN",
+      "typeInfo": "SKIN26"
+     }
+    ]
+   },
+   {
+    "Tokens": 2900,
+    "FreeReward": [
+     {
+      "amount": 50,
+      "type": "CURRENCY",
+      "typeInfo": "tokens"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 40,
+      "type": "SHARDS",
+      "typeInfo": "shards"
+     }
+    ]
+   },
+   {
+    "Tokens": 3000,
+    "FreeReward": [
+     {
+      "amount": 350,
+      "type": "CURRENCY",
+      "typeInfo": "coins"
+     }
+    ],
+    "PremiumReward": [
+     {
+      "amount": 40,
+      "type": "CURRENCY",
+      "typeInfo": "gems"
+     }
+    ]
+   }
   ]
+ },
+ "BattlePasses": [
+  {
+   "Title": "STUMBLE_PASS",
+   "ThemeName": "Default",
+   "PremiumCost": 500,
+   "TierCost": 30,
+   "PassID": 21,
+   "ShopOfferID": "battlepass_21",
+   "Tiers": [
+    {
+     "Tokens": 100,
+     "FreeReward": [
+      {
+       "amount": 100,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN26"
+      }
+     ]
+    },
+    {
+     "Tokens": 200,
+     "FreeReward": [
+      {
+       "amount": 150,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 20,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ]
+    },
+    {
+     "Tokens": 300,
+     "FreeReward": [
+      {
+       "amount": 15,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 20,
+       "type": "SHARDS",
+       "typeInfo": "shards"
+      }
+     ]
+    },
+    {
+     "Tokens": 400,
+     "FreeReward": [
+      {
+       "amount": 200,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN72"
+      }
+     ]
+    },
+    {
+     "Tokens": 500,
+     "FreeReward": [
+      {
+       "amount": 30,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 25,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    },
+    {
+     "Tokens": 600,
+     "FreeReward": [
+      {
+       "amount": 250,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 30,
+       "type": "SHARDS",
+       "typeInfo": "shards"
+      }
+     ]
+    },
+    {
+     "Tokens": 700,
+     "FreeReward": [
+      {
+       "amount": 30,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN160"
+      }
+     ]
+    },
+    {
+     "Tokens": 800,
+     "FreeReward": [
+      {
+       "amount": 300,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 35,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    },
+    {
+     "Tokens": 900,
+     "FreeReward": [
+      {
+       "amount": 50,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 40,
+       "type": "SHARDS",
+       "typeInfo": "shards"
+      }
+     ]
+    },
+    {
+     "Tokens": 1000,
+     "FreeReward": [
+      {
+       "amount": 350,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN26"
+      }
+     ]
+    },
+    {
+     "Tokens": 1100,
+     "FreeReward": [
+      {
+       "amount": 100,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 10,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    },
+    {
+     "Tokens": 1200,
+     "FreeReward": [
+      {
+       "amount": 150,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 20,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ]
+    },
+    {
+     "Tokens": 1300,
+     "FreeReward": [
+      {
+       "amount": 15,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN72"
+      }
+     ]
+    },
+    {
+     "Tokens": 1400,
+     "FreeReward": [
+      {
+       "amount": 200,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 20,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    },
+    {
+     "Tokens": 1500,
+     "FreeReward": [
+      {
+       "amount": 30,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 25,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    },
+    {
+     "Tokens": 1600,
+     "FreeReward": [
+      {
+       "amount": 250,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN160"
+      }
+     ]
+    },
+    {
+     "Tokens": 1700,
+     "FreeReward": [
+      {
+       "amount": 30,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 40,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ]
+    },
+    {
+     "Tokens": 1800,
+     "FreeReward": [
+      {
+       "amount": 300,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 35,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    },
+    {
+     "Tokens": 1900,
+     "FreeReward": [
+      {
+       "amount": 50,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN26"
+      }
+     ]
+    },
+    {
+     "Tokens": 2000,
+     "FreeReward": [
+      {
+       "amount": 350,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 40,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    },
+    {
+     "Tokens": 2100,
+     "FreeReward": [
+      {
+       "amount": 100,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 10,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    },
+    {
+     "Tokens": 2200,
+     "FreeReward": [
+      {
+       "amount": 150,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN72"
+      }
+     ]
+    },
+    {
+     "Tokens": 2300,
+     "FreeReward": [
+      {
+       "amount": 15,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 20,
+       "type": "SHARDS",
+       "typeInfo": "shards"
+      }
+     ]
+    },
+    {
+     "Tokens": 2400,
+     "FreeReward": [
+      {
+       "amount": 200,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 20,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    },
+    {
+     "Tokens": 2500,
+     "FreeReward": [
+      {
+       "amount": 30,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN160"
+      }
+     ]
+    },
+    {
+     "Tokens": 2600,
+     "FreeReward": [
+      {
+       "amount": 250,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 30,
+       "type": "SHARDS",
+       "typeInfo": "shards"
+      }
+     ]
+    },
+    {
+     "Tokens": 2700,
+     "FreeReward": [
+      {
+       "amount": 30,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 40,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ]
+    },
+    {
+     "Tokens": 2800,
+     "FreeReward": [
+      {
+       "amount": 300,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 1,
+       "type": "SKIN",
+       "typeInfo": "SKIN26"
+      }
+     ]
+    },
+    {
+     "Tokens": 2900,
+     "FreeReward": [
+      {
+       "amount": 50,
+       "type": "CURRENCY",
+       "typeInfo": "tokens"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 40,
+       "type": "SHARDS",
+       "typeInfo": "shards"
+      }
+     ]
+    },
+    {
+     "Tokens": 3000,
+     "FreeReward": [
+      {
+       "amount": 350,
+       "type": "CURRENCY",
+       "typeInfo": "coins"
+      }
+     ],
+     "PremiumReward": [
+      {
+       "amount": 40,
+       "type": "CURRENCY",
+       "typeInfo": "gems"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "BattlePassesV3": [
+  {
+   "BonusLevelUpCost": 0,
+   "BonusMaxLevel": 0,
+   "Bundles": {
+    "Bundles": [
+     {
+      "IsFirstSpecialRewardIncluded": true,
+      "Name": "pass_bundle_1",
+      "Title": "STUMBLE_PASS_OFFERS_OFFER_1"
+     }
+    ],
+    "DefaultBundle": 0,
+    "RewardsShown": [
+     {
+      "InstantUnlock": true,
+      "Reward": {
+       "Amount": 0,
+       "Type": "SKIN",
+       "TypeInfo": "SKIN1"
+      },
+      "ShowAsCard": false
+     }
+    ]
+   },
+   "Content": {
+    "Pages": [
+     {
+      "HideUntilUnlocked": false,
+      "IsBonusPage": false,
+      "Sections": [
+       {
+        "Slots": [
+         {
+          "IsPremium": true,
+          "Rewards": [
+           {
+            "Amount": 50,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+           }
+          ],
+          "SlotCategory": "NORMAL",
+          "UnlockCost": 70
+         },
+         {
+          "IsPremium": false,
+          "Rewards": [
+           {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "SKIN1"
+           }
+          ],
+          "SlotCategory": "NORMAL",
+          "UnlockCost": 90
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "PassID": 21,
+   "Title": "STUMBLE_PASS"
+  }
+ ]
 }
